@@ -192,3 +192,6 @@
 {"api_calls":51,"finished_at":"2026-11-28T08:17:11","id":192,"job":"collect_github","started_at":"2026-11-28T08:14:00","status":"ok","summary":"26 repos collected, 0 already fresh today, 2 of your PRs/reviews"}
 {"api_calls":68,"finished_at":"2026-11-28T08:19:44","id":193,"job":"watch_pages","started_at":"2026-11-28T08:17:11","status":"ok","summary":"50 pages: 1 edited, 1 error, 18 not-yet, 4 robots, 26 unchanged"}
 {"api_calls":0,"finished_at":"2026-11-28T08:19:44","id":194,"job":"score_and_notify","started_at":"2026-11-28T08:19:44","status":"ok","summary":"348 org-weeks scored, 1 deadline alerts, 0 failing jobs, 0 alerts via none"}
+{"api_calls":49,"finished_at":"2026-11-29T07:50:23","id":195,"job":"collect_github","started_at":"2026-11-29T07:47:39","status":"ok","summary":"26 repos collected, 0 already fresh today, 2 of your PRs/reviews"}
+{"api_calls":68,"finished_at":"2026-11-29T07:52:55","id":196,"job":"watch_pages","started_at":"2026-11-29T07:50:23","status":"ok","summary":"50 pages: 1 edited, 1 error, 18 not-yet, 4 robots, 26 unchanged"}
+{"api_calls":0,"finished_at":"2026-11-29T07:52:55","id":197,"job":"score_and_notify","started_at":"2026-11-29T07:52:55","status":"ok","summary":"348 org-weeks scored, 1 deadline alerts, 0 failing jobs, 0 alerts via none"}
