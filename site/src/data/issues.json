@@ -1,11 +1,57 @@
 {
- "date": "2026-11-29",
+ "date": "2026-11-30",
  "orgs": {
   "aboutcode": {
-   "open_to_newcomers": 12,
+   "open_to_newcomers": 11,
    "shown": [
     {
-     "age_days": 2116,
+     "age_days": 1895,
+     "comments": 7,
+     "created_at": "2021-09-22T09:27:33Z",
+     "labels": [
+      "license scan",
+      "easy",
+      "good first issue"
+     ],
+     "number": 2708,
+     "repo": "aboutcode-org/scancode-toolkit",
+     "status": "discussed",
+     "title": "Report Apache Section 4 notices separately",
+     "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/2708"
+    },
+    {
+     "age_days": 2106,
+     "comments": 11,
+     "created_at": "2021-02-23T19:46:25Z",
+     "labels": [
+      "bug",
+      "license scan",
+      "good first issue"
+     ],
+     "number": 2412,
+     "repo": "aboutcode-org/scancode-toolkit",
+     "status": "discussed",
+     "title": "Improve license detection of declared RPM licenses",
+     "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/2412"
+    },
+    {
+     "age_days": 2114,
+     "comments": 7,
+     "created_at": "2021-02-15T21:49:06Z",
+     "labels": [
+      "bug",
+      "license scan",
+      "easy",
+      "good first issue"
+     ],
+     "number": 2401,
+     "repo": "aboutcode-org/scancode-toolkit",
+     "status": "discussed",
+     "title": "Weird incorrect license detections in some JS and CSS map files and DTDs ",
+     "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/2401"
+    },
+    {
+     "age_days": 2117,
      "comments": 3,
      "created_at": "2021-02-12T08:54:26Z",
      "labels": [
@@ -20,7 +66,7 @@
      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/2398"
     },
     {
-     "age_days": 2613,
+     "age_days": 2614,
      "comments": 10,
      "created_at": "2019-10-04T14:24:55Z",
      "labels": [
@@ -36,23 +82,7 @@
      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/1746"
     },
     {
-     "age_days": 2789,
-     "comments": 3,
-     "created_at": "2019-04-11T14:42:10Z",
-     "labels": [
-      "enhancement",
-      "license scan",
-      "package scan",
-      "good first issue"
-     ],
-     "number": 1525,
-     "repo": "aboutcode-org/scancode-toolkit",
-     "status": "discussed",
-     "title": "For Maven declared_license normalization, also consider all text at once as well as POM XML comments",
-     "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/1525"
-    },
-    {
-     "age_days": 2843,
+     "age_days": 2844,
      "comments": 9,
      "created_at": "2019-02-16T10:54:38Z",
      "labels": [
@@ -66,40 +96,6 @@
      "status": "discussed",
      "title": "Check if all these licenses are detected",
      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/1381"
-    },
-    {
-     "age_days": 2843,
-     "comments": 10,
-     "created_at": "2019-02-16T09:35:10Z",
-     "labels": [
-      "license scan",
-      "new feature",
-      "new and improved data",
-      "easy",
-      "good first issue"
-     ],
-     "number": 1377,
-     "repo": "aboutcode-org/scancode-toolkit",
-     "status": "discussed",
-     "title": "Include license rule notes in data returned with a license match",
-     "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/1377"
-    },
-    {
-     "age_days": 3173,
-     "comments": 7,
-     "created_at": "2018-03-23T16:56:34Z",
-     "labels": [
-      "help wanted",
-      "license scan",
-      "new and improved data",
-      "easy",
-      "good first issue"
-     ],
-     "number": 1003,
-     "repo": "aboutcode-org/scancode-toolkit",
-     "status": "discussed",
-     "title": "Ensure all the licenses at https://github.com/ifrOSS/Lizenzcenter are detected correctly",
-     "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/1003"
     }
    ],
    "total_open": 59
@@ -113,7 +109,7 @@
    "open_to_newcomers": 16,
    "shown": [
     {
-     "age_days": 1699,
+     "age_days": 1700,
      "comments": 2,
      "created_at": "2022-04-05T01:53:13Z",
      "labels": [
@@ -127,7 +123,7 @@
      "url": "https://github.com/deepchem/deepchem/issues/2895"
     },
     {
-     "age_days": 1761,
+     "age_days": 1762,
      "comments": 6,
      "created_at": "2022-02-02T21:28:01Z",
      "labels": [
@@ -141,7 +137,7 @@
      "url": "https://github.com/deepchem/deepchem/issues/2845"
     },
     {
-     "age_days": 1761,
+     "age_days": 1762,
      "comments": 2,
      "created_at": "2022-02-02T21:25:50Z",
      "labels": [
@@ -155,21 +151,21 @@
      "url": "https://github.com/deepchem/deepchem/issues/2844"
     },
     {
-     "age_days": 3233,
+     "age_days": 1764,
      "comments": 3,
-     "created_at": "2018-01-22T17:54:20Z",
+     "created_at": "2022-01-31T19:21:45Z",
      "labels": [
       "Good First Contribution",
       "Contribution Welcome"
      ],
-     "number": 1035,
+     "number": 2841,
      "repo": "deepchem/deepchem",
      "status": "discussed",
-     "title": "Enabling dc.feat to accept lists/arrays of smiles",
-     "url": "https://github.com/deepchem/deepchem/issues/1035"
+     "title": "Creating a Model Contribution Guide for DeepChem",
+     "url": "https://github.com/deepchem/deepchem/issues/2841"
     },
     {
-     "age_days": 3352,
+     "age_days": 3353,
      "comments": 3,
      "created_at": "2017-09-25T15:53:45Z",
      "labels": [
@@ -183,7 +179,7 @@
      "url": "https://github.com/deepchem/deepchem/issues/849"
     },
     {
-     "age_days": 3419,
+     "age_days": 3420,
      "comments": 9,
      "created_at": "2017-07-20T15:58:07Z",
      "labels": [
@@ -213,7 +209,7 @@
    "open_to_newcomers": 2,
    "shown": [
     {
-     "age_days": 1871,
+     "age_days": 1872,
      "comments": 16,
      "created_at": "2021-10-15T08:08:21Z",
      "labels": [
@@ -228,7 +224,7 @@
      "url": "https://github.com/kubevirt/kubevirt/issues/6617"
     },
     {
-     "age_days": 1984,
+     "age_days": 1985,
      "comments": 9,
      "created_at": "2021-06-24T15:24:01Z",
      "labels": [
@@ -254,8 +250,8 @@
    "open_to_newcomers": 3,
    "shown": [
     {
-     "age_days": 768,
-     "comments": 15,
+     "age_days": 769,
+     "comments": 16,
      "created_at": "2024-10-22T14:51:07Z",
      "labels": [
       "kind/enhancement",
@@ -272,7 +268,7 @@
      "url": "https://github.com/meshery/meshery/issues/12455"
     },
     {
-     "age_days": 768,
+     "age_days": 769,
      "comments": 11,
      "created_at": "2024-10-22T14:30:55Z",
      "labels": [
@@ -290,7 +286,7 @@
      "url": "https://github.com/meshery/meshery/issues/12451"
     },
     {
-     "age_days": 1012,
+     "age_days": 1013,
      "comments": 29,
      "created_at": "2024-02-21T18:41:16Z",
      "labels": [
@@ -326,7 +322,7 @@
    "open_to_newcomers": 6,
    "shown": [
     {
-     "age_days": 244,
+     "age_days": 245,
      "comments": 5,
      "created_at": "2026-03-30T14:26:13Z",
      "labels": [
@@ -339,7 +335,7 @@
      "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/3243"
     },
     {
-     "age_days": 249,
+     "age_days": 250,
      "comments": 2,
      "created_at": "2026-03-25T06:26:42Z",
      "labels": [
@@ -352,7 +348,7 @@
      "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/3169"
     },
     {
-     "age_days": 249,
+     "age_days": 250,
      "comments": 3,
      "created_at": "2026-03-25T06:24:01Z",
      "labels": [
@@ -365,7 +361,7 @@
      "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/3168"
     },
     {
-     "age_days": 282,
+     "age_days": 283,
      "comments": 6,
      "created_at": "2026-02-20T13:22:10Z",
      "labels": [
@@ -378,7 +374,7 @@
      "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/2895"
     },
     {
-     "age_days": 282,
+     "age_days": 283,
      "comments": 5,
      "created_at": "2026-02-20T13:14:23Z",
      "labels": [
@@ -391,7 +387,7 @@
      "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/2892"
     },
     {
-     "age_days": 310,
+     "age_days": 311,
      "comments": 5,
      "created_at": "2026-01-23T07:32:04Z",
      "labels": [
@@ -410,7 +406,7 @@
    "open_to_newcomers": 1,
    "shown": [
     {
-     "age_days": 1171,
+     "age_days": 1172,
      "comments": 34,
      "created_at": "2023-09-15T02:35:09Z",
      "labels": [
@@ -438,7 +434,7 @@
    "open_to_newcomers": 2,
    "shown": [
     {
-     "age_days": 3139,
+     "age_days": 3140,
      "comments": 6,
      "created_at": "2018-04-26T15:13:27Z",
      "labels": [
@@ -452,7 +448,7 @@
      "url": "https://github.com/eclipse-sw360/sw360/issues/149"
     },
     {
-     "age_days": 3139,
+     "age_days": 3140,
      "comments": 4,
      "created_at": "2018-04-26T15:08:24Z",
      "labels": [
