@@ -811,7 +811,7 @@
    ]
   },
   "mdanalysis": {
-   "band": "medium",
+   "band": "low",
    "bands": [
     {
      "band": "unknown",
@@ -858,7 +858,7 @@
      "week": "2026-11-23"
     },
     {
-     "band": "medium",
+     "band": "low",
      "week": "2026-11-30"
     }
    ],
@@ -1423,7 +1423,7 @@
    ]
   },
   "openmrs": {
-   "band": "low",
+   "band": "medium",
    "bands": [
     {
      "band": "unknown",
@@ -1470,7 +1470,7 @@
      "week": "2026-11-23"
     },
     {
-     "band": "low",
+     "band": "medium",
      "week": "2026-11-30"
     }
    ],
