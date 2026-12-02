@@ -2,18 +2,18 @@
  "counts": {
   "events": 13,
   "gsoc_orgs": 253,
-  "open_issues": 301,
+  "open_issues": 299,
   "orgs_with_metrics": 23
  },
  "data_mode": "history",
- "generated_at": "2026-12-01T16:27:06Z",
+ "generated_at": "2026-12-02T21:53:51Z",
  "last_ok": {
   "collect_github": "2026-12-01T16:26:40Z",
   "import_gsoc": "2026-11-30T08:48:21Z",
-  "score_and_notify": "2026-12-01T16:27:06Z",
+  "score_and_notify": "2026-12-02T21:53:51Z",
   "scrape_programs": "2026-11-30T08:52:23Z",
-  "watch_pages": "2026-12-01T16:27:06Z"
+  "watch_pages": "2026-12-02T21:53:51Z"
  },
  "latest_gsoc_year": 2026,
- "today": "2026-12-01"
+ "today": "2026-12-03"
 }
