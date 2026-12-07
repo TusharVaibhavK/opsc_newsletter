@@ -37,12 +37,6 @@
    "merged": 0,
    "opened": 0,
    "reviews": 0,
-   "week": "2026-06-08"
-  },
-  {
-   "merged": 0,
-   "opened": 0,
-   "reviews": 0,
    "week": "2026-06-15"
   },
   {
@@ -188,6 +182,12 @@
    "opened": 0,
    "reviews": 0,
    "week": "2026-11-30"
+  },
+  {
+   "merged": 0,
+   "opened": 0,
+   "reviews": 0,
+   "week": "2026-12-07"
   }
  ]
 }
