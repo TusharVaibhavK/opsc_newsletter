@@ -1,11 +1,11 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "orgs": {
   "aboutcode": {
    "open_to_newcomers": 11,
    "shown": [
     {
-     "age_days": 1746,
+     "age_days": 1747,
      "comments": 3,
      "created_at": "2022-02-25T11:56:40Z",
      "labels": [
@@ -22,7 +22,7 @@
      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/2879"
     },
     {
-     "age_days": 1838,
+     "age_days": 1839,
      "comments": 12,
      "created_at": "2021-11-25T19:22:17Z",
      "labels": [
@@ -38,7 +38,7 @@
      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/2767"
     },
     {
-     "age_days": 1902,
+     "age_days": 1903,
      "comments": 8,
      "created_at": "2021-09-22T09:27:33Z",
      "labels": [
@@ -53,7 +53,7 @@
      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/2708"
     },
     {
-     "age_days": 2113,
+     "age_days": 2114,
      "comments": 11,
      "created_at": "2021-02-23T19:46:25Z",
      "labels": [
@@ -68,24 +68,23 @@
      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/2412"
     },
     {
-     "age_days": 3181,
+     "age_days": 2122,
      "comments": 7,
-     "created_at": "2018-03-23T16:56:34Z",
+     "created_at": "2021-02-15T21:49:06Z",
      "labels": [
-      "help wanted",
+      "bug",
       "license scan",
-      "new and improved data",
       "easy",
       "good first issue"
      ],
-     "number": 1003,
+     "number": 2401,
      "repo": "aboutcode-org/scancode-toolkit",
      "status": "discussed",
-     "title": "Ensure all the licenses at https://github.com/ifrOSS/Lizenzcenter are detected correctly",
-     "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/1003"
+     "title": "Weird incorrect license detections in some JS and CSS map files and DTDs ",
+     "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/2401"
     },
     {
-     "age_days": 3194,
+     "age_days": 3195,
      "comments": 3,
      "created_at": "2018-03-10T02:45:41Z",
      "labels": [
@@ -108,21 +107,7 @@
    "open_to_newcomers": 16,
    "shown": [
     {
-     "age_days": 1950,
-     "comments": 6,
-     "created_at": "2021-08-05T18:16:47Z",
-     "labels": [
-      "Good First Contribution",
-      "Contribution Welcome"
-     ],
-     "number": 2644,
-     "repo": "deepchem/deepchem",
-     "status": "discussed",
-     "title": "Tutorial Request: In-depth Model Contribution Guide",
-     "url": "https://github.com/deepchem/deepchem/issues/2644"
-    },
-    {
-     "age_days": 2891,
+     "age_days": 2892,
      "comments": 27,
      "created_at": "2019-01-07T21:36:30Z",
      "labels": [
@@ -137,7 +122,7 @@
      "url": "https://github.com/deepchem/deepchem/issues/1486"
     },
     {
-     "age_days": 2967,
+     "age_days": 2968,
      "comments": 8,
      "created_at": "2018-10-23T20:22:54Z",
      "labels": [
@@ -151,7 +136,7 @@
      "url": "https://github.com/deepchem/deepchem/issues/1436"
     },
     {
-     "age_days": 3011,
+     "age_days": 3012,
      "comments": 5,
      "created_at": "2018-09-09T18:58:42Z",
      "labels": [
@@ -165,7 +150,7 @@
      "url": "https://github.com/deepchem/deepchem/issues/1400"
     },
     {
-     "age_days": 3074,
+     "age_days": 3075,
      "comments": 3,
      "created_at": "2018-07-08T03:40:59Z",
      "labels": [
@@ -179,8 +164,8 @@
      "url": "https://github.com/deepchem/deepchem/issues/1309"
     },
     {
-     "age_days": 3112,
-     "comments": 2,
+     "age_days": 3113,
+     "comments": 3,
      "created_at": "2018-05-31T19:56:51Z",
      "labels": [
       "Good First Contribution",
@@ -191,6 +176,20 @@
      "status": "discussed",
      "title": "Extending Fingerprints to calculate counts",
      "url": "https://github.com/deepchem/deepchem/issues/1282"
+    },
+    {
+     "age_days": 3189,
+     "comments": 2,
+     "created_at": "2018-03-16T20:23:56Z",
+     "labels": [
+      "Good First Contribution",
+      "Contribution Welcome"
+     ],
+     "number": 1161,
+     "repo": "deepchem/deepchem",
+     "status": "discussed",
+     "title": "Make Dataset Accept List of X, y, w, ids",
+     "url": "https://github.com/deepchem/deepchem/issues/1161"
     }
    ],
    "total_open": 39
@@ -203,13 +202,13 @@
   "kubeflow": {
    "open_to_newcomers": 0,
    "shown": [],
-   "total_open": 7
+   "total_open": 8
   },
   "kubevirt": {
    "open_to_newcomers": 2,
    "shown": [
     {
-     "age_days": 1879,
+     "age_days": 1880,
      "comments": 16,
      "created_at": "2021-10-15T08:08:21Z",
      "labels": [
@@ -224,7 +223,7 @@
      "url": "https://github.com/kubevirt/kubevirt/issues/6617"
     },
     {
-     "age_days": 1992,
+     "age_days": 1993,
      "comments": 9,
      "created_at": "2021-06-24T15:24:01Z",
      "labels": [
@@ -250,8 +249,8 @@
    "open_to_newcomers": 3,
    "shown": [
     {
-     "age_days": 776,
-     "comments": 16,
+     "age_days": 777,
+     "comments": 17,
      "created_at": "2024-10-22T14:51:07Z",
      "labels": [
       "kind/enhancement",
@@ -268,7 +267,7 @@
      "url": "https://github.com/meshery/meshery/issues/12455"
     },
     {
-     "age_days": 776,
+     "age_days": 777,
      "comments": 14,
      "created_at": "2024-10-22T14:30:55Z",
      "labels": [
@@ -286,8 +285,8 @@
      "url": "https://github.com/meshery/meshery/issues/12451"
     },
     {
-     "age_days": 1020,
-     "comments": 29,
+     "age_days": 1021,
+     "comments": 30,
      "created_at": "2024-02-21T18:41:16Z",
      "labels": [
       "kind/enhancement",
@@ -322,7 +321,7 @@
    "open_to_newcomers": 5,
    "shown": [
     {
-     "age_days": 257,
+     "age_days": 258,
      "comments": 2,
      "created_at": "2026-03-25T06:26:42Z",
      "labels": [
@@ -335,7 +334,7 @@
      "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/3169"
     },
     {
-     "age_days": 257,
+     "age_days": 258,
      "comments": 3,
      "created_at": "2026-03-25T06:24:01Z",
      "labels": [
@@ -348,7 +347,7 @@
      "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/3168"
     },
     {
-     "age_days": 290,
+     "age_days": 291,
      "comments": 6,
      "created_at": "2026-02-20T13:22:10Z",
      "labels": [
@@ -361,7 +360,7 @@
      "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/2895"
     },
     {
-     "age_days": 290,
+     "age_days": 291,
      "comments": 5,
      "created_at": "2026-02-20T13:14:23Z",
      "labels": [
@@ -374,7 +373,7 @@
      "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/2892"
     },
     {
-     "age_days": 318,
+     "age_days": 319,
      "comments": 5,
      "created_at": "2026-01-23T07:32:04Z",
      "labels": [
@@ -393,7 +392,7 @@
    "open_to_newcomers": 2,
    "shown": [
     {
-     "age_days": 1179,
+     "age_days": 1180,
      "comments": 34,
      "created_at": "2023-09-15T02:35:09Z",
      "labels": [
@@ -410,7 +409,7 @@
      "url": "https://github.com/oppia/oppia/issues/18876"
     },
     {
-     "age_days": 3001,
+     "age_days": 3002,
      "comments": 24,
      "created_at": "2018-09-19T01:02:21Z",
      "labels": [
@@ -437,7 +436,7 @@
    "open_to_newcomers": 2,
    "shown": [
     {
-     "age_days": 3147,
+     "age_days": 3148,
      "comments": 6,
      "created_at": "2018-04-26T15:13:27Z",
      "labels": [
@@ -451,7 +450,7 @@
      "url": "https://github.com/eclipse-sw360/sw360/issues/149"
     },
     {
-     "age_days": 3147,
+     "age_days": 3148,
      "comments": 4,
      "created_at": "2018-04-26T15:08:24Z",
      "labels": [
