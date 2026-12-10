@@ -1,6 +1,48 @@
 [
  {
   "detail": {
+   "headings": [
+    "IDEA TITLE",
+    "Criteria for Ideas",
+    "Coding Mentors",
+    "Assisting Mentors",
+    "Everyone Else",
+    "Suggested Issues"
+   ]
+  },
+  "entity_slug": "sugar-labs",
+  "entity_type": "org",
+  "id": "22cafa07e2f8",
+  "kind": "ideas_published",
+  "occurred_at": "2026-12-10T14:45:30Z",
+  "title": "Sugar Labs next-year ideas page is up with 6 ideas",
+  "url": "https://github.com/sugarlabs/GSoC/blob/master/Ideas-2027.md"
+ },
+ {
+  "detail": {
+   "added": [],
+   "removed": [
+    "Ideas for GSoC 2026",
+    "pocketpy",
+    "Borg Collective",
+    "Open World Holidays Framework",
+    "ilastik",
+    "MNE-Python",
+    "Pwndbg",
+    "FURY",
+    "DIPY"
+   ]
+  },
+  "entity_slug": "python-software-foundation",
+  "entity_type": "org",
+  "id": "4e818cc78dd7",
+  "kind": "ideas_changed",
+  "occurred_at": "2026-12-10T14:45:27Z",
+  "title": "Python Software Foundation ideas page changed: 0 ideas added, 9 removed",
+  "url": "https://python-gsoc.org/ideas.html"
+ },
+ {
+  "detail": {
    "added": [],
    "dates_found": [
     "2026-12-15",

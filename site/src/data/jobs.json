@@ -1,6 +1,30 @@
 [
  {
   "api_calls": 0,
+  "finished_at": "2026-12-10T14:45:32Z",
+  "job": "score_and_notify",
+  "started_at": "2026-12-10T14:45:32Z",
+  "status": "ok",
+  "summary": "348 org-weeks scored, 0 deadline alerts, 0 failing jobs, 2 alerts via none"
+ },
+ {
+  "api_calls": 67,
+  "finished_at": "2026-12-10T14:45:32Z",
+  "job": "watch_pages",
+  "started_at": "2026-12-10T14:45:07Z",
+  "status": "ok",
+  "summary": "50 pages: 1 changed, 2 edited, 2 error, 18 not-yet, 1 published, 2 robots, 24 unchanged"
+ },
+ {
+  "api_calls": 52,
+  "finished_at": "2026-12-10T14:45:07Z",
+  "job": "collect_github",
+  "started_at": "2026-12-10T14:41:35Z",
+  "status": "error",
+  "summary": "25 repos collected, 0 already fresh today, 2 of your PRs/reviews | zulip/zulip: GitHub GraphQL HTTP 504: <!DOCTYPE html>\r\n<!--\r\n\r\nHello future GitHubber! I bet you're here to remove those nasty inline styles,\r\nDRY up these templates and make 'em nice and re-usable, right?\r\n\r\nPlease, don't. https://github.com/styleguide/templates/2.0\r\n\r\n-->\r\n<html>\r\n  <head>\r\n    <title>Unicorn! &middot; GitHub</title>\r"
+ },
+ {
+  "api_calls": 0,
   "finished_at": "2026-12-09T11:52:38Z",
   "job": "score_and_notify",
   "started_at": "2026-12-09T11:52:37Z",
@@ -452,30 +476,6 @@
   "finished_at": "2026-11-22T07:14:57Z",
   "job": "collect_github",
   "started_at": "2026-11-22T07:12:01Z",
-  "status": "ok",
-  "summary": "26 repos collected, 0 already fresh today, 2 of your PRs/reviews"
- },
- {
-  "api_calls": 0,
-  "finished_at": "2026-11-21T07:34:17Z",
-  "job": "score_and_notify",
-  "started_at": "2026-11-21T07:34:17Z",
-  "status": "ok",
-  "summary": "348 org-weeks scored, 0 deadline alerts, 0 failing jobs, 0 alerts via none"
- },
- {
-  "api_calls": 67,
-  "finished_at": "2026-11-21T07:34:17Z",
-  "job": "watch_pages",
-  "started_at": "2026-11-21T07:33:57Z",
-  "status": "ok",
-  "summary": "50 pages: 1 edited, 1 error, 19 not-yet, 2 robots, 27 unchanged"
- },
- {
-  "api_calls": 50,
-  "finished_at": "2026-11-21T07:33:57Z",
-  "job": "collect_github",
-  "started_at": "2026-11-21T07:30:56Z",
   "status": "ok",
   "summary": "26 repos collected, 0 already fresh today, 2 of your PRs/reviews"
  }

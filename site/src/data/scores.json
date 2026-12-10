@@ -1676,7 +1676,7 @@
      "week": "2026-12-07"
     }
    ],
-   "confidence": 0.38,
+   "confidence": 0.25,
    "fit": 55,
    "fit_parts": {
     "languages": 1.0,
@@ -1685,8 +1685,7 @@
     "tracks": 0.0
    },
    "inputs_present": [
-    "slots",
-    "ideas"
+    "slots"
    ]
   },
   "rocket-chat": {
