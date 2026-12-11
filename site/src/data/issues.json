@@ -1,11 +1,11 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "orgs": {
   "aboutcode": {
    "open_to_newcomers": 15,
    "shown": [
     {
-     "age_days": 682,
+     "age_days": 683,
      "comments": 3,
      "created_at": "2025-01-27T13:07:53Z",
      "labels": [
@@ -20,23 +20,21 @@
      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/4123"
     },
     {
-     "age_days": 2624,
-     "comments": 10,
-     "created_at": "2019-10-04T14:24:55Z",
+     "age_days": 1126,
+     "comments": 5,
+     "created_at": "2023-11-11T16:26:16Z",
      "labels": [
-      "archive extraction",
-      "new feature",
-      "easy",
+      "package scan",
       "good first issue"
      ],
-     "number": 1746,
+     "number": 3579,
      "repo": "aboutcode-org/scancode-toolkit",
      "status": "discussed",
-     "title": "Add support for electron ASAR archives",
-     "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/1746"
+     "title": "Detect and collect dependencies from gradle cache",
+     "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/3579"
     },
     {
-     "age_days": 2854,
+     "age_days": 2855,
      "comments": 9,
      "created_at": "2019-02-16T10:54:38Z",
      "labels": [
@@ -52,7 +50,7 @@
      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/1381"
     },
     {
-     "age_days": 2854,
+     "age_days": 2855,
      "comments": 10,
      "created_at": "2019-02-16T09:35:10Z",
      "labels": [
@@ -69,7 +67,7 @@
      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/1377"
     },
     {
-     "age_days": 3184,
+     "age_days": 3185,
      "comments": 7,
      "created_at": "2018-03-23T16:56:34Z",
      "labels": [
@@ -86,7 +84,7 @@
      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/1003"
     },
     {
-     "age_days": 3197,
+     "age_days": 3198,
      "comments": 3,
      "created_at": "2018-03-10T02:45:41Z",
      "labels": [
@@ -109,21 +107,7 @@
    "open_to_newcomers": 16,
    "shown": [
     {
-     "age_days": 3014,
-     "comments": 5,
-     "created_at": "2018-09-09T18:58:42Z",
-     "labels": [
-      "Good First Contribution",
-      "Contribution Welcome"
-     ],
-     "number": 1400,
-     "repo": "deepchem/deepchem",
-     "status": "discussed",
-     "title": "Make MoleculeNet visible on Google Dataset Search",
-     "url": "https://github.com/deepchem/deepchem/issues/1400"
-    },
-    {
-     "age_days": 3077,
+     "age_days": 3078,
      "comments": 3,
      "created_at": "2018-07-08T03:40:59Z",
      "labels": [
@@ -137,7 +121,7 @@
      "url": "https://github.com/deepchem/deepchem/issues/1309"
     },
     {
-     "age_days": 3115,
+     "age_days": 3116,
      "comments": 4,
      "created_at": "2018-05-31T19:56:51Z",
      "labels": [
@@ -151,7 +135,7 @@
      "url": "https://github.com/deepchem/deepchem/issues/1282"
     },
     {
-     "age_days": 3191,
+     "age_days": 3192,
      "comments": 2,
      "created_at": "2018-03-16T20:23:56Z",
      "labels": [
@@ -165,7 +149,7 @@
      "url": "https://github.com/deepchem/deepchem/issues/1161"
     },
     {
-     "age_days": 3192,
+     "age_days": 3193,
      "comments": 5,
      "created_at": "2018-03-15T21:06:27Z",
      "labels": [
@@ -179,7 +163,7 @@
      "url": "https://github.com/deepchem/deepchem/issues/1159"
     },
     {
-     "age_days": 3244,
+     "age_days": 3245,
      "comments": 3,
      "created_at": "2018-01-22T17:54:20Z",
      "labels": [
@@ -191,6 +175,20 @@
      "status": "discussed",
      "title": "Enabling dc.feat to accept lists/arrays of smiles",
      "url": "https://github.com/deepchem/deepchem/issues/1035"
+    },
+    {
+     "age_days": 3364,
+     "comments": 3,
+     "created_at": "2017-09-25T15:53:45Z",
+     "labels": [
+      "Good First Contribution",
+      "Contribution Welcome"
+     ],
+     "number": 849,
+     "repo": "deepchem/deepchem",
+     "status": "discussed",
+     "title": "E3FP Featurizer",
+     "url": "https://github.com/deepchem/deepchem/issues/849"
     }
    ],
    "total_open": 39
@@ -199,7 +197,7 @@
    "open_to_newcomers": 1,
    "shown": [
     {
-     "age_days": 144,
+     "age_days": 145,
      "comments": 11,
      "created_at": "2026-07-19T12:44:26Z",
      "labels": [
@@ -228,7 +226,7 @@
    "open_to_newcomers": 2,
    "shown": [
     {
-     "age_days": 1882,
+     "age_days": 1883,
      "comments": 17,
      "created_at": "2021-10-15T08:08:21Z",
      "labels": [
@@ -243,7 +241,7 @@
      "url": "https://github.com/kubevirt/kubevirt/issues/6617"
     },
     {
-     "age_days": 1995,
+     "age_days": 1996,
      "comments": 9,
      "created_at": "2021-06-24T15:24:01Z",
      "labels": [
@@ -269,7 +267,7 @@
    "open_to_newcomers": 3,
    "shown": [
     {
-     "age_days": 779,
+     "age_days": 780,
      "comments": 17,
      "created_at": "2024-10-22T14:51:07Z",
      "labels": [
@@ -287,8 +285,8 @@
      "url": "https://github.com/meshery/meshery/issues/12455"
     },
     {
-     "age_days": 779,
-     "comments": 14,
+     "age_days": 780,
+     "comments": 15,
      "created_at": "2024-10-22T14:30:55Z",
      "labels": [
       "kind/enhancement",
@@ -305,8 +303,8 @@
      "url": "https://github.com/meshery/meshery/issues/12451"
     },
     {
-     "age_days": 1023,
-     "comments": 30,
+     "age_days": 1024,
+     "comments": 31,
      "created_at": "2024-02-21T18:41:16Z",
      "labels": [
       "kind/enhancement",
@@ -341,8 +339,8 @@
    "open_to_newcomers": 5,
    "shown": [
     {
-     "age_days": 260,
-     "comments": 2,
+     "age_days": 261,
+     "comments": 3,
      "created_at": "2026-03-25T06:26:42Z",
      "labels": [
       "good first issue"
@@ -354,7 +352,7 @@
      "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/3169"
     },
     {
-     "age_days": 260,
+     "age_days": 261,
      "comments": 3,
      "created_at": "2026-03-25T06:24:01Z",
      "labels": [
@@ -367,7 +365,7 @@
      "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/3168"
     },
     {
-     "age_days": 293,
+     "age_days": 294,
      "comments": 6,
      "created_at": "2026-02-20T13:22:10Z",
      "labels": [
@@ -380,7 +378,7 @@
      "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/2895"
     },
     {
-     "age_days": 293,
+     "age_days": 294,
      "comments": 5,
      "created_at": "2026-02-20T13:14:23Z",
      "labels": [
@@ -393,7 +391,7 @@
      "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/2892"
     },
     {
-     "age_days": 321,
+     "age_days": 322,
      "comments": 5,
      "created_at": "2026-01-23T07:32:04Z",
      "labels": [
@@ -412,7 +410,7 @@
    "open_to_newcomers": 3,
    "shown": [
     {
-     "age_days": 145,
+     "age_days": 146,
      "comments": 10,
      "created_at": "2026-07-18T18:21:54Z",
      "labels": [
@@ -428,7 +426,7 @@
      "url": "https://github.com/oppia/oppia/issues/26817"
     },
     {
-     "age_days": 1182,
+     "age_days": 1183,
      "comments": 34,
      "created_at": "2023-09-15T02:35:09Z",
      "labels": [
@@ -445,7 +443,7 @@
      "url": "https://github.com/oppia/oppia/issues/18876"
     },
     {
-     "age_days": 3004,
+     "age_days": 3005,
      "comments": 24,
      "created_at": "2018-09-19T01:02:21Z",
      "labels": [
@@ -461,7 +459,7 @@
      "url": "https://github.com/oppia/oppia/issues/5670"
     }
    ],
-   "total_open": 47
+   "total_open": 46
   },
   "rocket-chat": {
    "open_to_newcomers": 0,
@@ -472,7 +470,7 @@
    "open_to_newcomers": 2,
    "shown": [
     {
-     "age_days": 3150,
+     "age_days": 3151,
      "comments": 6,
      "created_at": "2018-04-26T15:13:27Z",
      "labels": [
@@ -486,7 +484,7 @@
      "url": "https://github.com/eclipse-sw360/sw360/issues/149"
     },
     {
-     "age_days": 3150,
+     "age_days": 3151,
      "comments": 4,
      "created_at": "2018-04-26T15:08:24Z",
      "labels": [
