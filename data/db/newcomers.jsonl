@@ -46,6 +46,7 @@
 {"first_pr_at":"2026-08-04T07:08:42","login_hash":"d9fd24f90de36d32f7cc5f27b8f9d381","repo":"DIGI-UW/OpenELIS-Global-2"}
 {"first_pr_at":"2026-12-11T02:41:52","login_hash":"de76883e239bff541443a260bf77e9bd","repo":"DIGI-UW/OpenELIS-Global-2"}
 {"first_pr_at":"2026-11-10T19:51:06","login_hash":"de8d8506bc86035b63a87ec076cf9ce6","repo":"DIGI-UW/OpenELIS-Global-2"}
+{"first_pr_at":"2026-12-11T16:14:02","login_hash":"ea084760fdc8f5cee05382b64c9db7e1","repo":"DIGI-UW/OpenELIS-Global-2"}
 {"first_pr_at":"2026-11-16T09:31:56","login_hash":"f2520414465d963ecca678ac316f5cbc","repo":"DIGI-UW/OpenELIS-Global-2"}
 {"first_pr_at":"2026-11-25T10:57:54","login_hash":"f647a15bba43237906320337b35c0943","repo":"DIGI-UW/OpenELIS-Global-2"}
 {"first_pr_at":"2026-10-14T10:29:11","login_hash":"f72c9fa37eb65fdf5741f0c0f4eb024f","repo":"DIGI-UW/OpenELIS-Global-2"}
@@ -110,6 +111,7 @@
 {"first_pr_at":"2025-09-27T19:46:39","login_hash":"bd70a80abc37326fa4aa0d2bee971470","repo":"MDAnalysis/mdanalysis"}
 {"first_pr_at":"2026-12-01T10:28:41","login_hash":"c42675204b0a41d085d57991e8181c5d","repo":"MDAnalysis/mdanalysis"}
 {"first_pr_at":"2026-03-28T10:44:09","login_hash":"ca476f5ff91881f904026422195716d0","repo":"MDAnalysis/mdanalysis"}
+{"first_pr_at":"2026-12-11T22:20:34","login_hash":"d26761e6da6485271c16f92e6569160c","repo":"MDAnalysis/mdanalysis"}
 {"first_pr_at":"2021-12-06T01:59:55","login_hash":"d998b8264b13af365e2567bf38a99439","repo":"MDAnalysis/mdanalysis"}
 {"first_pr_at":"2026-02-10T21:48:05","login_hash":"db31daf864c5c1c414cb37ac933abe1c","repo":"MDAnalysis/mdanalysis"}
 {"first_pr_at":"2026-06-29T17:46:05","login_hash":"dc6d97cca75632e2a2361ddfbd796d3c","repo":"MDAnalysis/mdanalysis"}
@@ -117,6 +119,7 @@
 {"first_pr_at":"2026-03-29T13:07:12","login_hash":"e26b56d7bba20dd17f8c814c8d263a1f","repo":"MDAnalysis/mdanalysis"}
 {"first_pr_at":"2026-05-28T10:19:08","login_hash":"e7799c10c58d69c107b4c0787bd97f1a","repo":"MDAnalysis/mdanalysis"}
 {"first_pr_at":"2023-01-30T10:15:36","login_hash":"f1c15a4859fe5182b5c01ddd625d26b0","repo":"MDAnalysis/mdanalysis"}
+{"first_pr_at":"2026-12-12T01:05:58","login_hash":"f481d2fae6a47d2bec863b5b627c8760","repo":"MDAnalysis/mdanalysis"}
 {"first_pr_at":"2026-03-25T22:26:21","login_hash":"fb2673af1ead45934696db08e4576fc1","repo":"MDAnalysis/mdanalysis"}
 {"first_pr_at":"2026-03-11T18:59:08","login_hash":"fec49d5b44089ad6ca094e4cb725f98c","repo":"MDAnalysis/mdanalysis"}
 {"first_pr_at":"2026-07-13T19:15:29","login_hash":"009a7f8d3202b0f5297a708898c7d835","repo":"Netflix/metaflow"}
@@ -206,6 +209,7 @@
 {"first_pr_at":"2026-11-11T06:28:26","login_hash":"5189b25504de60d5b5f904be8d962810","repo":"OneBusAway/maglev"}
 {"first_pr_at":"2026-11-12T20:41:48","login_hash":"63fd27e0e40c0ac3b9de585eb7f0edd7","repo":"OneBusAway/maglev"}
 {"first_pr_at":"2026-10-06T06:31:02","login_hash":"673ae34dd61d16cbdb894163c7eea9ec","repo":"OneBusAway/maglev"}
+{"first_pr_at":"2026-12-11T23:00:42","login_hash":"6bf7120cff7405c47901c71641f8d002","repo":"OneBusAway/maglev"}
 {"first_pr_at":"2026-10-30T13:24:50","login_hash":"79fe7ece1fb2a1e2290ea568d0ab3e07","repo":"OneBusAway/maglev"}
 {"first_pr_at":"2026-08-23T07:47:55","login_hash":"81706e28e8035ab4b8027f6cc4fc926d","repo":"OneBusAway/maglev"}
 {"first_pr_at":"2026-09-07T06:31:21","login_hash":"81852bdf086ec8b7e2452c97efcc8adf","repo":"OneBusAway/maglev"}
@@ -227,6 +231,7 @@
 {"first_pr_at":"2026-11-24T21:21:13","login_hash":"d49c6300ff0afc36eeeb721fff8ba8ae","repo":"OneBusAway/maglev"}
 {"first_pr_at":"2026-10-16T10:06:44","login_hash":"d889fe062495f1ca9830840048d3761b","repo":"OneBusAway/maglev"}
 {"first_pr_at":"2026-11-26T03:25:26","login_hash":"dd7b4f32a9896ba2cd5504e00b5b26a2","repo":"OneBusAway/maglev"}
+{"first_pr_at":"2026-12-11T18:21:15","login_hash":"e58d4d76059e0e3757b01a87f59fd14a","repo":"OneBusAway/maglev"}
 {"first_pr_at":"2026-10-20T19:00:29","login_hash":"f0938cc60bd1e2a1390372f3634d1fc4","repo":"OneBusAway/maglev"}
 {"first_pr_at":"2026-11-09T18:53:34","login_hash":"fc1ca58f63f597ce21cfcfd28c7caf1e","repo":"OneBusAway/maglev"}
 {"first_pr_at":"2026-11-07T08:13:02","login_hash":"003af802ff6865ac8a3480d946029071","repo":"RocketChat/Rocket.Chat"}
@@ -266,6 +271,7 @@
 {"first_pr_at":"2026-10-16T17:14:40","login_hash":"2446072ddddc27a4356f35f1f680ea25","repo":"RocketChat/Rocket.Chat"}
 {"first_pr_at":"2026-09-26T17:41:16","login_hash":"24869f78d65c8993d1b66051f17941b7","repo":"RocketChat/Rocket.Chat"}
 {"first_pr_at":"2026-10-16T17:00:53","login_hash":"26dcccf9f84b132af4ef2e9e0708b73a","repo":"RocketChat/Rocket.Chat"}
+{"first_pr_at":"2026-12-12T10:30:40","login_hash":"2714521c2f879df45cf253e43347e380","repo":"RocketChat/Rocket.Chat"}
 {"first_pr_at":"2026-10-18T04:03:22","login_hash":"27a093ab3042ea97db2135e26a752eda","repo":"RocketChat/Rocket.Chat"}
 {"first_pr_at":"2026-11-24T08:16:43","login_hash":"28f2ce41b70aa2234e92c870b82c47bf","repo":"RocketChat/Rocket.Chat"}
 {"first_pr_at":"2026-12-02T19:55:07","login_hash":"29f52dac2961aaa0bbb62f6f0f9f4ce8","repo":"RocketChat/Rocket.Chat"}
@@ -318,6 +324,7 @@
 {"first_pr_at":"2026-10-06T00:39:45","login_hash":"63885e65ead4b2d8e02e04f0f1028744","repo":"RocketChat/Rocket.Chat"}
 {"first_pr_at":"2026-10-30T17:45:06","login_hash":"6494311149e803024fc39a65558a5e5b","repo":"RocketChat/Rocket.Chat"}
 {"first_pr_at":"2026-10-27T17:50:58","login_hash":"656975bec5324037ce187bb43ad8e1cc","repo":"RocketChat/Rocket.Chat"}
+{"first_pr_at":"2026-12-12T12:00:53","login_hash":"6574496d2d9bdb2a01929c0c6497b574","repo":"RocketChat/Rocket.Chat"}
 {"first_pr_at":"2026-11-30T08:54:35","login_hash":"6819089c6ecf5aaf2a1aed9edc3ee4a6","repo":"RocketChat/Rocket.Chat"}
 {"first_pr_at":"2026-10-14T16:42:50","login_hash":"681ed1c664efd89cb5762f21e490fc9f","repo":"RocketChat/Rocket.Chat"}
 {"first_pr_at":"2026-12-09T06:36:46","login_hash":"688c43d035cd852b62abde1f6dabca6f","repo":"RocketChat/Rocket.Chat"}
@@ -360,6 +367,7 @@
 {"first_pr_at":"2026-10-25T12:47:50","login_hash":"9792aa4fd010634a624be5ffd32f0552","repo":"RocketChat/Rocket.Chat"}
 {"first_pr_at":"2026-10-30T14:01:50","login_hash":"97b980504e7769460ef066c5a544605f","repo":"RocketChat/Rocket.Chat"}
 {"first_pr_at":"2026-11-07T17:03:23","login_hash":"97f7446ac6afa6d98d4927ada176dbdc","repo":"RocketChat/Rocket.Chat"}
+{"first_pr_at":"2026-12-12T09:38:56","login_hash":"9849c19caa56995809fef186e122a800","repo":"RocketChat/Rocket.Chat"}
 {"first_pr_at":"2026-10-17T06:06:57","login_hash":"9a0cad1d8eab8067da8f726f6f7772ff","repo":"RocketChat/Rocket.Chat"}
 {"first_pr_at":"2026-11-28T14:25:51","login_hash":"9ba22bc6c93c42d8eba5994bed14b048","repo":"RocketChat/Rocket.Chat"}
 {"first_pr_at":"2026-10-21T15:54:45","login_hash":"9cc07ba7de1d642bc1a336a7b3793fe8","repo":"RocketChat/Rocket.Chat"}
@@ -480,6 +488,7 @@
 {"first_pr_at":"2026-09-30T08:30:57","login_hash":"6e3d4c17dc2f5c012e8408a554cd16d1","repo":"aboutcode-org/scancode-toolkit"}
 {"first_pr_at":"2026-11-13T10:52:46","login_hash":"6ee6e3299b620b7a38e7b64b3b788c5c","repo":"aboutcode-org/scancode-toolkit"}
 {"first_pr_at":"2026-09-08T17:34:12","login_hash":"6fdf04167a793de527c521826876db29","repo":"aboutcode-org/scancode-toolkit"}
+{"first_pr_at":"2026-12-12T04:40:29","login_hash":"718cff165d6311569a91499a825317a1","repo":"aboutcode-org/scancode-toolkit"}
 {"first_pr_at":"2026-09-11T09:38:22","login_hash":"718f6982ac0f94c6256b7e5cfa984a3f","repo":"aboutcode-org/scancode-toolkit"}
 {"first_pr_at":"2026-12-01T11:01:09","login_hash":"732e54ad1691c64f8345b34f3431cb13","repo":"aboutcode-org/scancode-toolkit"}
 {"first_pr_at":"2026-09-17T17:46:25","login_hash":"7415b349f14f98a8557d8f4f43433a7f","repo":"aboutcode-org/scancode-toolkit"}
@@ -531,6 +540,7 @@
 {"first_pr_at":"2026-09-11T16:21:13","login_hash":"e6801b34256e174094b1f2eea1103ce8","repo":"aboutcode-org/scancode-toolkit"}
 {"first_pr_at":"2026-10-14T09:00:33","login_hash":"e97686d80b57f214995621fc51796fa3","repo":"aboutcode-org/scancode-toolkit"}
 {"first_pr_at":"2026-03-27T10:38:23","login_hash":"ebf71800fb97b5089c87c6d7db5d4b3c","repo":"aboutcode-org/scancode-toolkit"}
+{"first_pr_at":"2026-12-11T19:43:15","login_hash":"ee38ba75a610da55e8796c8ac92b85c3","repo":"aboutcode-org/scancode-toolkit"}
 {"first_pr_at":"2026-08-03T05:00:41","login_hash":"ee62174b9a90d4d9c13139ca54eef485","repo":"aboutcode-org/scancode-toolkit"}
 {"first_pr_at":"2026-12-02T13:34:45","login_hash":"f4355dfab62be3ad26ba1e07f359a444","repo":"aboutcode-org/scancode-toolkit"}
 {"first_pr_at":"2026-11-03T16:33:49","login_hash":"f700797acbf9bb953b0de3172d71f4d7","repo":"aboutcode-org/scancode-toolkit"}
@@ -696,6 +706,7 @@
 {"first_pr_at":"2026-07-23T15:50:15","login_hash":"c2ecb5fd7714098bdefbcf82411bd865","repo":"checkstyle/checkstyle"}
 {"first_pr_at":"2026-09-20T20:36:26","login_hash":"c7ac6335807b6a2d5f64b8fb14505d97","repo":"checkstyle/checkstyle"}
 {"first_pr_at":"2026-10-29T16:36:09","login_hash":"c9407cfe1dc89695c75a5709e60d4902","repo":"checkstyle/checkstyle"}
+{"first_pr_at":"2026-12-12T10:04:16","login_hash":"cef448b6457c5565870efc4e9f21f69f","repo":"checkstyle/checkstyle"}
 {"first_pr_at":"2026-10-05T16:03:48","login_hash":"cfbddf1ce796caed9db568257999e56e","repo":"checkstyle/checkstyle"}
 {"first_pr_at":"2026-11-15T14:14:03","login_hash":"d04ff73f1c854ef2660a587cac51d61e","repo":"checkstyle/checkstyle"}
 {"first_pr_at":"2026-07-27T17:52:16","login_hash":"d50ff157ea04016b5aec93c552fc9c3f","repo":"checkstyle/checkstyle"}
@@ -740,6 +751,7 @@
 {"first_pr_at":"2026-12-11T07:17:01","login_hash":"1ba685d299074c7ee0757cfaa774a069","repo":"deepchem/deepchem"}
 {"first_pr_at":"2026-07-23T23:45:12","login_hash":"1f9967ef79cafb25ff6bdd6d1755fa4c","repo":"deepchem/deepchem"}
 {"first_pr_at":"2026-07-13T16:44:38","login_hash":"20961e7df34015bf6ebc6334efa48cca","repo":"deepchem/deepchem"}
+{"first_pr_at":"2026-12-12T06:35:45","login_hash":"21ad2288bab19445ccc9484a60b57cd0","repo":"deepchem/deepchem"}
 {"first_pr_at":"2026-11-30T23:06:09","login_hash":"229c1db403d8e213bb3998a21752c827","repo":"deepchem/deepchem"}
 {"first_pr_at":"2026-12-03T21:05:52","login_hash":"27b42c09492db3489b8aff6c3f6a0ea6","repo":"deepchem/deepchem"}
 {"first_pr_at":"2026-10-30T03:20:58","login_hash":"306dcd29030ab47e8184bca092a71cc7","repo":"deepchem/deepchem"}
@@ -855,6 +867,7 @@
 {"first_pr_at":"2026-12-10T20:30:34","login_hash":"0dc71924a9c4d94c07b676dc5e10541f","repo":"django/django"}
 {"first_pr_at":"2026-10-03T18:33:32","login_hash":"0e4eebdcab6c152ea22bfee2a00d7c3b","repo":"django/django"}
 {"first_pr_at":"2026-09-21T10:58:08","login_hash":"0efdbf2a539a9890c608e452840c5937","repo":"django/django"}
+{"first_pr_at":"2026-12-12T01:19:52","login_hash":"108d45ec1b8652dd5e9035d9cb18466c","repo":"django/django"}
 {"first_pr_at":"2026-11-06T22:01:56","login_hash":"123dcf0c21f56b69dbc9da48247f03d6","repo":"django/django"}
 {"first_pr_at":"2026-09-10T08:37:18","login_hash":"1356e914de6b46f80d4e2a77776a5fab","repo":"django/django"}
 {"first_pr_at":"2026-12-10T03:58:34","login_hash":"13bad78e128669d0e275e81d9e2056df","repo":"django/django"}
@@ -1059,6 +1072,7 @@
 {"first_pr_at":"2026-07-13T07:09:48","login_hash":"08616006f26c3b153ea3bcf2a222f0dc","repo":"foss42/apidash"}
 {"first_pr_at":"2026-11-12T15:25:00","login_hash":"08c201af46435174097810936b34ef2c","repo":"foss42/apidash"}
 {"first_pr_at":"2026-10-07T20:02:57","login_hash":"0964998465b9946b22826738b9a41c1a","repo":"foss42/apidash"}
+{"first_pr_at":"2026-12-11T16:08:59","login_hash":"09e79b4881c584a3cef6c68ca948c5f5","repo":"foss42/apidash"}
 {"first_pr_at":"2026-12-10T13:30:43","login_hash":"0dfabf49ca0cd4163216168149fcfa40","repo":"foss42/apidash"}
 {"first_pr_at":"2026-09-22T06:23:42","login_hash":"10ce8e2bd1fb5424aa0ccb1b1cd33019","repo":"foss42/apidash"}
 {"first_pr_at":"2026-07-11T05:06:32","login_hash":"1154ae01f1318c4f00f6a5302d349a29","repo":"foss42/apidash"}
@@ -1122,6 +1136,7 @@
 {"first_pr_at":"2026-09-13T17:10:08","login_hash":"bde5cc9da2e4a29343f8b185516088a0","repo":"foss42/apidash"}
 {"first_pr_at":"2026-02-22T16:27:31","login_hash":"be53eee65049ff268ccf714dab0599d8","repo":"foss42/apidash"}
 {"first_pr_at":"2026-02-22T00:08:31","login_hash":"c046d02b528a1f206becb76e7c7da155","repo":"foss42/apidash"}
+{"first_pr_at":"2026-12-11T20:26:32","login_hash":"c373ec98b8d484571846c524556a0bc5","repo":"foss42/apidash"}
 {"first_pr_at":"2026-03-06T17:36:24","login_hash":"c539a042c48756aef2f9f770cc110fc2","repo":"foss42/apidash"}
 {"first_pr_at":"2026-03-30T09:18:41","login_hash":"ca4947f644f9223e8b8c11c797cefe3f","repo":"foss42/apidash"}
 {"first_pr_at":"2026-11-02T16:20:59","login_hash":"d26027b3070a2d3adadd26965ffa952e","repo":"foss42/apidash"}
@@ -1144,6 +1159,7 @@
 {"first_pr_at":"2026-10-21T06:45:54","login_hash":"fadd95d17caf0ab10d8250ed8de6da70","repo":"foss42/apidash"}
 {"first_pr_at":"2026-10-20T17:53:14","login_hash":"013b3158df26233b4a53f7f72cdee24c","repo":"google-gemini/gemini-cli"}
 {"first_pr_at":"2026-09-17T11:16:57","login_hash":"0278d108fec480a08a957de0eac5ff89","repo":"google-gemini/gemini-cli"}
+{"first_pr_at":"2026-12-12T02:49:22","login_hash":"02f2e356bf477ace97cfc26d4e1c8c6b","repo":"google-gemini/gemini-cli"}
 {"first_pr_at":"2026-09-28T08:08:57","login_hash":"0303d165d2d22af0a3ae31e4771887bc","repo":"google-gemini/gemini-cli"}
 {"first_pr_at":"2026-11-28T18:51:55","login_hash":"05ad07298b8aee677b1a90856d3a50cf","repo":"google-gemini/gemini-cli"}
 {"first_pr_at":"2026-10-10T04:14:31","login_hash":"090f279fb3fb57615681984041f30d94","repo":"google-gemini/gemini-cli"}
@@ -1152,6 +1168,7 @@
 {"first_pr_at":"2026-11-13T12:43:57","login_hash":"0cb4922d3a359334dd6595aac9ce2ec9","repo":"google-gemini/gemini-cli"}
 {"first_pr_at":"2026-09-27T08:50:04","login_hash":"0e4eebdcab6c152ea22bfee2a00d7c3b","repo":"google-gemini/gemini-cli"}
 {"first_pr_at":"2026-10-16T02:53:23","login_hash":"0e752518d17137f8bd1ee00de497306c","repo":"google-gemini/gemini-cli"}
+{"first_pr_at":"2026-12-12T14:54:46","login_hash":"0f00258a6bfe93016907cfa381d7f0be","repo":"google-gemini/gemini-cli"}
 {"first_pr_at":"2026-10-02T01:02:55","login_hash":"0ffed6e96272a8c529175441528b41e1","repo":"google-gemini/gemini-cli"}
 {"first_pr_at":"2026-12-01T13:55:07","login_hash":"111ba778e327796b0d12ebf0a6800686","repo":"google-gemini/gemini-cli"}
 {"first_pr_at":"2026-11-29T14:28:37","login_hash":"1215c3753f388003790f20ffdabf0cc1","repo":"google-gemini/gemini-cli"}
@@ -1161,6 +1178,7 @@
 {"first_pr_at":"2026-11-13T06:33:32","login_hash":"165a20ea7dca3d3e1bb8337d2ca11a2e","repo":"google-gemini/gemini-cli"}
 {"first_pr_at":"2026-10-25T11:54:14","login_hash":"1678508c7cb3bc84e0746db42ce1abe3","repo":"google-gemini/gemini-cli"}
 {"first_pr_at":"2026-10-13T18:09:19","login_hash":"16e6141c1556ba53d1fa608132abb3e0","repo":"google-gemini/gemini-cli"}
+{"first_pr_at":"2026-12-12T13:46:50","login_hash":"173b4a37c7cf090673b61b1640b8fac8","repo":"google-gemini/gemini-cli"}
 {"first_pr_at":"2026-12-09T09:33:32","login_hash":"177c3ece3b6d601801a020eb8a03744d","repo":"google-gemini/gemini-cli"}
 {"first_pr_at":"2026-12-08T13:05:08","login_hash":"18f41a223f3780f52527111160d7b693","repo":"google-gemini/gemini-cli"}
 {"first_pr_at":"2026-10-02T04:17:12","login_hash":"1a94aa36e7fd003fe8e9875e48baade7","repo":"google-gemini/gemini-cli"}
@@ -1168,6 +1186,7 @@
 {"first_pr_at":"2026-09-26T15:24:13","login_hash":"1bde138a02a2c29d2f3ffca3f2e7f151","repo":"google-gemini/gemini-cli"}
 {"first_pr_at":"2026-12-08T21:01:30","login_hash":"1c007f20374a122a32cb156311f46919","repo":"google-gemini/gemini-cli"}
 {"first_pr_at":"2026-10-25T15:40:40","login_hash":"1eff892409baa6524f0a15472a121196","repo":"google-gemini/gemini-cli"}
+{"first_pr_at":"2026-12-11T19:16:52","login_hash":"21e5242999745168a1d395540842b93a","repo":"google-gemini/gemini-cli"}
 {"first_pr_at":"2026-10-20T15:40:33","login_hash":"227ac88ef653094ed248f38a7c950e6c","repo":"google-gemini/gemini-cli"}
 {"first_pr_at":"2026-12-09T08:55:52","login_hash":"2378600775b34215eb8f5fd7afb9c0bd","repo":"google-gemini/gemini-cli"}
 {"first_pr_at":"2026-10-14T03:26:06","login_hash":"2414432a601eda4324b80235a93bf396","repo":"google-gemini/gemini-cli"}
@@ -1181,6 +1200,7 @@
 {"first_pr_at":"2026-11-14T04:16:59","login_hash":"2d6d2bcafc38f107c897f263f2e5cb2f","repo":"google-gemini/gemini-cli"}
 {"first_pr_at":"2026-12-10T07:09:36","login_hash":"2e546d0a171bcdf0e6d47cfcd60698f8","repo":"google-gemini/gemini-cli"}
 {"first_pr_at":"2026-11-18T08:51:53","login_hash":"2f0f04542ffbc53e1f825f40c146f28d","repo":"google-gemini/gemini-cli"}
+{"first_pr_at":"2026-12-12T07:04:42","login_hash":"2f4f1fd588dc4bc133f4f769762e5d7c","repo":"google-gemini/gemini-cli"}
 {"first_pr_at":"2026-10-21T19:21:50","login_hash":"303c1d6c3a70bcc8d42319bb45c336ae","repo":"google-gemini/gemini-cli"}
 {"first_pr_at":"2026-12-07T11:12:32","login_hash":"305bdf66b23bff00fa14878c6a03f9d0","repo":"google-gemini/gemini-cli"}
 {"first_pr_at":"2026-11-11T13:01:27","login_hash":"313a93175bf8304167e11790a4a69e4c","repo":"google-gemini/gemini-cli"}
@@ -1232,6 +1252,7 @@
 {"first_pr_at":"2026-11-25T03:08:24","login_hash":"5f8cd84bcf476e4dee3c95f6de25874f","repo":"google-gemini/gemini-cli"}
 {"first_pr_at":"2026-11-28T02:25:42","login_hash":"617d1a6b6f773634d5756bb26208d602","repo":"google-gemini/gemini-cli"}
 {"first_pr_at":"2026-11-16T05:12:00","login_hash":"618d31a44ca63dd9bddae23c9b2af0a5","repo":"google-gemini/gemini-cli"}
+{"first_pr_at":"2026-12-12T01:40:47","login_hash":"6391415da0ea2824cb0074de09d0d7ce","repo":"google-gemini/gemini-cli"}
 {"first_pr_at":"2026-10-15T14:09:22","login_hash":"63abf3308f0c97849a76e90def15a955","repo":"google-gemini/gemini-cli"}
 {"first_pr_at":"2026-12-05T13:27:12","login_hash":"6421ca38e40b31995ac596a86acd622b","repo":"google-gemini/gemini-cli"}
 {"first_pr_at":"2026-10-28T15:42:08","login_hash":"64ca0d612ff2a02e6ec23e247c0a9db5","repo":"google-gemini/gemini-cli"}
@@ -1340,6 +1361,7 @@
 {"first_pr_at":"2026-12-10T20:01:02","login_hash":"d09dc03d37593bf5964009dfd0b55933","repo":"google-gemini/gemini-cli"}
 {"first_pr_at":"2026-11-25T01:35:54","login_hash":"d2495f4744f5551bce732c4945dd6eda","repo":"google-gemini/gemini-cli"}
 {"first_pr_at":"2026-11-02T17:18:16","login_hash":"d26027b3070a2d3adadd26965ffa952e","repo":"google-gemini/gemini-cli"}
+{"first_pr_at":"2026-12-12T10:01:02","login_hash":"d2ecee2af87e071b62f8f020ce475118","repo":"google-gemini/gemini-cli"}
 {"first_pr_at":"2026-12-05T16:27:20","login_hash":"d3239b90a019beb8563093e988a2a57d","repo":"google-gemini/gemini-cli"}
 {"first_pr_at":"2026-09-23T07:43:49","login_hash":"d3e559ae70db395d4315d204d37becb6","repo":"google-gemini/gemini-cli"}
 {"first_pr_at":"2026-11-25T01:27:30","login_hash":"d4604addae512e93ccd8e5ac1f26ba02","repo":"google-gemini/gemini-cli"}
@@ -1405,6 +1427,7 @@
 {"first_pr_at":"2026-11-20T06:32:57","login_hash":"3fa6694bae152f113026550892607f5e","repo":"kubeflow/pipelines"}
 {"first_pr_at":"2026-09-30T07:41:27","login_hash":"478fa498f629f3000ec47c396ee07331","repo":"kubeflow/pipelines"}
 {"first_pr_at":"2026-10-22T05:27:30","login_hash":"4d27fb8542b5c63d003a27e2309f28a4","repo":"kubeflow/pipelines"}
+{"first_pr_at":"2026-12-12T13:43:48","login_hash":"5811ba7aab4814c3f7a3ed3719b8a989","repo":"kubeflow/pipelines"}
 {"first_pr_at":"2026-10-04T07:33:17","login_hash":"5eac2ef65d63dfa7532c2830bbf0bc65","repo":"kubeflow/pipelines"}
 {"first_pr_at":"2026-11-27T01:17:34","login_hash":"61d444619e086ad80c8c225e1432964e","repo":"kubeflow/pipelines"}
 {"first_pr_at":"2026-11-01T09:21:01","login_hash":"638ea3b12af73025126461350df56581","repo":"kubeflow/pipelines"}
@@ -1524,6 +1547,7 @@
 {"first_pr_at":"2026-11-25T13:08:51","login_hash":"e92692fe2431f6775e6d0592cf47a06c","repo":"kubeflow/trainer"}
 {"first_pr_at":"2026-11-16T12:23:34","login_hash":"ead33990cdcadc06aed85664e4e3644c","repo":"kubeflow/trainer"}
 {"first_pr_at":"2026-09-23T19:31:34","login_hash":"eebe771109ec6f1a687c32ecc961f7ee","repo":"kubeflow/trainer"}
+{"first_pr_at":"2026-12-11T19:05:40","login_hash":"efe19cd5d11836072011377193767d51","repo":"kubeflow/trainer"}
 {"first_pr_at":"2026-10-28T10:20:53","login_hash":"f0a4d174dade36752da51c3b49a50a42","repo":"kubeflow/trainer"}
 {"first_pr_at":"2026-11-15T08:38:14","login_hash":"f113fdf6ac501cb9a9bc46114be97965","repo":"kubeflow/trainer"}
 {"first_pr_at":"2026-12-09T13:31:25","login_hash":"f2cf1b94fb7256524cf10a6362f08de3","repo":"kubeflow/trainer"}
@@ -1557,6 +1581,7 @@
 {"first_pr_at":"2026-10-07T17:51:47","login_hash":"51f7cec8ad77148472ae7f3950acb894","repo":"kubevirt/kubevirt"}
 {"first_pr_at":"2026-11-15T16:20:35","login_hash":"5219a7483e842d37c24cc03ae063b6d6","repo":"kubevirt/kubevirt"}
 {"first_pr_at":"2026-12-02T03:38:37","login_hash":"544b63a4c319478708374b421f25b514","repo":"kubevirt/kubevirt"}
+{"first_pr_at":"2026-12-11T22:08:11","login_hash":"54a7749c3a70c245eee7774b249ef52a","repo":"kubevirt/kubevirt"}
 {"first_pr_at":"2026-10-01T19:14:09","login_hash":"54ad26d96b8c56e851ac50a4f24d90b4","repo":"kubevirt/kubevirt"}
 {"first_pr_at":"2026-12-02T03:29:26","login_hash":"54fb89c431ca7db539cf82c54fd8df36","repo":"kubevirt/kubevirt"}
 {"first_pr_at":"2026-11-17T09:08:50","login_hash":"55b12c1095a04d372ca002246b26fa77","repo":"kubevirt/kubevirt"}
@@ -1694,6 +1719,7 @@
 {"first_pr_at":"2026-10-18T18:47:57","login_hash":"6c630b0114be634d06a75ab631ed0586","repo":"meshery/meshery"}
 {"first_pr_at":"2026-11-11T20:30:03","login_hash":"6cc3a1f055e871bf5d2faee18b6dabfa","repo":"meshery/meshery"}
 {"first_pr_at":"2026-11-25T07:51:24","login_hash":"6d57c93ba7f81abf27e0c83c653f562f","repo":"meshery/meshery"}
+{"first_pr_at":"2026-12-11T21:12:51","login_hash":"6e2817d975e9c019c033de8540f549af","repo":"meshery/meshery"}
 {"first_pr_at":"2026-10-31T19:48:35","login_hash":"6f647fe83bf4da41e0ba20ab7bf3f2cd","repo":"meshery/meshery"}
 {"first_pr_at":"2026-11-27T09:55:02","login_hash":"7084db5147fc39e643917892dea56c76","repo":"meshery/meshery"}
 {"first_pr_at":"2026-12-03T23:50:17","login_hash":"730f455725ada5de79f1e3c17449d0f7","repo":"meshery/meshery"}
@@ -1713,12 +1739,14 @@
 {"first_pr_at":"2026-10-28T14:26:19","login_hash":"82fbcf73bc2e1db732d785911b73d464","repo":"meshery/meshery"}
 {"first_pr_at":"2026-10-04T18:26:42","login_hash":"84e53d586a0c3beecc0d6d1dd1c27807","repo":"meshery/meshery"}
 {"first_pr_at":"2026-10-24T19:51:07","login_hash":"857e888923ad054eed5262d723281d2a","repo":"meshery/meshery"}
+{"first_pr_at":"2026-12-11T18:06:50","login_hash":"859d6b1d3b6da3809cdfb7e248f90164","repo":"meshery/meshery"}
 {"first_pr_at":"2026-10-05T04:47:16","login_hash":"86cabb4c11f8aae779a887347940b8e2","repo":"meshery/meshery"}
 {"first_pr_at":"2026-11-20T14:34:29","login_hash":"89b03e7a0f78fa5612cf0c1734d33866","repo":"meshery/meshery"}
 {"first_pr_at":"2026-11-20T18:52:46","login_hash":"8a3f1fcce74a12d53a1bc7bebfd2d6a8","repo":"meshery/meshery"}
 {"first_pr_at":"2026-10-14T10:47:24","login_hash":"8b89d198c322c9dd919271dbbd622323","repo":"meshery/meshery"}
 {"first_pr_at":"2026-11-27T00:22:58","login_hash":"8bb1b8b6a23ba5a37843bb0564a01249","repo":"meshery/meshery"}
 {"first_pr_at":"2026-11-03T20:25:08","login_hash":"8c21eeab73eaec593d96b2c3c9f6c6ac","repo":"meshery/meshery"}
+{"first_pr_at":"2026-12-12T06:40:12","login_hash":"8c371cefdc881d5282ea3b29b1fa4eb8","repo":"meshery/meshery"}
 {"first_pr_at":"2026-09-26T11:42:12","login_hash":"8cdf27e9c4159d18274fb5f90ba48125","repo":"meshery/meshery"}
 {"first_pr_at":"2026-12-01T17:16:08","login_hash":"8ddb49645d39430b0fbdc78a4369d0e8","repo":"meshery/meshery"}
 {"first_pr_at":"2026-12-11T11:03:07","login_hash":"900b794cb8013927bc718f2079f811cf","repo":"meshery/meshery"}
@@ -1733,6 +1761,7 @@
 {"first_pr_at":"2026-12-09T09:54:35","login_hash":"973d6abe5ce8ea52dba50346fb2125a4","repo":"meshery/meshery"}
 {"first_pr_at":"2026-10-31T17:27:37","login_hash":"9836b33b845bc379674f919f25f15702","repo":"meshery/meshery"}
 {"first_pr_at":"2026-10-04T18:25:31","login_hash":"9840b2ae4f7a3101c8f06841d5b8f70f","repo":"meshery/meshery"}
+{"first_pr_at":"2026-12-12T10:14:58","login_hash":"9849c19caa56995809fef186e122a800","repo":"meshery/meshery"}
 {"first_pr_at":"2026-10-19T13:11:35","login_hash":"98ab1e1888d4572bfeee8b60591513c2","repo":"meshery/meshery"}
 {"first_pr_at":"2026-09-22T23:14:09","login_hash":"992d48719fe98a9764edcf86aa72a5a2","repo":"meshery/meshery"}
 {"first_pr_at":"2026-11-04T18:58:06","login_hash":"9950b1397173710e27a58ba5635e9a04","repo":"meshery/meshery"}
@@ -1744,6 +1773,7 @@
 {"first_pr_at":"2026-11-18T18:24:49","login_hash":"a00bec73a712eb2c8df04978f3e969e8","repo":"meshery/meshery"}
 {"first_pr_at":"2026-11-24T07:22:36","login_hash":"a0d5bf9a950e1bacb7c204070daa9ef6","repo":"meshery/meshery"}
 {"first_pr_at":"2026-11-28T20:21:33","login_hash":"a77442bd2aa718665df700e280d485a7","repo":"meshery/meshery"}
+{"first_pr_at":"2026-12-12T13:19:31","login_hash":"a90b06a0cba5ced3ce4bbe16e1a761ee","repo":"meshery/meshery"}
 {"first_pr_at":"2026-12-07T12:38:28","login_hash":"a91c24956ac1008b9d7a6795837d90fe","repo":"meshery/meshery"}
 {"first_pr_at":"2026-11-27T12:08:56","login_hash":"aa96d319262569cbac6fa3818d14b573","repo":"meshery/meshery"}
 {"first_pr_at":"2026-09-29T20:38:51","login_hash":"aaad48b5c2269e9b3ac09a966d3465ed","repo":"meshery/meshery"}
@@ -1770,6 +1800,7 @@
 {"first_pr_at":"2026-10-30T20:35:01","login_hash":"ba214c3571f940f5279a8a165941f2c2","repo":"meshery/meshery"}
 {"first_pr_at":"2026-12-05T13:09:41","login_hash":"ba818252eacfdf76f97373d0971ed09f","repo":"meshery/meshery"}
 {"first_pr_at":"2026-10-31T14:45:13","login_hash":"ba94078dbc7eb77a8df73a2172c3c5f3","repo":"meshery/meshery"}
+{"first_pr_at":"2026-12-12T10:36:51","login_hash":"bd3ad97ee18658bf18db752d8cc60316","repo":"meshery/meshery"}
 {"first_pr_at":"2026-12-11T06:15:07","login_hash":"bd79487782351a4243e9dbd4cce08d84","repo":"meshery/meshery"}
 {"first_pr_at":"2026-10-08T16:30:08","login_hash":"bdc69d67ac47176ffbc9ba464990cdb9","repo":"meshery/meshery"}
 {"first_pr_at":"2026-11-10T13:59:51","login_hash":"bde41e9a4bd0fc5b63c1fbc1b86420ad","repo":"meshery/meshery"}
@@ -1799,6 +1830,7 @@
 {"first_pr_at":"2026-10-16T13:52:40","login_hash":"e07f10acc320d052a8205671624222b0","repo":"meshery/meshery"}
 {"first_pr_at":"2026-12-01T10:55:11","login_hash":"e13f4dc3a0f6a27116ed9843d42a9eef","repo":"meshery/meshery"}
 {"first_pr_at":"2026-12-05T11:18:51","login_hash":"e15510ff3e77e25740f7dc94c7781595","repo":"meshery/meshery"}
+{"first_pr_at":"2026-12-12T13:33:04","login_hash":"e3c62d70e1d06ff7ba0cd6d5ceec523b","repo":"meshery/meshery"}
 {"first_pr_at":"2026-11-10T19:11:59","login_hash":"e445ecfb321ecb46d2f922784a42da0c","repo":"meshery/meshery"}
 {"first_pr_at":"2026-11-19T19:42:30","login_hash":"e53b2df307761a799853b24bfd85b2b5","repo":"meshery/meshery"}
 {"first_pr_at":"2026-11-25T08:08:26","login_hash":"e592f655bd9e791deddf3d481496e03f","repo":"meshery/meshery"}
@@ -1811,6 +1843,7 @@
 {"first_pr_at":"2026-11-29T10:29:16","login_hash":"e9e22c0a94193d2304cf2047dbadfa1f","repo":"meshery/meshery"}
 {"first_pr_at":"2026-10-26T13:53:23","login_hash":"ecdb9ecd3c4b9de6647ac7214f34b8ac","repo":"meshery/meshery"}
 {"first_pr_at":"2026-12-07T06:56:03","login_hash":"ed361dfe5c7f522cc0cac7eef0a3824e","repo":"meshery/meshery"}
+{"first_pr_at":"2026-12-11T16:17:16","login_hash":"ed7afe4235b2ea3cd25b825d14b45954","repo":"meshery/meshery"}
 {"first_pr_at":"2026-09-29T15:57:52","login_hash":"ef530735ebe44b4e75bf4db315a86ec3","repo":"meshery/meshery"}
 {"first_pr_at":"2026-11-03T11:17:55","login_hash":"efe9bf3ccf4c5f185558f1ca114670f5","repo":"meshery/meshery"}
 {"first_pr_at":"2026-12-05T17:59:09","login_hash":"f020a4274ec066f77576ccf0799ccda8","repo":"meshery/meshery"}
@@ -1830,7 +1863,9 @@
 {"first_pr_at":"2026-11-27T15:20:16","login_hash":"ff72de02ea57524a06939d9f93c5ebe6","repo":"meshery/meshery"}
 {"first_pr_at":"2026-12-10T13:46:26","login_hash":"01e2c2ca8e4958eb3215a9bfae656e05","repo":"metabrainz/listenbrainz-server"}
 {"first_pr_at":"2026-08-27T10:59:48","login_hash":"02271db4c485f8700800221773ccb6e5","repo":"metabrainz/listenbrainz-server"}
+{"first_pr_at":"2026-12-11T18:22:23","login_hash":"02680ad7f6e25c41299057085356003a","repo":"metabrainz/listenbrainz-server"}
 {"first_pr_at":"2026-10-13T15:25:00","login_hash":"04b4f9b823afbb25f0ee79510bb52789","repo":"metabrainz/listenbrainz-server"}
+{"first_pr_at":"2026-12-12T08:51:16","login_hash":"0621f5b750d9a816ba12aa22e21b761a","repo":"metabrainz/listenbrainz-server"}
 {"first_pr_at":"2026-12-05T23:56:13","login_hash":"0787c6f9924d4ea09bc48ecbd2a6d780","repo":"metabrainz/listenbrainz-server"}
 {"first_pr_at":"2026-11-15T13:21:24","login_hash":"1bb9af3b1304ee90f9148a72c8f4ea7e","repo":"metabrainz/listenbrainz-server"}
 {"first_pr_at":"2026-12-02T18:56:09","login_hash":"29cf5cc3e618ec1b2686af258d4400d2","repo":"metabrainz/listenbrainz-server"}
@@ -1915,6 +1950,7 @@
 {"first_pr_at":"2026-02-21T13:42:07","login_hash":"cb743040267de5df52edf5ce1fdbce7b","repo":"mllam/neural-lam"}
 {"first_pr_at":"2026-10-24T17:02:53","login_hash":"d38393986afec7159e3f21ab5f90fabd","repo":"mllam/neural-lam"}
 {"first_pr_at":"2026-10-29T11:03:46","login_hash":"e3e7c0e1e7bca369532b6f89f0145c47","repo":"mllam/neural-lam"}
+{"first_pr_at":"2026-12-12T07:01:38","login_hash":"e6df403f12da534515dd7a9a8f2c5ca8","repo":"mllam/neural-lam"}
 {"first_pr_at":"2026-10-19T08:24:28","login_hash":"e777dd5ba38af0110d24eb76725b1a5b","repo":"mllam/neural-lam"}
 {"first_pr_at":"2026-05-23T20:00:28","login_hash":"f13c311dc308372b344bd80e08102816","repo":"mllam/neural-lam"}
 {"first_pr_at":"2026-10-30T11:34:22","login_hash":"feb55f5ba5775d82fd20d2f53966b983","repo":"mllam/neural-lam"}
@@ -2003,6 +2039,7 @@
 {"first_pr_at":"2026-09-21T15:01:00","login_hash":"6a49f63071512d5b8fab4d12b425f8f4","repo":"openmrs/openmrs-core"}
 {"first_pr_at":"2026-12-06T13:05:58","login_hash":"6db5d49959c3b7a790dd28e76b2dd756","repo":"openmrs/openmrs-core"}
 {"first_pr_at":"2026-10-17T06:56:09","login_hash":"6ea183d19cfadeba1acbdfce5f57bb26","repo":"openmrs/openmrs-core"}
+{"first_pr_at":"2026-12-12T11:05:36","login_hash":"75dda64ae755bc9388b114b766df88d2","repo":"openmrs/openmrs-core"}
 {"first_pr_at":"2026-10-16T06:53:12","login_hash":"7791dffc000ba6e050a905d00b0cc9ab","repo":"openmrs/openmrs-core"}
 {"first_pr_at":"2026-09-29T08:58:08","login_hash":"7828fdc3dfe410b8e2178a49276b9a63","repo":"openmrs/openmrs-core"}
 {"first_pr_at":"2026-09-05T19:31:13","login_hash":"7b09b167b27454ef2a52d9f464a739d2","repo":"openmrs/openmrs-core"}
@@ -2091,6 +2128,7 @@
 {"first_pr_at":"2026-11-30T16:04:01","login_hash":"64985ed28b2c49642ce688a5e65f1c3e","repo":"oppia/oppia"}
 {"first_pr_at":"2026-11-27T20:09:45","login_hash":"672e9b1e16c8405671070578f54664c0","repo":"oppia/oppia"}
 {"first_pr_at":"2026-10-30T18:47:18","login_hash":"68a0eda330f6c99a89d89d275062fb13","repo":"oppia/oppia"}
+{"first_pr_at":"2026-12-12T10:40:59","login_hash":"6969cb3f5710bc18d0cdb15f1cdf35a7","repo":"oppia/oppia"}
 {"first_pr_at":"2026-12-11T10:03:52","login_hash":"6c53e8c24bdf271fb50ce6837bb9f12a","repo":"oppia/oppia"}
 {"first_pr_at":"2026-10-01T08:59:27","login_hash":"714cca8bda00956af98c4f3056635ca3","repo":"oppia/oppia"}
 {"first_pr_at":"2026-11-18T10:50:24","login_hash":"73b7b3618dc14b39e299ee5516c197bb","repo":"oppia/oppia"}
@@ -2180,6 +2218,7 @@
 {"first_pr_at":"2026-10-07T19:01:59","login_hash":"fef9cdec0361a8e2fac4020da9cc8ae1","repo":"oppia/oppia"}
 {"first_pr_at":"2026-10-15T16:37:04","login_hash":"ffee37c883e2e9161bdfdec847414387","repo":"oppia/oppia"}
 {"first_pr_at":"2026-11-28T18:03:45","login_hash":"00d5b7b744bc09cdf2242cdf8a746d7a","repo":"sugarlabs/musicblocks"}
+{"first_pr_at":"2026-12-12T00:48:07","login_hash":"022b2836319fdaf7f7c772832abae7f2","repo":"sugarlabs/musicblocks"}
 {"first_pr_at":"2026-10-13T17:33:13","login_hash":"06757d8ab39847a9b0b7ecc43562461b","repo":"sugarlabs/musicblocks"}
 {"first_pr_at":"2026-10-04T09:45:08","login_hash":"088b18a0da29da291916e5222c1bdd6b","repo":"sugarlabs/musicblocks"}
 {"first_pr_at":"2026-11-26T20:13:25","login_hash":"0964998465b9946b22826738b9a41c1a","repo":"sugarlabs/musicblocks"}
@@ -2223,6 +2262,7 @@
 {"first_pr_at":"2026-09-15T08:03:19","login_hash":"652132641d69f5067be0c80f049825ed","repo":"sugarlabs/musicblocks"}
 {"first_pr_at":"2026-11-25T08:48:31","login_hash":"672e9b1e16c8405671070578f54664c0","repo":"sugarlabs/musicblocks"}
 {"first_pr_at":"2026-11-15T06:19:15","login_hash":"682238e3a666227ab69c1ad16544231d","repo":"sugarlabs/musicblocks"}
+{"first_pr_at":"2026-12-11T17:46:30","login_hash":"6becd1e7506871da2c9181432412e7f3","repo":"sugarlabs/musicblocks"}
 {"first_pr_at":"2026-10-07T12:49:31","login_hash":"704ae3d9dc083f98b953ef73c00c1f1c","repo":"sugarlabs/musicblocks"}
 {"first_pr_at":"2026-11-25T03:19:21","login_hash":"710e3c6cb3d67f97db8574d60861c399","repo":"sugarlabs/musicblocks"}
 {"first_pr_at":"2026-10-26T10:19:47","login_hash":"7415b349f14f98a8557d8f4f43433a7f","repo":"sugarlabs/musicblocks"}
@@ -2241,6 +2281,7 @@
 {"first_pr_at":"2026-10-05T20:43:19","login_hash":"905f352a0d6860c567aa5212cfb2744e","repo":"sugarlabs/musicblocks"}
 {"first_pr_at":"2026-12-01T21:04:44","login_hash":"93993ecc00f6619247462df12628423e","repo":"sugarlabs/musicblocks"}
 {"first_pr_at":"2026-11-02T13:23:59","login_hash":"9535814b025c7bbdc1698ae9605deee8","repo":"sugarlabs/musicblocks"}
+{"first_pr_at":"2026-12-12T09:32:40","login_hash":"9849c19caa56995809fef186e122a800","repo":"sugarlabs/musicblocks"}
 {"first_pr_at":"2026-10-24T20:48:59","login_hash":"9cd0ae9d0b5001a2a733fb68b16c7e08","repo":"sugarlabs/musicblocks"}
 {"first_pr_at":"2026-12-02T10:57:23","login_hash":"9da9d2d34cd050ee91036d3ead6e6200","repo":"sugarlabs/musicblocks"}
 {"first_pr_at":"2026-11-19T18:27:38","login_hash":"9dc2c5552c293c9cc6aa868828170000","repo":"sugarlabs/musicblocks"}
@@ -2276,6 +2317,7 @@
 {"first_pr_at":"2026-09-07T23:34:27","login_hash":"cc38010929291e5fd5078110f292ca6b","repo":"sugarlabs/musicblocks"}
 {"first_pr_at":"2026-11-26T18:45:48","login_hash":"d009cd08303f5d6da20ab3647c724d3c","repo":"sugarlabs/musicblocks"}
 {"first_pr_at":"2026-10-04T09:17:56","login_hash":"d0b786521c6d672ba1ed1be91d37f437","repo":"sugarlabs/musicblocks"}
+{"first_pr_at":"2026-12-11T17:18:47","login_hash":"d2b2e53e5975e79f4ff78349f44337e5","repo":"sugarlabs/musicblocks"}
 {"first_pr_at":"2026-10-10T19:45:04","login_hash":"d4995b92878a87d28f759ad78390d6c7","repo":"sugarlabs/musicblocks"}
 {"first_pr_at":"2026-09-04T05:06:07","login_hash":"d751e7f734a24efd4539aed1a3f38880","repo":"sugarlabs/musicblocks"}
 {"first_pr_at":"2026-11-25T09:13:19","login_hash":"e07a87a071b5c5fbc33ba663f4c47e66","repo":"sugarlabs/musicblocks"}
@@ -2304,6 +2346,7 @@
 {"first_pr_at":"2026-11-19T16:20:24","login_hash":"085f1e196c1c614c53891de7aefa209a","repo":"zulip/zulip"}
 {"first_pr_at":"2026-12-02T16:18:41","login_hash":"08ad16a29e8988f79acfdf5d42fa686f","repo":"zulip/zulip"}
 {"first_pr_at":"2026-11-08T09:09:45","login_hash":"0b5e4a7fbde34cc66935fda2439fe07a","repo":"zulip/zulip"}
+{"first_pr_at":"2026-12-12T13:40:30","login_hash":"0c53165a7b2b7c4c8c60bd2ba4dfcee9","repo":"zulip/zulip"}
 {"first_pr_at":"2026-11-29T07:23:16","login_hash":"0d7350175b2ddec61da0730e9f34d53a","repo":"zulip/zulip"}
 {"first_pr_at":"2026-09-15T20:38:11","login_hash":"102a0df389ba4bcfd4716088aeb8681d","repo":"zulip/zulip"}
 {"first_pr_at":"2026-10-22T08:35:07","login_hash":"10448061f18612b2b2d9eb59cc1337cc","repo":"zulip/zulip"}
@@ -2361,6 +2404,7 @@
 {"first_pr_at":"2026-10-21T13:40:48","login_hash":"704175f8cb99204213a03f37a8ce45c1","repo":"zulip/zulip"}
 {"first_pr_at":"2026-12-08T05:03:33","login_hash":"70f814ae5fd8bfdd0b09fb2ac04ff45b","repo":"zulip/zulip"}
 {"first_pr_at":"2026-11-21T17:15:11","login_hash":"7125293c31877fd4b0b5f3d3c9d0882a","repo":"zulip/zulip"}
+{"first_pr_at":"2026-12-11T19:53:08","login_hash":"72a57aa883e79bac838f50dc5f5525e1","repo":"zulip/zulip"}
 {"first_pr_at":"2026-11-28T12:04:23","login_hash":"761baecf8e80d2279fe17fa77081c8ae","repo":"zulip/zulip"}
 {"first_pr_at":"2026-12-10T16:54:52","login_hash":"767baca82ce091c0fb193d0e8d2f6a42","repo":"zulip/zulip"}
 {"first_pr_at":"2026-09-29T06:24:40","login_hash":"7a571db05fb1f2408a217364e83f60da","repo":"zulip/zulip"}
@@ -2374,6 +2418,7 @@
 {"first_pr_at":"2026-12-08T17:52:36","login_hash":"884b9dcfa6e51fc9f551cbd1ec19d3bb","repo":"zulip/zulip"}
 {"first_pr_at":"2026-10-21T13:44:14","login_hash":"88664cd5ac7ad1934bc7ab4a83e2295b","repo":"zulip/zulip"}
 {"first_pr_at":"2026-10-11T11:02:31","login_hash":"895a6ecc7d6da14cbd37c67f76d0bf69","repo":"zulip/zulip"}
+{"first_pr_at":"2026-12-12T14:00:50","login_hash":"8cd8f8185423938e065043fbfc50424f","repo":"zulip/zulip"}
 {"first_pr_at":"2026-11-03T11:16:29","login_hash":"8d9ff9809fdff2ebd76ee850fd0f58ce","repo":"zulip/zulip"}
 {"first_pr_at":"2026-11-20T10:02:16","login_hash":"90581d5ae9210cec94648d166c591e61","repo":"zulip/zulip"}
 {"first_pr_at":"2026-12-01T14:23:51","login_hash":"93b871780d05734cac9a25dc707676d8","repo":"zulip/zulip"}
@@ -2401,7 +2446,9 @@
 {"first_pr_at":"2026-12-11T09:12:32","login_hash":"b963ce1527b451d6abbb230159436c82","repo":"zulip/zulip"}
 {"first_pr_at":"2026-12-02T10:36:14","login_hash":"bae5bccaf21c12fdb994945bb0a9b462","repo":"zulip/zulip"}
 {"first_pr_at":"2026-11-12T04:37:52","login_hash":"bb6809ce4cdbd9bb2690ccfaf5c54880","repo":"zulip/zulip"}
+{"first_pr_at":"2026-12-12T14:09:29","login_hash":"c05ecf40cfa3d4f99fe9693d1cbb4bc5","repo":"zulip/zulip"}
 {"first_pr_at":"2026-11-05T15:26:43","login_hash":"c1767b51e854ae134c9601f5ae938c42","repo":"zulip/zulip"}
+{"first_pr_at":"2026-12-12T10:14:38","login_hash":"c21379fe26040861976840a2c8ab4643","repo":"zulip/zulip"}
 {"first_pr_at":"2026-10-31T18:39:26","login_hash":"c73db967be441e90d1b9c3e3039314b9","repo":"zulip/zulip"}
 {"first_pr_at":"2026-11-28T06:31:34","login_hash":"c836d3cb5ae86de461851159164dd64c","repo":"zulip/zulip"}
 {"first_pr_at":"2026-12-06T03:02:15","login_hash":"cc23d9442b2bc6271ae74f5f52f5d83c","repo":"zulip/zulip"}
