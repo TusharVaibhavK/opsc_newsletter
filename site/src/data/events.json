@@ -1,6 +1,62 @@
 [
  {
   "detail": {
+   "added": [
+    "January 18 - 18:00 UTC",
+    "February 2 - 18:00 UTC",
+    "February 2 - 17",
+    "February 18 - 18:00 UTC",
+    "February 18 - March 14",
+    "March 15 - 18:00 UTC",
+    "March 30 - 18:00 UTC",
+    "April 20 - 18:00 UTC",
+    "April 29 - 18:00 UTC",
+    "April 29 - May 23",
+    "May 24",
+    "July 5 - 18:00 UTC",
+    "July 9 - 18:00 UTC",
+    "July 5 - August 15",
+    "August 16 - 23 - 18:00 UTC",
+    "August 23 - 30 - 18:00 UTC",
+    "August 23 - November 1",
+    "November 1 - 18:00 UTC",
+    "November 8 - 18:00 UTC"
+   ],
+   "dates_found": [
+    "Last updated 2026-12-09 UTC."
+   ],
+   "removed": [
+    "January 19 - 18:00 UTC",
+    "February 3 - 18:00 UTC",
+    "February 3 - 18",
+    "February 19 - 18:00 UTC",
+    "February 19 - March 15",
+    "March 16 - 18:00 UTC",
+    "March 31 - 18:00 UTC",
+    "April 21 - 18:00 UTC",
+    "April 30 - 18:00 UTC",
+    "May 1 - 24",
+    "May 25",
+    "July 6 - 18:00 UTC",
+    "July 10 - 18:00 UTC",
+    "July 6 - August 16",
+    "August 17 - 24 - 18:00 UTC",
+    "August 24 - 31 - 18:00 UTC",
+    "August 24 - November 2",
+    "November 2 - 18:00 UTC",
+    "November 9 - 18:00 UTC"
+   ]
+  },
+  "entity_slug": "gsoc",
+  "entity_type": "program",
+  "id": "8e3e4b3b94c6",
+  "kind": "program_page_changed",
+  "occurred_at": "2026-12-14T14:42:56Z",
+  "title": "Google Summer of Code page changed: 19 ideas added, 19 removed",
+  "url": "https://developers.google.com/open-source/gsoc/timeline"
+ },
+ {
+  "detail": {
    "headings": [
     "IDEA TITLE",
     "Criteria for Ideas",
