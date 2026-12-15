@@ -1,26 +1,11 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-16",
  "orgs": {
   "aboutcode": {
    "open_to_newcomers": 15,
    "shown": [
     {
-     "age_days": 686,
-     "comments": 3,
-     "created_at": "2025-01-27T13:07:53Z",
-     "labels": [
-      "easy",
-      "good first issue",
-      "package-formats"
-     ],
-     "number": 4123,
-     "repo": "aboutcode-org/scancode-toolkit",
-     "status": "discussed",
-     "title": "Support Bazel modules",
-     "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/4123"
-    },
-    {
-     "age_days": 1129,
+     "age_days": 1131,
      "comments": 5,
      "created_at": "2023-11-11T16:26:16Z",
      "labels": [
@@ -34,7 +19,7 @@
      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/3579"
     },
     {
-     "age_days": 1154,
+     "age_days": 1156,
      "comments": 4,
      "created_at": "2023-10-17T09:24:54Z",
      "labels": [
@@ -49,7 +34,7 @@
      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/3553"
     },
     {
-     "age_days": 1753,
+     "age_days": 1755,
      "comments": 3,
      "created_at": "2022-02-25T11:56:40Z",
      "labels": [
@@ -66,8 +51,8 @@
      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/2879"
     },
     {
-     "age_days": 1773,
-     "comments": 5,
+     "age_days": 1775,
+     "comments": 6,
      "created_at": "2022-02-05T07:57:45Z",
      "labels": [
       "package scan",
@@ -82,21 +67,35 @@
      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/2851"
     },
     {
-     "age_days": 3201,
-     "comments": 3,
-     "created_at": "2018-03-10T02:45:41Z",
+     "age_days": 1847,
+     "comments": 12,
+     "created_at": "2021-11-25T19:22:17Z",
      "labels": [
+      "bug",
       "license scan",
-      "new and improved data",
-      "easy",
       "good first issue",
-      "license-review"
+      "improve-license-detection"
      ],
-     "number": 974,
+     "number": 2767,
      "repo": "aboutcode-org/scancode-toolkit",
      "status": "discussed",
-     "title": "Add license id mapping for bintray license keys",
-     "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/974"
+     "title": "Incorrect RPM license detected",
+     "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/2767"
+    },
+    {
+     "age_days": 1911,
+     "comments": 8,
+     "created_at": "2021-09-22T09:27:33Z",
+     "labels": [
+      "license scan",
+      "easy",
+      "good first issue"
+     ],
+     "number": 2708,
+     "repo": "aboutcode-org/scancode-toolkit",
+     "status": "discussed",
+     "title": "Report Apache Section 4 notices separately",
+     "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/2708"
     }
    ],
    "total_open": 59
@@ -105,7 +104,7 @@
    "open_to_newcomers": 16,
    "shown": [
     {
-     "age_days": 1714,
+     "age_days": 1716,
      "comments": 2,
      "created_at": "2022-04-05T01:53:13Z",
      "labels": [
@@ -119,7 +118,7 @@
      "url": "https://github.com/deepchem/deepchem/issues/2895"
     },
     {
-     "age_days": 1776,
+     "age_days": 1778,
      "comments": 6,
      "created_at": "2022-02-02T21:28:01Z",
      "labels": [
@@ -133,35 +132,35 @@
      "url": "https://github.com/deepchem/deepchem/issues/2845"
     },
     {
-     "age_days": 3196,
-     "comments": 5,
-     "created_at": "2018-03-15T21:06:27Z",
+     "age_days": 1778,
+     "comments": 2,
+     "created_at": "2022-02-02T21:25:50Z",
      "labels": [
       "Good First Contribution",
       "Contribution Welcome"
      ],
-     "number": 1159,
+     "number": 2844,
      "repo": "deepchem/deepchem",
      "status": "discussed",
-     "title": "Document Data Requirements for out Models",
-     "url": "https://github.com/deepchem/deepchem/issues/1159"
+     "title": "Creating a TorchDrug Tutorial",
+     "url": "https://github.com/deepchem/deepchem/issues/2844"
     },
     {
-     "age_days": 3248,
+     "age_days": 1780,
      "comments": 3,
-     "created_at": "2018-01-22T17:54:20Z",
+     "created_at": "2022-01-31T19:21:45Z",
      "labels": [
       "Good First Contribution",
       "Contribution Welcome"
      ],
-     "number": 1035,
+     "number": 2841,
      "repo": "deepchem/deepchem",
      "status": "discussed",
-     "title": "Enabling dc.feat to accept lists/arrays of smiles",
-     "url": "https://github.com/deepchem/deepchem/issues/1035"
+     "title": "Creating a Model Contribution Guide for DeepChem",
+     "url": "https://github.com/deepchem/deepchem/issues/2841"
     },
     {
-     "age_days": 3367,
+     "age_days": 3369,
      "comments": 3,
      "created_at": "2017-09-25T15:53:45Z",
      "labels": [
@@ -175,7 +174,7 @@
      "url": "https://github.com/deepchem/deepchem/issues/849"
     },
     {
-     "age_days": 3434,
+     "age_days": 3436,
      "comments": 9,
      "created_at": "2017-07-20T15:58:07Z",
      "labels": [
@@ -195,8 +194,8 @@
    "open_to_newcomers": 1,
    "shown": [
     {
-     "age_days": 148,
-     "comments": 11,
+     "age_days": 150,
+     "comments": 12,
      "created_at": "2026-07-19T12:44:26Z",
      "labels": [
       "priority/p2",
@@ -224,7 +223,7 @@
    "open_to_newcomers": 2,
    "shown": [
     {
-     "age_days": 1886,
+     "age_days": 1888,
      "comments": 17,
      "created_at": "2021-10-15T08:08:21Z",
      "labels": [
@@ -239,7 +238,7 @@
      "url": "https://github.com/kubevirt/kubevirt/issues/6617"
     },
     {
-     "age_days": 1999,
+     "age_days": 2001,
      "comments": 9,
      "created_at": "2021-06-24T15:24:01Z",
      "labels": [
@@ -265,8 +264,8 @@
    "open_to_newcomers": 3,
    "shown": [
     {
-     "age_days": 783,
-     "comments": 17,
+     "age_days": 785,
+     "comments": 18,
      "created_at": "2024-10-22T14:51:07Z",
      "labels": [
       "kind/enhancement",
@@ -283,7 +282,7 @@
      "url": "https://github.com/meshery/meshery/issues/12455"
     },
     {
-     "age_days": 783,
+     "age_days": 785,
      "comments": 16,
      "created_at": "2024-10-22T14:30:55Z",
      "labels": [
@@ -301,7 +300,7 @@
      "url": "https://github.com/meshery/meshery/issues/12451"
     },
     {
-     "age_days": 1027,
+     "age_days": 1029,
      "comments": 31,
      "created_at": "2024-02-21T18:41:16Z",
      "labels": [
@@ -337,7 +336,7 @@
    "open_to_newcomers": 5,
    "shown": [
     {
-     "age_days": 264,
+     "age_days": 266,
      "comments": 3,
      "created_at": "2026-03-25T06:26:42Z",
      "labels": [
@@ -350,7 +349,7 @@
      "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/3169"
     },
     {
-     "age_days": 264,
+     "age_days": 266,
      "comments": 3,
      "created_at": "2026-03-25T06:24:01Z",
      "labels": [
@@ -363,7 +362,7 @@
      "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/3168"
     },
     {
-     "age_days": 297,
+     "age_days": 299,
      "comments": 6,
      "created_at": "2026-02-20T13:22:10Z",
      "labels": [
@@ -376,7 +375,7 @@
      "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/2895"
     },
     {
-     "age_days": 297,
+     "age_days": 299,
      "comments": 5,
      "created_at": "2026-02-20T13:14:23Z",
      "labels": [
@@ -389,7 +388,7 @@
      "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/2892"
     },
     {
-     "age_days": 325,
+     "age_days": 327,
      "comments": 5,
      "created_at": "2026-01-23T07:32:04Z",
      "labels": [
@@ -405,11 +404,11 @@
    "total_open": 17
   },
   "oppia": {
-   "open_to_newcomers": 3,
+   "open_to_newcomers": 2,
    "shown": [
     {
-     "age_days": 149,
-     "comments": 12,
+     "age_days": 151,
+     "comments": 13,
      "created_at": "2026-07-18T18:21:54Z",
      "labels": [
       "good first issue",
@@ -424,7 +423,7 @@
      "url": "https://github.com/oppia/oppia/issues/26817"
     },
     {
-     "age_days": 1186,
+     "age_days": 1188,
      "comments": 34,
      "created_at": "2023-09-15T02:35:09Z",
      "labels": [
@@ -439,22 +438,6 @@
      "status": "discussed",
      "title": "[BUG]: Concept Card does not appear after pressing it the first time (in the question submission dashboard)",
      "url": "https://github.com/oppia/oppia/issues/18876"
-    },
-    {
-     "age_days": 3008,
-     "comments": 27,
-     "created_at": "2018-09-19T01:02:21Z",
-     "labels": [
-      "good first issue",
-      "enhancement",
-      "Impact: Low -- ONLY DO IF GOOD FIRST ISSUE",
-      "Work: High"
-     ],
-     "number": 5670,
-     "repo": "oppia/oppia",
-     "status": "discussed",
-     "title": "Implement a reusable sort/filter list view for skills",
-     "url": "https://github.com/oppia/oppia/issues/5670"
     }
    ],
    "total_open": 45
@@ -468,7 +451,7 @@
    "open_to_newcomers": 2,
    "shown": [
     {
-     "age_days": 3154,
+     "age_days": 3156,
      "comments": 6,
      "created_at": "2018-04-26T15:13:27Z",
      "labels": [
@@ -482,7 +465,7 @@
      "url": "https://github.com/eclipse-sw360/sw360/issues/149"
     },
     {
-     "age_days": 3154,
+     "age_days": 3156,
      "comments": 4,
      "created_at": "2018-04-26T15:08:24Z",
      "labels": [

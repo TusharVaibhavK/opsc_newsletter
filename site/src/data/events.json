@@ -1,6 +1,18 @@
 [
  {
   "detail": {
+   "headings": []
+  },
+  "entity_slug": "cncf",
+  "entity_type": "org",
+  "id": "2b0a7a3dcc96",
+  "kind": "ideas_published",
+  "occurred_at": "2026-12-15T19:46:17Z",
+  "title": "CNCF next-year ideas page is up",
+  "url": "https://github.com/cncf/mentoring/blob/main/programs/summerofcode/2027.md"
+ },
+ {
+  "detail": {
    "added": [
     "January 18 - 18:00 UTC",
     "February 2 - 18:00 UTC",
