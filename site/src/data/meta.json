@@ -6,13 +6,13 @@
   "orgs_with_metrics": 23
  },
  "data_mode": "history",
- "generated_at": "2026-12-15T19:46:33Z",
+ "generated_at": "2026-12-16T11:51:12Z",
  "last_ok": {
-  "collect_github": "2026-12-15T19:46:13Z",
+  "collect_github": "2026-12-16T11:50:52Z",
   "import_gsoc": "2026-12-14T14:39:54Z",
-  "score_and_notify": "2026-12-15T19:46:33Z",
+  "score_and_notify": "2026-12-16T11:51:12Z",
   "scrape_programs": "2026-12-14T14:43:07Z",
-  "watch_pages": "2026-12-15T19:46:32Z"
+  "watch_pages": "2026-12-16T11:51:11Z"
  },
  "latest_gsoc_year": 2026,
  "today": "2026-12-16"
