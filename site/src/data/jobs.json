@@ -1,6 +1,30 @@
 [
  {
   "api_calls": 0,
+  "finished_at": "2026-12-17T06:21:36Z",
+  "job": "score_and_notify",
+  "started_at": "2026-12-17T06:21:35Z",
+  "status": "ok",
+  "summary": "348 org-weeks scored, 0 deadline alerts, 0 failing jobs, 0 alerts via none"
+ },
+ {
+  "api_calls": 67,
+  "finished_at": "2026-12-17T06:21:35Z",
+  "job": "watch_pages",
+  "started_at": "2026-12-17T06:21:14Z",
+  "status": "ok",
+  "summary": "50 pages: 2 edited, 2 error, 17 not-yet, 2 robots, 27 unchanged"
+ },
+ {
+  "api_calls": 50,
+  "finished_at": "2026-12-17T06:21:14Z",
+  "job": "collect_github",
+  "started_at": "2026-12-17T06:18:39Z",
+  "status": "ok",
+  "summary": "26 repos collected, 0 already fresh today, 2 of your PRs/reviews"
+ },
+ {
+  "api_calls": 0,
   "finished_at": "2026-12-16T11:51:12Z",
   "job": "score_and_notify",
   "started_at": "2026-12-16T11:51:11Z",
@@ -452,30 +476,6 @@
   "finished_at": "2026-11-29T07:50:23Z",
   "job": "collect_github",
   "started_at": "2026-11-29T07:47:39Z",
-  "status": "ok",
-  "summary": "26 repos collected, 0 already fresh today, 2 of your PRs/reviews"
- },
- {
-  "api_calls": 0,
-  "finished_at": "2026-11-28T08:19:44Z",
-  "job": "score_and_notify",
-  "started_at": "2026-11-28T08:19:44Z",
-  "status": "ok",
-  "summary": "348 org-weeks scored, 1 deadline alerts, 0 failing jobs, 0 alerts via none"
- },
- {
-  "api_calls": 68,
-  "finished_at": "2026-11-28T08:19:44Z",
-  "job": "watch_pages",
-  "started_at": "2026-11-28T08:17:11Z",
-  "status": "ok",
-  "summary": "50 pages: 1 edited, 1 error, 18 not-yet, 4 robots, 26 unchanged"
- },
- {
-  "api_calls": 51,
-  "finished_at": "2026-11-28T08:17:11Z",
-  "job": "collect_github",
-  "started_at": "2026-11-28T08:14:00Z",
   "status": "ok",
   "summary": "26 repos collected, 0 already fresh today, 2 of your PRs/reviews"
  }
