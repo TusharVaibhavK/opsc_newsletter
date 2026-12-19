@@ -1,11 +1,11 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "orgs": {
   "aboutcode": {
    "open_to_newcomers": 13,
    "shown": [
     {
-     "age_days": 1133,
+     "age_days": 1134,
      "comments": 5,
      "created_at": "2023-11-11T16:26:16Z",
      "labels": [
@@ -19,23 +19,22 @@
      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/3579"
     },
     {
-     "age_days": 2632,
-     "comments": 10,
-     "created_at": "2019-10-04T14:24:55Z",
+     "age_days": 1159,
+     "comments": 4,
+     "created_at": "2023-10-17T09:24:54Z",
      "labels": [
-      "archive extraction",
-      "new feature",
+      "license scan",
       "easy",
       "good first issue"
      ],
-     "number": 1746,
+     "number": 3553,
      "repo": "aboutcode-org/scancode-toolkit",
      "status": "discussed",
-     "title": "Add support for electron ASAR archives",
-     "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/1746"
+     "title": "Scan and review https://github.com/emweb/wt/blob/8ada2e04a1a5ced7e865769d19a9b69b183fc39a/doc/licenses.md?plain=1#L153 for correctness",
+     "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/3553"
     },
     {
-     "age_days": 2862,
+     "age_days": 2863,
      "comments": 9,
      "created_at": "2019-02-16T10:54:38Z",
      "labels": [
@@ -51,7 +50,7 @@
      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/1381"
     },
     {
-     "age_days": 2862,
+     "age_days": 2863,
      "comments": 10,
      "created_at": "2019-02-16T09:35:10Z",
      "labels": [
@@ -68,7 +67,7 @@
      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/1377"
     },
     {
-     "age_days": 3192,
+     "age_days": 3193,
      "comments": 7,
      "created_at": "2018-03-23T16:56:34Z",
      "labels": [
@@ -85,7 +84,7 @@
      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/1003"
     },
     {
-     "age_days": 3205,
+     "age_days": 3206,
      "comments": 3,
      "created_at": "2018-03-10T02:45:41Z",
      "labels": [
@@ -108,21 +107,7 @@
    "open_to_newcomers": 16,
    "shown": [
     {
-     "age_days": 1718,
-     "comments": 2,
-     "created_at": "2022-04-05T01:53:13Z",
-     "labels": [
-      "Good First Contribution",
-      "Contribution Welcome"
-     ],
-     "number": 2895,
-     "repo": "deepchem/deepchem",
-     "status": "discussed",
-     "title": "Make DeepChem Tutorials Citeable",
-     "url": "https://github.com/deepchem/deepchem/issues/2895"
-    },
-    {
-     "age_days": 1780,
+     "age_days": 1781,
      "comments": 6,
      "created_at": "2022-02-02T21:28:01Z",
      "labels": [
@@ -136,7 +121,7 @@
      "url": "https://github.com/deepchem/deepchem/issues/2845"
     },
     {
-     "age_days": 1780,
+     "age_days": 1781,
      "comments": 2,
      "created_at": "2022-02-02T21:25:50Z",
      "labels": [
@@ -150,7 +135,7 @@
      "url": "https://github.com/deepchem/deepchem/issues/2844"
     },
     {
-     "age_days": 1782,
+     "age_days": 1783,
      "comments": 3,
      "created_at": "2022-01-31T19:21:45Z",
      "labels": [
@@ -164,7 +149,7 @@
      "url": "https://github.com/deepchem/deepchem/issues/2841"
     },
     {
-     "age_days": 1785,
+     "age_days": 1786,
      "comments": 3,
      "created_at": "2022-01-28T01:38:40Z",
      "labels": [
@@ -178,7 +163,7 @@
      "url": "https://github.com/deepchem/deepchem/issues/2836"
     },
     {
-     "age_days": 1961,
+     "age_days": 1962,
      "comments": 6,
      "created_at": "2021-08-05T18:16:47Z",
      "labels": [
@@ -190,6 +175,21 @@
      "status": "discussed",
      "title": "Tutorial Request: In-depth Model Contribution Guide",
      "url": "https://github.com/deepchem/deepchem/issues/2644"
+    },
+    {
+     "age_days": 2903,
+     "comments": 27,
+     "created_at": "2019-01-07T21:36:30Z",
+     "labels": [
+      "help wanted",
+      "Good First Contribution",
+      "Contribution Welcome"
+     ],
+     "number": 1486,
+     "repo": "deepchem/deepchem",
+     "status": "discussed",
+     "title": "DeepChem Windows Support",
+     "url": "https://github.com/deepchem/deepchem/issues/1486"
     }
    ],
    "total_open": 39
@@ -198,7 +198,7 @@
    "open_to_newcomers": 1,
    "shown": [
     {
-     "age_days": 152,
+     "age_days": 153,
      "comments": 14,
      "created_at": "2026-07-19T12:44:26Z",
      "labels": [
@@ -227,7 +227,7 @@
    "open_to_newcomers": 2,
    "shown": [
     {
-     "age_days": 1890,
+     "age_days": 1891,
      "comments": 17,
      "created_at": "2021-10-15T08:08:21Z",
      "labels": [
@@ -242,7 +242,7 @@
      "url": "https://github.com/kubevirt/kubevirt/issues/6617"
     },
     {
-     "age_days": 2003,
+     "age_days": 2004,
      "comments": 9,
      "created_at": "2021-06-24T15:24:01Z",
      "labels": [
@@ -268,7 +268,7 @@
    "open_to_newcomers": 3,
    "shown": [
     {
-     "age_days": 787,
+     "age_days": 788,
      "comments": 19,
      "created_at": "2024-10-22T14:51:07Z",
      "labels": [
@@ -286,7 +286,7 @@
      "url": "https://github.com/meshery/meshery/issues/12455"
     },
     {
-     "age_days": 787,
+     "age_days": 788,
      "comments": 18,
      "created_at": "2024-10-22T14:30:55Z",
      "labels": [
@@ -304,7 +304,7 @@
      "url": "https://github.com/meshery/meshery/issues/12451"
     },
     {
-     "age_days": 1031,
+     "age_days": 1032,
      "comments": 31,
      "created_at": "2024-02-21T18:41:16Z",
      "labels": [
@@ -337,36 +337,10 @@
    "total_open": 1
   },
   "openelis-global": {
-   "open_to_newcomers": 14,
+   "open_to_newcomers": 12,
    "shown": [
     {
-     "age_days": 16,
-     "comments": 0,
-     "created_at": "2026-12-02T16:11:36Z",
-     "labels": [
-      "good first issue"
-     ],
-     "number": 5346,
-     "repo": "DIGI-UW/OpenELIS-Global-2",
-     "status": "unclaimed",
-     "title": "Reference Lab Results: the Returned view can show Outstanding referrals",
-     "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/5346"
-    },
-    {
-     "age_days": 16,
-     "comments": 0,
-     "created_at": "2026-12-02T13:28:24Z",
-     "labels": [
-      "good first issue"
-     ],
-     "number": 5339,
-     "repo": "DIGI-UW/OpenELIS-Global-2",
-     "status": "unclaimed",
-     "title": "Patient search: picking a second patient before the first loads can open the first one",
-     "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/5339"
-    },
-    {
-     "age_days": 264,
+     "age_days": 265,
      "comments": 0,
      "created_at": "2026-03-29T10:59:07Z",
      "labels": [
@@ -379,53 +353,79 @@
      "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/3227"
     },
     {
-     "age_days": 16,
+     "age_days": 17,
      "comments": 1,
-     "created_at": "2026-12-02T13:28:43Z",
+     "created_at": "2026-12-02T13:28:24Z",
      "labels": [
       "good first issue"
      ],
-     "number": 5343,
+     "number": 5339,
      "repo": "DIGI-UW/OpenELIS-Global-2",
      "status": "discussed",
-     "title": "Storage audit trail can show another sample's movements",
-     "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/5343"
+     "title": "Patient search: picking a second patient before the first loads can open the first one",
+     "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/5339"
     },
     {
-     "age_days": 616,
-     "comments": 3,
-     "created_at": "2025-04-11T19:20:21Z",
+     "age_days": 272,
+     "comments": 6,
+     "created_at": "2026-03-22T00:34:30Z",
      "labels": [
       "good first issue"
      ],
-     "number": 1899,
+     "number": 3124,
      "repo": "DIGI-UW/OpenELIS-Global-2",
      "status": "discussed",
-     "title": "Inconsistent Validation in ChangePassword Component",
-     "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/1899"
+     "title": "Add Comprehensive Integration Tests for FHIR Patient Provider Error Scenarios",
+     "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/3124"
     },
     {
-     "age_days": 617,
-     "comments": 1,
-     "created_at": "2025-04-10T03:51:25Z",
+     "age_days": 302,
+     "comments": 10,
+     "created_at": "2026-02-20T13:22:10Z",
      "labels": [
       "good first issue"
      ],
-     "number": 1888,
+     "number": 2895,
      "repo": "DIGI-UW/OpenELIS-Global-2",
      "status": "discussed",
-     "title": "Use CustomDatePicker instead of TextInput for date fields in Questionnaire component",
-     "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/1888"
+     "title": "Add tags to result reports",
+     "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/2895"
+    },
+    {
+     "age_days": 302,
+     "comments": 5,
+     "created_at": "2026-02-20T13:14:23Z",
+     "labels": [
+      "good first issue"
+     ],
+     "number": 2892,
+     "repo": "DIGI-UW/OpenELIS-Global-2",
+     "status": "discussed",
+     "title": "Improve configurable lab number generator",
+     "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/2892"
+    },
+    {
+     "age_days": 302,
+     "comments": 6,
+     "created_at": "2026-02-20T12:43:13Z",
+     "labels": [
+      "good first issue"
+     ],
+     "number": 2890,
+     "repo": "DIGI-UW/OpenELIS-Global-2",
+     "status": "discussed",
+     "title": "Requesting for a retest whould show up in the In Progress widget of the home dashboard",
+     "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/2890"
     }
    ],
-   "total_open": 27
+   "total_open": 28
   },
   "oppia": {
    "open_to_newcomers": 2,
    "shown": [
     {
-     "age_days": 153,
-     "comments": 15,
+     "age_days": 154,
+     "comments": 17,
      "created_at": "2026-07-18T18:21:54Z",
      "labels": [
       "good first issue",
@@ -440,8 +440,8 @@
      "url": "https://github.com/oppia/oppia/issues/26817"
     },
     {
-     "age_days": 1190,
-     "comments": 34,
+     "age_days": 1191,
+     "comments": 36,
      "created_at": "2023-09-15T02:35:09Z",
      "labels": [
       "good first issue",
@@ -468,7 +468,7 @@
    "open_to_newcomers": 2,
    "shown": [
     {
-     "age_days": 3158,
+     "age_days": 3159,
      "comments": 6,
      "created_at": "2018-04-26T15:13:27Z",
      "labels": [
@@ -482,7 +482,7 @@
      "url": "https://github.com/eclipse-sw360/sw360/issues/149"
     },
     {
-     "age_days": 3158,
+     "age_days": 3159,
      "comments": 4,
      "created_at": "2018-04-26T15:08:24Z",
      "labels": [
