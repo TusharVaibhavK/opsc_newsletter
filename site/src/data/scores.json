@@ -949,7 +949,7 @@
    ]
   },
   "metabrainz": {
-   "band": "medium",
+   "band": "low",
    "bands": [
     {
      "band": "unknown",
@@ -996,7 +996,7 @@
      "week": "2026-12-07"
     },
     {
-     "band": "medium",
+     "band": "low",
      "week": "2026-12-14"
     }
    ],
@@ -1491,7 +1491,7 @@
    ]
   },
   "oppia": {
-   "band": "low",
+   "band": "medium",
    "bands": [
     {
      "band": "unknown",
@@ -1538,7 +1538,7 @@
      "week": "2026-12-07"
     },
     {
-     "band": "low",
+     "band": "medium",
      "week": "2026-12-14"
     }
    ],

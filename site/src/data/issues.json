@@ -1,11 +1,11 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "orgs": {
   "aboutcode": {
    "open_to_newcomers": 13,
    "shown": [
     {
-     "age_days": 1134,
+     "age_days": 1135,
      "comments": 5,
      "created_at": "2023-11-11T16:26:16Z",
      "labels": [
@@ -19,7 +19,7 @@
      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/3579"
     },
     {
-     "age_days": 1159,
+     "age_days": 1160,
      "comments": 4,
      "created_at": "2023-10-17T09:24:54Z",
      "labels": [
@@ -34,23 +34,24 @@
      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/3553"
     },
     {
-     "age_days": 2863,
-     "comments": 9,
-     "created_at": "2019-02-16T10:54:38Z",
+     "age_days": 1759,
+     "comments": 3,
+     "created_at": "2022-02-25T11:56:40Z",
      "labels": [
       "license scan",
-      "new and improved data",
+      "package scan",
       "easy",
-      "good first issue"
+      "good first issue",
+      "package-formats"
      ],
-     "number": 1381,
+     "number": 2879,
      "repo": "aboutcode-org/scancode-toolkit",
      "status": "discussed",
-     "title": "Check if all these licenses are detected",
-     "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/1381"
+     "title": "Research https://opendev.org/assets/js/licenses.txt",
+     "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/2879"
     },
     {
-     "age_days": 2863,
+     "age_days": 2864,
      "comments": 10,
      "created_at": "2019-02-16T09:35:10Z",
      "labels": [
@@ -67,7 +68,7 @@
      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/1377"
     },
     {
-     "age_days": 3193,
+     "age_days": 3194,
      "comments": 7,
      "created_at": "2018-03-23T16:56:34Z",
      "labels": [
@@ -84,7 +85,7 @@
      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/1003"
     },
     {
-     "age_days": 3206,
+     "age_days": 3207,
      "comments": 3,
      "created_at": "2018-03-10T02:45:41Z",
      "labels": [
@@ -103,25 +104,16 @@
    ],
    "total_open": 59
   },
+  "checkstyle": {
+   "open_to_newcomers": 0,
+   "shown": [],
+   "total_open": 1
+  },
   "deepchem": {
    "open_to_newcomers": 16,
    "shown": [
     {
-     "age_days": 1781,
-     "comments": 6,
-     "created_at": "2022-02-02T21:28:01Z",
-     "labels": [
-      "Good First Contribution",
-      "Contribution Welcome"
-     ],
-     "number": 2845,
-     "repo": "deepchem/deepchem",
-     "status": "discussed",
-     "title": "Create a TDC Tutorial",
-     "url": "https://github.com/deepchem/deepchem/issues/2845"
-    },
-    {
-     "age_days": 1781,
+     "age_days": 1782,
      "comments": 2,
      "created_at": "2022-02-02T21:25:50Z",
      "labels": [
@@ -135,7 +127,7 @@
      "url": "https://github.com/deepchem/deepchem/issues/2844"
     },
     {
-     "age_days": 1783,
+     "age_days": 1784,
      "comments": 3,
      "created_at": "2022-01-31T19:21:45Z",
      "labels": [
@@ -149,7 +141,7 @@
      "url": "https://github.com/deepchem/deepchem/issues/2841"
     },
     {
-     "age_days": 1786,
+     "age_days": 1787,
      "comments": 3,
      "created_at": "2022-01-28T01:38:40Z",
      "labels": [
@@ -163,7 +155,7 @@
      "url": "https://github.com/deepchem/deepchem/issues/2836"
     },
     {
-     "age_days": 1962,
+     "age_days": 1963,
      "comments": 6,
      "created_at": "2021-08-05T18:16:47Z",
      "labels": [
@@ -177,7 +169,7 @@
      "url": "https://github.com/deepchem/deepchem/issues/2644"
     },
     {
-     "age_days": 2903,
+     "age_days": 2904,
      "comments": 27,
      "created_at": "2019-01-07T21:36:30Z",
      "labels": [
@@ -190,6 +182,20 @@
      "status": "discussed",
      "title": "DeepChem Windows Support",
      "url": "https://github.com/deepchem/deepchem/issues/1486"
+    },
+    {
+     "age_days": 2980,
+     "comments": 8,
+     "created_at": "2018-10-23T20:22:54Z",
+     "labels": [
+      "Good First Contribution",
+      "Contribution Welcome"
+     ],
+     "number": 1436,
+     "repo": "deepchem/deepchem",
+     "status": "discussed",
+     "title": "MolDQN Implementation",
+     "url": "https://github.com/deepchem/deepchem/issues/1436"
     }
    ],
    "total_open": 39
@@ -198,7 +204,7 @@
    "open_to_newcomers": 1,
    "shown": [
     {
-     "age_days": 153,
+     "age_days": 154,
      "comments": 14,
      "created_at": "2026-07-19T12:44:26Z",
      "labels": [
@@ -227,7 +233,7 @@
    "open_to_newcomers": 2,
    "shown": [
     {
-     "age_days": 1891,
+     "age_days": 1892,
      "comments": 17,
      "created_at": "2021-10-15T08:08:21Z",
      "labels": [
@@ -242,7 +248,7 @@
      "url": "https://github.com/kubevirt/kubevirt/issues/6617"
     },
     {
-     "age_days": 2004,
+     "age_days": 2005,
      "comments": 9,
      "created_at": "2021-06-24T15:24:01Z",
      "labels": [
@@ -268,7 +274,7 @@
    "open_to_newcomers": 3,
    "shown": [
     {
-     "age_days": 788,
+     "age_days": 789,
      "comments": 19,
      "created_at": "2024-10-22T14:51:07Z",
      "labels": [
@@ -286,7 +292,7 @@
      "url": "https://github.com/meshery/meshery/issues/12455"
     },
     {
-     "age_days": 788,
+     "age_days": 789,
      "comments": 18,
      "created_at": "2024-10-22T14:30:55Z",
      "labels": [
@@ -304,7 +310,7 @@
      "url": "https://github.com/meshery/meshery/issues/12451"
     },
     {
-     "age_days": 1032,
+     "age_days": 1033,
      "comments": 31,
      "created_at": "2024-02-21T18:41:16Z",
      "labels": [
@@ -337,10 +343,10 @@
    "total_open": 1
   },
   "openelis-global": {
-   "open_to_newcomers": 12,
+   "open_to_newcomers": 4,
    "shown": [
     {
-     "age_days": 265,
+     "age_days": 266,
      "comments": 0,
      "created_at": "2026-03-29T10:59:07Z",
      "labels": [
@@ -353,47 +359,8 @@
      "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/3227"
     },
     {
-     "age_days": 17,
-     "comments": 1,
-     "created_at": "2026-12-02T13:28:24Z",
-     "labels": [
-      "good first issue"
-     ],
-     "number": 5339,
-     "repo": "DIGI-UW/OpenELIS-Global-2",
-     "status": "discussed",
-     "title": "Patient search: picking a second patient before the first loads can open the first one",
-     "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/5339"
-    },
-    {
-     "age_days": 272,
+     "age_days": 303,
      "comments": 6,
-     "created_at": "2026-03-22T00:34:30Z",
-     "labels": [
-      "good first issue"
-     ],
-     "number": 3124,
-     "repo": "DIGI-UW/OpenELIS-Global-2",
-     "status": "discussed",
-     "title": "Add Comprehensive Integration Tests for FHIR Patient Provider Error Scenarios",
-     "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/3124"
-    },
-    {
-     "age_days": 302,
-     "comments": 10,
-     "created_at": "2026-02-20T13:22:10Z",
-     "labels": [
-      "good first issue"
-     ],
-     "number": 2895,
-     "repo": "DIGI-UW/OpenELIS-Global-2",
-     "status": "discussed",
-     "title": "Add tags to result reports",
-     "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/2895"
-    },
-    {
-     "age_days": 302,
-     "comments": 5,
      "created_at": "2026-02-20T13:14:23Z",
      "labels": [
       "good first issue"
@@ -405,42 +372,39 @@
      "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/2892"
     },
     {
-     "age_days": 302,
+     "age_days": 331,
      "comments": 6,
-     "created_at": "2026-02-20T12:43:13Z",
+     "created_at": "2026-01-23T07:32:04Z",
      "labels": [
       "good first issue"
      ],
-     "number": 2890,
+     "number": 2605,
      "repo": "DIGI-UW/OpenELIS-Global-2",
      "status": "discussed",
-     "title": "Requesting for a retest whould show up in the In Progress widget of the home dashboard",
-     "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/2890"
+     "title": "Investigate why FHIR Link Update Fails During Patient Merge  with Primary Patient Resource Not Found",
+     "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/2605"
+    },
+    {
+     "age_days": 618,
+     "comments": 3,
+     "created_at": "2025-04-11T19:20:21Z",
+     "labels": [
+      "good first issue"
+     ],
+     "number": 1899,
+     "repo": "DIGI-UW/OpenELIS-Global-2",
+     "status": "discussed",
+     "title": "Inconsistent Validation in ChangePassword Component",
+     "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/1899"
     }
    ],
    "total_open": 28
   },
   "oppia": {
-   "open_to_newcomers": 2,
+   "open_to_newcomers": 1,
    "shown": [
     {
-     "age_days": 154,
-     "comments": 17,
-     "created_at": "2026-07-18T18:21:54Z",
-     "labels": [
-      "good first issue",
-      "enhancement",
-      "Impact: Medium",
-      "Work: Low"
-     ],
-     "number": 26817,
-     "repo": "oppia/oppia",
-     "status": "discussed",
-     "title": "[Feature Request]: Migrate acceptance tests for blog-editor from Puppeteer to Playwright",
-     "url": "https://github.com/oppia/oppia/issues/26817"
-    },
-    {
-     "age_days": 1191,
+     "age_days": 1192,
      "comments": 36,
      "created_at": "2023-09-15T02:35:09Z",
      "labels": [
@@ -468,7 +432,7 @@
    "open_to_newcomers": 2,
    "shown": [
     {
-     "age_days": 3159,
+     "age_days": 3160,
      "comments": 6,
      "created_at": "2018-04-26T15:13:27Z",
      "labels": [
@@ -482,7 +446,7 @@
      "url": "https://github.com/eclipse-sw360/sw360/issues/149"
     },
     {
-     "age_days": 3159,
+     "age_days": 3160,
      "comments": 4,
      "created_at": "2018-04-26T15:08:24Z",
      "labels": [
