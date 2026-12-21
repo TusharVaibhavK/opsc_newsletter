@@ -1,6 +1,48 @@
 [
  {
   "detail": {
+   "added": [
+    "December 2026 internship sponsors"
+   ],
+   "dates_found": [
+    "accepted from February 6 to February 13, 2026",
+    "🙌🏿 Internships run May 18 to August 17, 2026",
+    "February 6, 2026",
+    "February 26, 2026 at 4 pm UTC",
+    "March 7, 2026 at 4pm UTC"
+   ],
+   "removed": [
+    "May 2026 internship sponsors"
+   ]
+  },
+  "entity_slug": "outreachy",
+  "entity_type": "program",
+  "id": "74984870dc04",
+  "kind": "program_page_changed",
+  "occurred_at": "2026-12-21T06:02:45Z",
+  "title": "Outreachy page changed: 1 ideas added, 1 removed",
+  "url": "https://www.outreachy.org/"
+ },
+ {
+  "detail": {
+   "added": [],
+   "dates_found": [
+    "Dec 15, 2026",
+    "Sep 30, 2026",
+    "Sep 28, 2026"
+   ],
+   "removed": []
+  },
+  "entity_slug": "open-mainframe",
+  "entity_type": "program",
+  "id": "77dc4a2763fc",
+  "kind": "program_page_changed",
+  "occurred_at": "2026-12-21T06:02:44Z",
+  "title": "Open Mainframe Project Mentorship page changed",
+  "url": "https://openmainframeproject.org/community/mentorship-program/"
+ },
+ {
+  "detail": {
    "headings": []
   },
   "entity_slug": "cncf",
