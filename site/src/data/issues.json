@@ -1,27 +1,11 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "orgs": {
   "aboutcode": {
    "open_to_newcomers": 12,
    "shown": [
     {
-     "age_days": 1852,
-     "comments": 12,
-     "created_at": "2021-11-25T19:22:17Z",
-     "labels": [
-      "bug",
-      "license scan",
-      "good first issue",
-      "improve-license-detection"
-     ],
-     "number": 2767,
-     "repo": "aboutcode-org/scancode-toolkit",
-     "status": "discussed",
-     "title": "Incorrect RPM license detected",
-     "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/2767"
-    },
-    {
-     "age_days": 2127,
+     "age_days": 2128,
      "comments": 14,
      "created_at": "2021-02-23T19:46:25Z",
      "labels": [
@@ -36,7 +20,7 @@
      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/2412"
     },
     {
-     "age_days": 2135,
+     "age_days": 2136,
      "comments": 7,
      "created_at": "2021-02-15T21:49:06Z",
      "labels": [
@@ -52,7 +36,7 @@
      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/2401"
     },
     {
-     "age_days": 2138,
+     "age_days": 2139,
      "comments": 3,
      "created_at": "2021-02-12T08:54:26Z",
      "labels": [
@@ -67,7 +51,7 @@
      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/2398"
     },
     {
-     "age_days": 2635,
+     "age_days": 2636,
      "comments": 10,
      "created_at": "2019-10-04T14:24:55Z",
      "labels": [
@@ -83,7 +67,7 @@
      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/1746"
     },
     {
-     "age_days": 2865,
+     "age_days": 2866,
      "comments": 9,
      "created_at": "2019-02-16T10:54:38Z",
      "labels": [
@@ -97,6 +81,23 @@
      "status": "discussed",
      "title": "Check if all these licenses are detected",
      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/1381"
+    },
+    {
+     "age_days": 2866,
+     "comments": 10,
+     "created_at": "2019-02-16T09:35:10Z",
+     "labels": [
+      "license scan",
+      "new feature",
+      "new and improved data",
+      "easy",
+      "good first issue"
+     ],
+     "number": 1377,
+     "repo": "aboutcode-org/scancode-toolkit",
+     "status": "discussed",
+     "title": "Include license rule notes in data returned with a license match",
+     "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/1377"
     }
    ],
    "total_open": 59
@@ -107,91 +108,92 @@
    "total_open": 1
   },
   "deepchem": {
-   "open_to_newcomers": 17,
+   "open_to_newcomers": 16,
    "shown": [
     {
-     "age_days": 1721,
-     "comments": 2,
-     "created_at": "2022-04-05T01:53:13Z",
+     "age_days": 1789,
+     "comments": 3,
+     "created_at": "2022-01-28T01:38:40Z",
      "labels": [
       "Good First Contribution",
       "Contribution Welcome"
      ],
-     "number": 2895,
+     "number": 2836,
      "repo": "deepchem/deepchem",
      "status": "discussed",
-     "title": "Make DeepChem Tutorials Citeable",
-     "url": "https://github.com/deepchem/deepchem/issues/2895"
+     "title": "New Tutorial Topic Idea: Molecular Reinforcement Learning",
+     "url": "https://github.com/deepchem/deepchem/issues/2836"
     },
     {
-     "age_days": 3203,
+     "age_days": 1965,
+     "comments": 7,
+     "created_at": "2021-08-05T18:16:47Z",
+     "labels": [
+      "Good First Contribution",
+      "Contribution Welcome"
+     ],
+     "number": 2644,
+     "repo": "deepchem/deepchem",
+     "status": "discussed",
+     "title": "Tutorial Request: In-depth Model Contribution Guide",
+     "url": "https://github.com/deepchem/deepchem/issues/2644"
+    },
+    {
+     "age_days": 2906,
+     "comments": 27,
+     "created_at": "2019-01-07T21:36:30Z",
+     "labels": [
+      "help wanted",
+      "Good First Contribution",
+      "Contribution Welcome"
+     ],
+     "number": 1486,
+     "repo": "deepchem/deepchem",
+     "status": "discussed",
+     "title": "DeepChem Windows Support",
+     "url": "https://github.com/deepchem/deepchem/issues/1486"
+    },
+    {
+     "age_days": 2982,
+     "comments": 8,
+     "created_at": "2018-10-23T20:22:54Z",
+     "labels": [
+      "Good First Contribution",
+      "Contribution Welcome"
+     ],
+     "number": 1436,
+     "repo": "deepchem/deepchem",
+     "status": "discussed",
+     "title": "MolDQN Implementation",
+     "url": "https://github.com/deepchem/deepchem/issues/1436"
+    },
+    {
+     "age_days": 3026,
      "comments": 5,
-     "created_at": "2018-03-15T21:06:27Z",
+     "created_at": "2018-09-09T18:58:42Z",
      "labels": [
       "Good First Contribution",
       "Contribution Welcome"
      ],
-     "number": 1159,
+     "number": 1400,
      "repo": "deepchem/deepchem",
      "status": "discussed",
-     "title": "Document Data Requirements for out Models",
-     "url": "https://github.com/deepchem/deepchem/issues/1159"
+     "title": "Make MoleculeNet visible on Google Dataset Search",
+     "url": "https://github.com/deepchem/deepchem/issues/1400"
     },
     {
-     "age_days": 3255,
-     "comments": 3,
-     "created_at": "2018-01-22T17:54:20Z",
+     "age_days": 3089,
+     "comments": 4,
+     "created_at": "2018-07-08T03:40:59Z",
      "labels": [
       "Good First Contribution",
       "Contribution Welcome"
      ],
-     "number": 1035,
+     "number": 1309,
      "repo": "deepchem/deepchem",
      "status": "discussed",
-     "title": "Enabling dc.feat to accept lists/arrays of smiles",
-     "url": "https://github.com/deepchem/deepchem/issues/1035"
-    },
-    {
-     "age_days": 3374,
-     "comments": 3,
-     "created_at": "2017-09-25T15:53:45Z",
-     "labels": [
-      "Good First Contribution",
-      "Contribution Welcome"
-     ],
-     "number": 849,
-     "repo": "deepchem/deepchem",
-     "status": "discussed",
-     "title": "E3FP Featurizer",
-     "url": "https://github.com/deepchem/deepchem/issues/849"
-    },
-    {
-     "age_days": 3432,
-     "comments": 10,
-     "created_at": "2017-07-29T21:37:19Z",
-     "labels": [
-      "Good First Contribution",
-      "Contribution Welcome"
-     ],
-     "number": 707,
-     "repo": "deepchem/deepchem",
-     "status": "discussed",
-     "title": "NamedTemporaryFile function under windows",
-     "url": "https://github.com/deepchem/deepchem/issues/707"
-    },
-    {
-     "age_days": 3441,
-     "comments": 9,
-     "created_at": "2017-07-20T15:58:07Z",
-     "labels": [
-      "Good First Contribution",
-      "Contribution Welcome"
-     ],
-     "number": 683,
-     "repo": "deepchem/deepchem",
-     "status": "discussed",
-     "title": "EnzyNet",
-     "url": "https://github.com/deepchem/deepchem/issues/683"
+     "title": "Add None split to those Molnet entries that don't have it",
+     "url": "https://github.com/deepchem/deepchem/issues/1309"
     }
    ],
    "total_open": 39
@@ -200,7 +202,7 @@
    "open_to_newcomers": 1,
    "shown": [
     {
-     "age_days": 155,
+     "age_days": 156,
      "comments": 14,
      "created_at": "2026-07-19T12:44:26Z",
      "labels": [
@@ -229,7 +231,7 @@
    "open_to_newcomers": 2,
    "shown": [
     {
-     "age_days": 1893,
+     "age_days": 1894,
      "comments": 17,
      "created_at": "2021-10-15T08:08:21Z",
      "labels": [
@@ -244,7 +246,7 @@
      "url": "https://github.com/kubevirt/kubevirt/issues/6617"
     },
     {
-     "age_days": 2006,
+     "age_days": 2007,
      "comments": 9,
      "created_at": "2021-06-24T15:24:01Z",
      "labels": [
@@ -270,7 +272,7 @@
    "open_to_newcomers": 3,
    "shown": [
     {
-     "age_days": 790,
+     "age_days": 791,
      "comments": 19,
      "created_at": "2024-10-22T14:51:07Z",
      "labels": [
@@ -288,7 +290,7 @@
      "url": "https://github.com/meshery/meshery/issues/12455"
     },
     {
-     "age_days": 790,
+     "age_days": 791,
      "comments": 18,
      "created_at": "2024-10-22T14:30:55Z",
      "labels": [
@@ -306,7 +308,7 @@
      "url": "https://github.com/meshery/meshery/issues/12451"
     },
     {
-     "age_days": 1034,
+     "age_days": 1035,
      "comments": 31,
      "created_at": "2024-02-21T18:41:16Z",
      "labels": [
@@ -342,8 +344,8 @@
    "open_to_newcomers": 4,
    "shown": [
     {
-     "age_days": 267,
-     "comments": 1,
+     "age_days": 268,
+     "comments": 3,
      "created_at": "2026-03-29T10:59:07Z",
      "labels": [
       "good first issue"
@@ -355,7 +357,7 @@
      "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/3227"
     },
     {
-     "age_days": 304,
+     "age_days": 305,
      "comments": 6,
      "created_at": "2026-02-20T13:14:23Z",
      "labels": [
@@ -368,7 +370,7 @@
      "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/2892"
     },
     {
-     "age_days": 332,
+     "age_days": 333,
      "comments": 6,
      "created_at": "2026-01-23T07:32:04Z",
      "labels": [
@@ -381,7 +383,7 @@
      "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/2605"
     },
     {
-     "age_days": 619,
+     "age_days": 620,
      "comments": 3,
      "created_at": "2025-04-11T19:20:21Z",
      "labels": [
@@ -394,13 +396,13 @@
      "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/1899"
     }
    ],
-   "total_open": 28
+   "total_open": 24
   },
   "oppia": {
    "open_to_newcomers": 1,
    "shown": [
     {
-     "age_days": 1193,
+     "age_days": 1194,
      "comments": 36,
      "created_at": "2023-09-15T02:35:09Z",
      "labels": [
@@ -428,7 +430,7 @@
    "open_to_newcomers": 2,
    "shown": [
     {
-     "age_days": 3161,
+     "age_days": 3162,
      "comments": 6,
      "created_at": "2018-04-26T15:13:27Z",
      "labels": [
@@ -442,7 +444,7 @@
      "url": "https://github.com/eclipse-sw360/sw360/issues/149"
     },
     {
-     "age_days": 3161,
+     "age_days": 3162,
      "comments": 4,
      "created_at": "2018-04-26T15:08:24Z",
      "labels": [
