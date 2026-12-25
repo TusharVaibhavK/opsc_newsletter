@@ -1,26 +1,25 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "orgs": {
   "aboutcode": {
    "open_to_newcomers": 12,
    "shown": [
     {
-     "age_days": 2141,
-     "comments": 3,
-     "created_at": "2021-02-12T08:54:26Z",
+     "age_days": 1140,
+     "comments": 5,
+     "created_at": "2023-11-11T16:26:16Z",
      "labels": [
-      "easy",
-      "task",
+      "package scan",
       "good first issue"
      ],
-     "number": 2398,
+     "number": 3579,
      "repo": "aboutcode-org/scancode-toolkit",
      "status": "discussed",
-     "title": "Review requirements at https://github.com/philips-software/license-scanner/blob/b590ea0985c83daab0a913c1d3c4e2eb34a87d9f/docker/requirements.txt",
-     "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/2398"
+     "title": "Detect and collect dependencies from gradle cache",
+     "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/3579"
     },
     {
-     "age_days": 2638,
+     "age_days": 2639,
      "comments": 10,
      "created_at": "2019-10-04T14:24:55Z",
      "labels": [
@@ -36,7 +35,7 @@
      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/1746"
     },
     {
-     "age_days": 2868,
+     "age_days": 2869,
      "comments": 9,
      "created_at": "2019-02-16T10:54:38Z",
      "labels": [
@@ -52,7 +51,7 @@
      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/1381"
     },
     {
-     "age_days": 2868,
+     "age_days": 2869,
      "comments": 10,
      "created_at": "2019-02-16T09:35:10Z",
      "labels": [
@@ -69,7 +68,7 @@
      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/1377"
     },
     {
-     "age_days": 3198,
+     "age_days": 3199,
      "comments": 7,
      "created_at": "2018-03-23T16:56:34Z",
      "labels": [
@@ -86,7 +85,7 @@
      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/1003"
     },
     {
-     "age_days": 3211,
+     "age_days": 3212,
      "comments": 3,
      "created_at": "2018-03-10T02:45:41Z",
      "labels": [
@@ -114,22 +113,7 @@
    "open_to_newcomers": 16,
    "shown": [
     {
-     "age_days": 2908,
-     "comments": 27,
-     "created_at": "2019-01-07T21:36:30Z",
-     "labels": [
-      "help wanted",
-      "Good First Contribution",
-      "Contribution Welcome"
-     ],
-     "number": 1486,
-     "repo": "deepchem/deepchem",
-     "status": "discussed",
-     "title": "DeepChem Windows Support",
-     "url": "https://github.com/deepchem/deepchem/issues/1486"
-    },
-    {
-     "age_days": 2984,
+     "age_days": 2985,
      "comments": 8,
      "created_at": "2018-10-23T20:22:54Z",
      "labels": [
@@ -143,7 +127,7 @@
      "url": "https://github.com/deepchem/deepchem/issues/1436"
     },
     {
-     "age_days": 3028,
+     "age_days": 3029,
      "comments": 5,
      "created_at": "2018-09-09T18:58:42Z",
      "labels": [
@@ -157,7 +141,7 @@
      "url": "https://github.com/deepchem/deepchem/issues/1400"
     },
     {
-     "age_days": 3091,
+     "age_days": 3092,
      "comments": 5,
      "created_at": "2018-07-08T03:40:59Z",
      "labels": [
@@ -171,7 +155,7 @@
      "url": "https://github.com/deepchem/deepchem/issues/1309"
     },
     {
-     "age_days": 3129,
+     "age_days": 3130,
      "comments": 4,
      "created_at": "2018-05-31T19:56:51Z",
      "labels": [
@@ -185,8 +169,8 @@
      "url": "https://github.com/deepchem/deepchem/issues/1282"
     },
     {
-     "age_days": 3205,
-     "comments": 2,
+     "age_days": 3206,
+     "comments": 3,
      "created_at": "2018-03-16T20:23:56Z",
      "labels": [
       "Good First Contribution",
@@ -197,6 +181,20 @@
      "status": "discussed",
      "title": "Make Dataset Accept List of X, y, w, ids",
      "url": "https://github.com/deepchem/deepchem/issues/1161"
+    },
+    {
+     "age_days": 3207,
+     "comments": 6,
+     "created_at": "2018-03-15T21:06:27Z",
+     "labels": [
+      "Good First Contribution",
+      "Contribution Welcome"
+     ],
+     "number": 1159,
+     "repo": "deepchem/deepchem",
+     "status": "discussed",
+     "title": "Document Data Requirements for out Models",
+     "url": "https://github.com/deepchem/deepchem/issues/1159"
     }
    ],
    "total_open": 39
@@ -205,7 +203,7 @@
    "open_to_newcomers": 1,
    "shown": [
     {
-     "age_days": 158,
+     "age_days": 159,
      "comments": 14,
      "created_at": "2026-07-19T12:44:26Z",
      "labels": [
@@ -234,7 +232,7 @@
    "open_to_newcomers": 2,
    "shown": [
     {
-     "age_days": 1896,
+     "age_days": 1897,
      "comments": 17,
      "created_at": "2021-10-15T08:08:21Z",
      "labels": [
@@ -249,7 +247,7 @@
      "url": "https://github.com/kubevirt/kubevirt/issues/6617"
     },
     {
-     "age_days": 2009,
+     "age_days": 2010,
      "comments": 9,
      "created_at": "2021-06-24T15:24:01Z",
      "labels": [
@@ -275,7 +273,7 @@
    "open_to_newcomers": 3,
    "shown": [
     {
-     "age_days": 793,
+     "age_days": 794,
      "comments": 20,
      "created_at": "2024-10-22T14:51:07Z",
      "labels": [
@@ -293,7 +291,7 @@
      "url": "https://github.com/meshery/meshery/issues/12455"
     },
     {
-     "age_days": 793,
+     "age_days": 794,
      "comments": 18,
      "created_at": "2024-10-22T14:30:55Z",
      "labels": [
@@ -311,7 +309,7 @@
      "url": "https://github.com/meshery/meshery/issues/12451"
     },
     {
-     "age_days": 1037,
+     "age_days": 1038,
      "comments": 32,
      "created_at": "2024-02-21T18:41:16Z",
      "labels": [
@@ -352,7 +350,7 @@
    "open_to_newcomers": 1,
    "shown": [
     {
-     "age_days": 1196,
+     "age_days": 1197,
      "comments": 36,
      "created_at": "2023-09-15T02:35:09Z",
      "labels": [
@@ -369,7 +367,7 @@
      "url": "https://github.com/oppia/oppia/issues/18876"
     }
    ],
-   "total_open": 43
+   "total_open": 42
   },
   "rocket-chat": {
    "open_to_newcomers": 0,
@@ -380,7 +378,7 @@
    "open_to_newcomers": 2,
    "shown": [
     {
-     "age_days": 3164,
+     "age_days": 3165,
      "comments": 6,
      "created_at": "2018-04-26T15:13:27Z",
      "labels": [
@@ -394,7 +392,7 @@
      "url": "https://github.com/eclipse-sw360/sw360/issues/149"
     },
     {
-     "age_days": 3164,
+     "age_days": 3165,
      "comments": 4,
      "created_at": "2018-04-26T15:08:24Z",
      "labels": [
