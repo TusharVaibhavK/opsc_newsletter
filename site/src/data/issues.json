@@ -1,11 +1,11 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "orgs": {
   "aboutcode": {
    "open_to_newcomers": 12,
    "shown": [
     {
-     "age_days": 1140,
+     "age_days": 1141,
      "comments": 5,
      "created_at": "2023-11-11T16:26:16Z",
      "labels": [
@@ -19,23 +19,22 @@
      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/3579"
     },
     {
-     "age_days": 2639,
-     "comments": 10,
-     "created_at": "2019-10-04T14:24:55Z",
+     "age_days": 1166,
+     "comments": 4,
+     "created_at": "2023-10-17T09:24:54Z",
      "labels": [
-      "archive extraction",
-      "new feature",
+      "license scan",
       "easy",
       "good first issue"
      ],
-     "number": 1746,
+     "number": 3553,
      "repo": "aboutcode-org/scancode-toolkit",
      "status": "discussed",
-     "title": "Add support for electron ASAR archives",
-     "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/1746"
+     "title": "Scan and review https://github.com/emweb/wt/blob/8ada2e04a1a5ced7e865769d19a9b69b183fc39a/doc/licenses.md?plain=1#L153 for correctness",
+     "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/3553"
     },
     {
-     "age_days": 2869,
+     "age_days": 2870,
      "comments": 9,
      "created_at": "2019-02-16T10:54:38Z",
      "labels": [
@@ -51,7 +50,7 @@
      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/1381"
     },
     {
-     "age_days": 2869,
+     "age_days": 2870,
      "comments": 10,
      "created_at": "2019-02-16T09:35:10Z",
      "labels": [
@@ -68,7 +67,7 @@
      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/1377"
     },
     {
-     "age_days": 3199,
+     "age_days": 3200,
      "comments": 7,
      "created_at": "2018-03-23T16:56:34Z",
      "labels": [
@@ -85,7 +84,7 @@
      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/1003"
     },
     {
-     "age_days": 3212,
+     "age_days": 3213,
      "comments": 3,
      "created_at": "2018-03-10T02:45:41Z",
      "labels": [
@@ -113,21 +112,7 @@
    "open_to_newcomers": 16,
    "shown": [
     {
-     "age_days": 2985,
-     "comments": 8,
-     "created_at": "2018-10-23T20:22:54Z",
-     "labels": [
-      "Good First Contribution",
-      "Contribution Welcome"
-     ],
-     "number": 1436,
-     "repo": "deepchem/deepchem",
-     "status": "discussed",
-     "title": "MolDQN Implementation",
-     "url": "https://github.com/deepchem/deepchem/issues/1436"
-    },
-    {
-     "age_days": 3029,
+     "age_days": 3030,
      "comments": 5,
      "created_at": "2018-09-09T18:58:42Z",
      "labels": [
@@ -141,7 +126,7 @@
      "url": "https://github.com/deepchem/deepchem/issues/1400"
     },
     {
-     "age_days": 3092,
+     "age_days": 3093,
      "comments": 5,
      "created_at": "2018-07-08T03:40:59Z",
      "labels": [
@@ -155,7 +140,7 @@
      "url": "https://github.com/deepchem/deepchem/issues/1309"
     },
     {
-     "age_days": 3130,
+     "age_days": 3131,
      "comments": 4,
      "created_at": "2018-05-31T19:56:51Z",
      "labels": [
@@ -169,7 +154,7 @@
      "url": "https://github.com/deepchem/deepchem/issues/1282"
     },
     {
-     "age_days": 3206,
+     "age_days": 3207,
      "comments": 3,
      "created_at": "2018-03-16T20:23:56Z",
      "labels": [
@@ -183,7 +168,7 @@
      "url": "https://github.com/deepchem/deepchem/issues/1161"
     },
     {
-     "age_days": 3207,
+     "age_days": 3208,
      "comments": 6,
      "created_at": "2018-03-15T21:06:27Z",
      "labels": [
@@ -195,6 +180,20 @@
      "status": "discussed",
      "title": "Document Data Requirements for out Models",
      "url": "https://github.com/deepchem/deepchem/issues/1159"
+    },
+    {
+     "age_days": 3260,
+     "comments": 3,
+     "created_at": "2018-01-22T17:54:20Z",
+     "labels": [
+      "Good First Contribution",
+      "Contribution Welcome"
+     ],
+     "number": 1035,
+     "repo": "deepchem/deepchem",
+     "status": "discussed",
+     "title": "Enabling dc.feat to accept lists/arrays of smiles",
+     "url": "https://github.com/deepchem/deepchem/issues/1035"
     }
    ],
    "total_open": 39
@@ -203,7 +202,7 @@
    "open_to_newcomers": 1,
    "shown": [
     {
-     "age_days": 159,
+     "age_days": 160,
      "comments": 14,
      "created_at": "2026-07-19T12:44:26Z",
      "labels": [
@@ -232,7 +231,7 @@
    "open_to_newcomers": 2,
    "shown": [
     {
-     "age_days": 1897,
+     "age_days": 1898,
      "comments": 17,
      "created_at": "2021-10-15T08:08:21Z",
      "labels": [
@@ -247,7 +246,7 @@
      "url": "https://github.com/kubevirt/kubevirt/issues/6617"
     },
     {
-     "age_days": 2010,
+     "age_days": 2011,
      "comments": 9,
      "created_at": "2021-06-24T15:24:01Z",
      "labels": [
@@ -270,10 +269,10 @@
    "total_open": 2
   },
   "meshery": {
-   "open_to_newcomers": 3,
+   "open_to_newcomers": 2,
    "shown": [
     {
-     "age_days": 794,
+     "age_days": 795,
      "comments": 20,
      "created_at": "2024-10-22T14:51:07Z",
      "labels": [
@@ -291,25 +290,7 @@
      "url": "https://github.com/meshery/meshery/issues/12455"
     },
     {
-     "age_days": 794,
-     "comments": 18,
-     "created_at": "2024-10-22T14:30:55Z",
-     "labels": [
-      "kind/enhancement",
-      "help wanted",
-      "good first issue",
-      "issue/willfix",
-      "component/extensions",
-      "type/visual-design"
-     ],
-     "number": 12451,
-     "repo": "meshery/meshery",
-     "status": "discussed",
-     "title": "[Template] Create an UML Diagram template",
-     "url": "https://github.com/meshery/meshery/issues/12451"
-    },
-    {
-     "age_days": 1038,
+     "age_days": 1039,
      "comments": 32,
      "created_at": "2024-02-21T18:41:16Z",
      "labels": [
@@ -350,7 +331,7 @@
    "open_to_newcomers": 1,
    "shown": [
     {
-     "age_days": 1197,
+     "age_days": 1198,
      "comments": 36,
      "created_at": "2023-09-15T02:35:09Z",
      "labels": [
@@ -367,7 +348,7 @@
      "url": "https://github.com/oppia/oppia/issues/18876"
     }
    ],
-   "total_open": 42
+   "total_open": 43
   },
   "rocket-chat": {
    "open_to_newcomers": 0,
@@ -378,7 +359,7 @@
    "open_to_newcomers": 2,
    "shown": [
     {
-     "age_days": 3165,
+     "age_days": 3166,
      "comments": 6,
      "created_at": "2018-04-26T15:13:27Z",
      "labels": [
@@ -392,7 +373,7 @@
      "url": "https://github.com/eclipse-sw360/sw360/issues/149"
     },
     {
-     "age_days": 3165,
+     "age_days": 3166,
      "comments": 4,
      "created_at": "2018-04-26T15:08:24Z",
      "labels": [
