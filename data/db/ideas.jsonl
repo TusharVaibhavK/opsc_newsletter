@@ -85,12 +85,12 @@
 {"first_seen":"2026-10-05","last_seen":"2026-10-05","org":"mdanalysis","title":"Project 4: Lazy trajectory loading and indexing","url":"https://github.com/MDAnalysis/mdanalysis/wiki/GSoC-2026-Project-Ideas"}
 {"first_seen":"2026-10-05","last_seen":"2026-10-05","org":"mdanalysis","title":"Project 5: Dashboard for tracking WESTPA simulation progress","url":"https://github.com/MDAnalysis/mdanalysis/wiki/GSoC-2026-Project-Ideas"}
 {"first_seen":"2026-10-05","last_seen":"2026-10-05","org":"mdanalysis","title":"Project 6: Interface for post-simulation analysis (\"crawling\") of WESTPA simulations","url":"https://github.com/MDAnalysis/mdanalysis/wiki/GSoC-2026-Project-Ideas"}
-{"first_seen":"2026-10-05","last_seen":"2026-11-13","org":"meshery","title":"Project 1. Support for Azure in Meshery","url":"https://meshery.io/programs/gsoc/2026"}
-{"first_seen":"2026-10-05","last_seen":"2026-11-13","org":"meshery","title":"Project 2. Relationships for AWS services","url":"https://meshery.io/programs/gsoc/2026"}
-{"first_seen":"2026-10-05","last_seen":"2026-11-13","org":"meshery","title":"Project 3. Adapter for AI and LLMs","url":"https://meshery.io/programs/gsoc/2026"}
-{"first_seen":"2026-10-05","last_seen":"2026-11-13","org":"meshery","title":"Project 4. Graph Database Integration","url":"https://meshery.io/programs/gsoc/2026"}
-{"first_seen":"2026-10-05","last_seen":"2026-11-13","org":"meshery","title":"Project 5. Workflow Engine in Meshery","url":"https://meshery.io/programs/gsoc/2026"}
-{"first_seen":"2026-10-05","last_seen":"2026-11-13","org":"meshery","title":"Project 6. New Meshery Nighthawk Adapter","url":"https://meshery.io/programs/gsoc/2026"}
+{"first_seen":"2026-10-05","last_seen":"2026-12-28","org":"meshery","title":"Project 1. Support for Azure in Meshery","url":"https://meshery.io/programs/gsoc/2026"}
+{"first_seen":"2026-10-05","last_seen":"2026-12-28","org":"meshery","title":"Project 2. Relationships for AWS services","url":"https://meshery.io/programs/gsoc/2026"}
+{"first_seen":"2026-10-05","last_seen":"2026-12-28","org":"meshery","title":"Project 3. Adapter for AI and LLMs","url":"https://meshery.io/programs/gsoc/2026"}
+{"first_seen":"2026-10-05","last_seen":"2026-12-28","org":"meshery","title":"Project 4. Graph Database Integration","url":"https://meshery.io/programs/gsoc/2026"}
+{"first_seen":"2026-10-05","last_seen":"2026-12-28","org":"meshery","title":"Project 5. Workflow Engine in Meshery","url":"https://meshery.io/programs/gsoc/2026"}
+{"first_seen":"2026-10-05","last_seen":"2026-12-28","org":"meshery","title":"Project 6. New Meshery Nighthawk Adapter","url":"https://meshery.io/programs/gsoc/2026"}
 {"first_seen":"2026-10-05","last_seen":"2026-10-05","org":"ml4sci","title":"Administrators","url":"https://ml4sci.org/activities/gsoc2026.html"}
 {"first_seen":"2026-10-05","last_seen":"2026-10-05","org":"ml4sci","title":"Contacts","url":"https://ml4sci.org/activities/gsoc2026.html"}
 {"first_seen":"2026-10-05","last_seen":"2026-10-05","org":"ml4sci","title":"Participating Organizations in 2026","url":"https://ml4sci.org/activities/gsoc2026.html"}

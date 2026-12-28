@@ -27,8 +27,8 @@
     "web"
    ],
    "topics": [
-    "Geoinformation",
     "data",
+    "geoinformation",
     "open standards",
     "science",
     "spatial information infrastructures"
@@ -90,7 +90,7 @@
    "category": "End user applications",
    "curated": false,
    "description": "Australian Umbrella Org for Open-Source Projects",
-   "first_year": 2017,
+   "first_year": 2016,
    "in_latest": true,
    "links": {
     "ai_policy": null,
@@ -102,7 +102,7 @@
    },
    "name": "AOSSIE",
    "slug": "aossie",
-   "streak": 10,
+   "streak": 11,
    "technologies": [
     "android",
     "blockchain",
@@ -122,8 +122,9 @@
     "natural language processing",
     "web"
    ],
-   "total_projects": 137,
+   "total_projects": 142,
    "years": {
+    "2016": 6,
     "2017": 13,
     "2018": 13,
     "2019": 18,
@@ -133,7 +134,7 @@
     "2023": 6,
     "2024": 18,
     "2025": 19,
-    "2026": 22
+    "2026": 21
    }
   },
   {
@@ -169,11 +170,11 @@
     "ux"
    ],
    "topics": [
-    "MCP",
     "api",
     "artificial intelligence",
     "automation",
     "developer tools",
+    "mcp",
     "testing"
    ],
    "total_projects": 6,
@@ -213,11 +214,11 @@
     "web"
    ],
    "topics": [
-    "License",
-    "SBOM",
-    "SoftwareCompositionAnalysis",
     "dependencies",
-    "security"
+    "license",
+    "sbom",
+    "security",
+    "softwarecompositionanalysis"
    ],
    "total_projects": 34,
    "years": {
@@ -300,10 +301,10 @@
     "python"
    ],
    "topics": [
-    "Polar Science",
     "deep learning",
     "health",
     "neuroscience",
+    "polar science",
     "science"
    ],
    "total_projects": 20,
@@ -337,8 +338,8 @@
     "rust"
    ],
    "topics": [
-    "Flashcards",
     "education",
+    "flashcards",
     "mobile",
     "user generated content"
    ],
@@ -375,10 +376,10 @@
     "rust"
    ],
    "topics": [
-    "OLAP",
     "big data",
     "data",
-    "database"
+    "database",
+    "olap"
    ],
    "total_projects": 2,
    "years": {
@@ -456,7 +457,7 @@
     "robotics",
     "unmanned vehicle"
    ],
-   "total_projects": 41,
+   "total_projects": 40,
    "years": {
     "2017": 3,
     "2018": 5,
@@ -467,7 +468,7 @@
     "2023": 4,
     "2024": 4,
     "2025": 5,
-    "2026": 3
+    "2026": 2
    }
   },
   {
@@ -488,15 +489,15 @@
    "slug": "asyncapi",
    "streak": 0,
    "technologies": [
-    "RAML",
     "go",
     "java",
     "javascript",
+    "raml",
     "typescript"
    ],
    "topics": [
-    "Architectures",
     "api",
+    "architectures",
     "cloud",
     "web"
    ],
@@ -539,7 +540,7 @@
     "high-performance computing",
     "ray tracing"
    ],
-   "total_projects": 81,
+   "total_projects": 80,
    "years": {
     "2016": 9,
     "2017": 8,
@@ -551,7 +552,7 @@
     "2023": 5,
     "2024": 9,
     "2025": 6,
-    "2026": 8
+    "2026": 7
    }
   },
   {
@@ -580,11 +581,11 @@
     "zephyr"
    ],
    "topics": [
-    "Personal Server",
     "artificial intelligence",
     "embedded",
     "iot",
     "networking",
+    "personal server",
     "robotics"
    ],
    "total_projects": 43,
@@ -794,14 +795,14 @@
     "python"
    ],
    "topics": [
-    "Performance Optimisation",
     "algorithmics",
     "big data",
     "data",
     "machine learning",
-    "particle physics"
+    "particle physics",
+    "performance optimisation"
    ],
-   "total_projects": 239,
+   "total_projects": 238,
    "years": {
     "2017": 20,
     "2018": 26,
@@ -812,7 +813,7 @@
     "2023": 16,
     "2024": 17,
     "2025": 25,
-    "2026": 26
+    "2026": 25
    }
   },
   {
@@ -927,7 +928,7 @@
    "slug": "chips-alliance",
    "streak": 0,
    "technologies": [
-    "ASIC",
+    "asic",
     "chisel",
     "fpga",
     "hardware",
@@ -935,11 +936,11 @@
     "systemverilog"
    ],
    "topics": [
-    "ASIC design",
-    "HDL",
-    "IP cores",
+    "asic design",
     "chiplets",
-    "embedded"
+    "embedded",
+    "hdl",
+    "ip cores"
    ],
    "total_projects": 12,
    "years": {
@@ -966,10 +967,10 @@
    "slug": "cncf",
    "streak": 10,
    "technologies": [
-    "OpenTelemetry",
     "devops",
     "envoy",
     "kubernetes",
+    "opentelemetry",
     "prometheus"
    ],
    "topics": [
@@ -1015,7 +1016,7 @@
     "python"
    ],
    "topics": [
-    "Checkpoint/Restore",
+    "checkpoint/restore",
     "cloud",
     "containers"
    ],
@@ -1102,15 +1103,15 @@
     "python"
    ],
    "topics": [
-    "Data Meshes",
-    "MLOps",
     "artificial intelligence",
     "bioinformatics",
     "biology",
     "cloud",
     "data",
+    "data meshes",
     "devops",
-    "machine learning"
+    "machine learning",
+    "mlops"
    ],
    "total_projects": 6,
    "years": {
@@ -1141,8 +1142,8 @@
     "python"
    ],
    "topics": [
-    "Software-Defined-Storage",
-    "distributed systems"
+    "distributed systems",
+    "software-defined-storage"
    ],
    "total_projects": 34,
    "years": {
@@ -1438,12 +1439,12 @@
     "scss"
    ],
    "topics": [
-    "History",
     "assyriology",
     "cultural heritage",
     "culture",
     "data",
     "digitization",
+    "history",
     "natural language processing",
     "science"
    ],
@@ -1645,15 +1646,15 @@
    "slug": "datenlord",
    "streak": 0,
    "technologies": [
-    "Distributed key-value store",
-    "Metadata management",
     "devops",
+    "distributed key-value store",
     "kubernetes",
+    "metadata management",
     "rust"
    ],
    "topics": [
-    "Data Infrastructure",
     "cloud",
+    "data infrastructure",
     "open source",
     "storage"
    ],
@@ -1693,7 +1694,7 @@
     "mobian",
     "raspberrypi_builds"
    ],
-   "total_projects": 84,
+   "total_projects": 82,
    "years": {
     "2016": 20,
     "2018": 22,
@@ -1703,7 +1704,7 @@
     "2022": 2,
     "2024": 7,
     "2025": 8,
-    "2026": 7
+    "2026": 5
    }
   },
   {
@@ -1733,10 +1734,10 @@
     "pytorch"
    ],
    "topics": [
-    "Drug Discovery",
     "artificial intelligence",
     "biology",
     "chemistry",
+    "drug discovery",
     "materials science",
     "science"
    ],
@@ -1751,7 +1752,7 @@
    "category": "Security",
    "curated": false,
    "description": "Biomedical research to advance healthcare",
-   "first_year": 2021,
+   "first_year": 2016,
    "in_latest": false,
    "links": {
     "ai_policy": null,
@@ -1783,8 +1784,10 @@
     "science",
     "workflows"
    ],
-   "total_projects": 27,
+   "total_projects": 36,
    "years": {
+    "2016": 5,
+    "2019": 4,
     "2021": 6,
     "2022": 8,
     "2023": 5,
@@ -1861,13 +1864,13 @@
     "symfony"
    ],
    "topics": [
-    "DXP",
-    "Massive community",
     "cloud",
     "diversity",
+    "dxp",
+    "massive community",
     "web"
    ],
-   "total_projects": 45,
+   "total_projects": 44,
    "years": {
     "2016": 9,
     "2017": 6,
@@ -1878,7 +1881,7 @@
     "2023": 4,
     "2024": 6,
     "2025": 7,
-    "2026": 6
+    "2026": 5
    }
   },
   {
@@ -1899,10 +1902,10 @@
    "slug": "erofs-filesystem",
    "streak": 1,
    "technologies": [
-    "Containerd",
     "android",
     "c",
-    "gVisor",
+    "containerd",
+    "gvisor",
     "kernel",
     "linux",
     "mobile"
@@ -2062,10 +2065,10 @@
    "slug": "flare",
    "streak": 4,
    "technologies": [
-    "Ghidra",
-    "Sandbox",
+    "ghidra",
     "ida-pro",
-    "python"
+    "python",
+    "sandbox"
    ],
    "topics": [
     "decompilation",
@@ -2116,7 +2119,7 @@
     "mobile",
     "web"
    ],
-   "total_projects": 160,
+   "total_projects": 154,
    "years": {
     "2016": 18,
     "2017": 51,
@@ -2124,7 +2127,7 @@
     "2019": 14,
     "2024": 5,
     "2025": 16,
-    "2026": 24
+    "2026": 18
    }
   },
   {
@@ -2208,13 +2211,13 @@
     "web"
    ],
    "topics": [
-    "NetworkManager",
     "artificial intelligence",
     "containers",
     "distribution",
     "linux",
     "llms",
     "mobile",
+    "networkmanager",
     "operating systems",
     "platform",
     "web"
@@ -2252,10 +2255,10 @@
     "python"
    ],
    "topics": [
-    "Fortran",
     "compiler",
     "developer tools",
     "devops",
+    "fortran",
     "programming languages"
    ],
    "total_projects": 24,
@@ -2333,27 +2336,27 @@
    "slug": "freecad",
    "streak": 4,
    "technologies": [
-    "OpenCASCADE",
-    "OpenInventor",
     "c++",
+    "opencascade",
+    "openinventor",
     "python",
     "qt"
    ],
    "topics": [
     "3d",
-    "BIM",
-    "CAM",
     "architecture",
+    "bim",
     "cad",
+    "cam",
     "engineering",
     "graphics"
    ],
-   "total_projects": 13,
+   "total_projects": 12,
    "years": {
     "2023": 4,
     "2024": 1,
     "2025": 3,
-    "2026": 5
+    "2026": 4
    }
   },
   {
@@ -2415,8 +2418,8 @@
    "slug": "gnome-foundation",
    "streak": 11,
    "technologies": [
-    "Flatpak",
     "c",
+    "flatpak",
     "gtk",
     "linux",
     "rust"
@@ -2546,8 +2549,8 @@
    "slug": "gnu-image-manipulation-program",
    "streak": 5,
    "technologies": [
-    "GEGL",
-    "c"
+    "c",
+    "gegl"
    ],
    "topics": [
     "design",
@@ -2600,12 +2603,12 @@
     "mail",
     "web"
    ],
-   "total_projects": 8,
+   "total_projects": 7,
    "years": {
     "2016": 3,
     "2019": 1,
     "2021": 0,
-    "2026": 4
+    "2026": 3
    }
   },
   {
@@ -2669,12 +2672,12 @@
    "slug": "gnu-project",
    "streak": 1,
    "technologies": [
-    "GNU",
     "autotools",
     "c",
     "c++",
     "compiler",
-    "gcc"
+    "gcc",
+    "gnu"
    ],
    "topics": [
     "binary tools",
@@ -2684,7 +2687,7 @@
     "operating systems",
     "toolchain"
    ],
-   "total_projects": 64,
+   "total_projects": 63,
    "years": {
     "2016": 15,
     "2017": 13,
@@ -2693,7 +2696,7 @@
     "2020": 7,
     "2023": 7,
     "2024": 3,
-    "2026": 5
+    "2026": 4
    }
   },
   {
@@ -2720,11 +2723,11 @@
     "simd"
    ],
    "topics": [
-    "Software-Defined Radio",
     "communications engineering",
     "dsp",
     "real-time",
-    "security"
+    "security",
+    "software-defined radio"
    ],
    "total_projects": 21,
    "years": {
@@ -2836,12 +2839,12 @@
    "slug": "gemini-cli",
    "streak": 1,
    "technologies": [
-    "A2A",
-    "MCP",
-    "Software Agent",
+    "a2a",
     "ai",
     "javascript",
     "machine learning",
+    "mcp",
+    "software agent",
     "typescript"
    ],
    "topics": [
@@ -2966,7 +2969,7 @@
     "scikit-learn"
    ],
    "topics": [
-    "Causal Inference",
+    "causal inference",
     "data",
     "machine learning",
     "time-series"
@@ -3043,11 +3046,11 @@
     "vue.js"
    ],
    "topics": [
-    "DevSecOps",
     "artificial intelligence",
     "cloud",
     "developer tools",
     "devops",
+    "devsecops",
     "git",
     "version control"
    ],
@@ -3136,9 +3139,9 @@
     "typescript"
    ],
    "topics": [
-    "Gemma",
-    "Jax",
     "artificial intelligence",
+    "gemma",
+    "jax",
     "programming languages",
     "python"
    ],
@@ -3179,11 +3182,11 @@
     "graphics",
     "programming languages"
    ],
-   "total_projects": 12,
+   "total_projects": 11,
    "years": {
     "2024": 3,
     "2025": 4,
-    "2026": 5
+    "2026": 4
    }
   },
   {
@@ -3254,7 +3257,7 @@
     "developer tools",
     "programming languages"
    ],
-   "total_projects": 73,
+   "total_projects": 72,
    "years": {
     "2018": 15,
     "2019": 15,
@@ -3263,7 +3266,7 @@
     "2022": 10,
     "2024": 4,
     "2025": 3,
-    "2026": 4
+    "2026": 3
    }
   },
   {
@@ -3291,16 +3294,16 @@
     "python"
    ],
    "topics": [
-    "Arts",
-    "Humanities",
     "artificial intelligence",
+    "arts",
+    "humanities",
     "machine learning"
    ],
-   "total_projects": 40,
+   "total_projects": 38,
    "years": {
     "2024": 11,
     "2025": 14,
-    "2026": 15
+    "2026": 13
    }
   },
   {
@@ -3335,7 +3338,7 @@
     "neuroscience",
     "science"
    ],
-   "total_projects": 232,
+   "total_projects": 231,
    "years": {
     "2016": 12,
     "2017": 13,
@@ -3347,7 +3350,7 @@
     "2023": 22,
     "2024": 27,
     "2025": 25,
-    "2026": 23
+    "2026": 22
    }
   },
   {
@@ -3368,16 +3371,16 @@
    "slug": "ioos",
    "streak": 3,
    "technologies": [
-    "NetCDF",
-    "Zarr",
     "java",
+    "netcdf",
     "python",
-    "r"
+    "r",
+    "zarr"
    ],
    "topics": [
-    "Marine Biodiversity",
-    "Oceanography",
     "data",
+    "marine biodiversity",
+    "oceanography",
     "science"
    ],
    "total_projects": 28,
@@ -3578,19 +3581,19 @@
    "slug": "invesalius",
    "streak": 4,
    "technologies": [
-    "Vtk",
     "cython",
     "data science",
     "dicom",
     "numpy",
-    "python"
+    "python",
+    "vtk"
    ],
    "topics": [
-    "3D Reconstruction",
     "3d printing",
-    "Neuronavigation",
+    "3d reconstruction",
     "computer vision",
-    "health"
+    "health",
+    "neuronavigation"
    ],
    "total_projects": 18,
    "years": {
@@ -3623,7 +3626,7 @@
     "python"
    ],
    "topics": [
-    "Jax",
+    "jax",
     "keras",
     "machine learning",
     "programming languages",
@@ -4020,7 +4023,7 @@
     "education",
     "science"
    ],
-   "total_projects": 176,
+   "total_projects": 175,
    "years": {
     "2016": 32,
     "2017": 24,
@@ -4032,7 +4035,7 @@
     "2023": 7,
     "2024": 10,
     "2025": 12,
-    "2026": 12
+    "2026": 11
    }
   },
   {
@@ -4069,13 +4072,13 @@
     "react"
    ],
    "topics": [
-    "API Testing",
-    "Functional Testing",
-    "Mock and Stubs Generation",
-    "No code platform",
+    "api testing",
     "artificial intelligence",
     "developer tools",
+    "functional testing",
     "machine learning",
+    "mock and stubs generation",
+    "no code platform",
     "testing"
    ],
    "total_projects": 10,
@@ -4197,11 +4200,11 @@
     "tekton"
    ],
    "topics": [
-    "SLSA",
-    "Tekton",
     "cloud-native",
     "devops",
-    "supplychain"
+    "slsa",
+    "supplychain",
+    "tekton"
    ],
    "total_projects": 3,
    "years": {
@@ -4226,25 +4229,25 @@
    "slug": "kornia",
    "streak": 2,
    "technologies": [
-    "Spatial AI",
     "cuda",
     "data science",
     "deep learning",
     "machine learning",
     "parallel computing",
-    "rust"
+    "rust",
+    "spatial ai"
    ],
    "topics": [
-    "3D Geometry",
+    "3d geometry",
     "artificial intelligence",
     "computer vision",
     "machine learning",
     "robotics"
    ],
-   "total_projects": 5,
+   "total_projects": 4,
    "years": {
     "2025": 2,
-    "2026": 3
+    "2026": 2
    }
   },
   {
@@ -4265,20 +4268,20 @@
    "slug": "kotlin-foundation",
    "streak": 4,
    "technologies": [
-    "Multiplatform",
-    "Parsers & Compilers",
     "ai",
     "build tools",
     "gradle",
     "java",
     "jvm",
     "kotlin",
-    "machine learning"
+    "machine learning",
+    "multiplatform",
+    "parsers & compilers"
    ],
    "topics": [
-    "Programming & Build Tools",
     "compiler",
     "developer tools",
+    "programming & build tools",
     "programming languages",
     "software engineering"
    ],
@@ -4344,13 +4347,13 @@
    "slug": "kubeflow",
    "streak": 3,
    "technologies": [
-    "YAML",
     "devops",
     "go",
     "javascript",
     "kubernetes",
     "python",
-    "typescript"
+    "typescript",
+    "yaml"
    ],
    "topics": [
     "artificial intelligence",
@@ -4359,12 +4362,12 @@
     "kubernetes",
     "machine learning"
    ],
-   "total_projects": 30,
+   "total_projects": 29,
    "years": {
     "2020": 2,
     "2024": 8,
     "2025": 11,
-    "2026": 9
+    "2026": 8
    }
   },
   {
@@ -4391,9 +4394,9 @@
     "ruby on rails"
    ],
    "topics": [
-    "Social participation",
     "devops",
     "mentoring",
+    "social participation",
     "web"
    ],
    "total_projects": 4,
@@ -4428,7 +4431,7 @@
     "compiler",
     "developer tools"
    ],
-   "total_projects": 133,
+   "total_projects": 131,
    "years": {
     "2016": 7,
     "2017": 8,
@@ -4440,7 +4443,7 @@
     "2023": 20,
     "2024": 12,
     "2025": 13,
-    "2026": 13
+    "2026": 11
    }
   },
   {
@@ -4555,8 +4558,8 @@
     "web"
    ],
    "topics": [
-    "Outreach",
     "education",
+    "outreach",
     "web"
    ],
    "total_projects": 3,
@@ -4595,13 +4598,13 @@
     "zmq"
    ],
    "topics": [
-    "Communication Protocols",
-    "Rover",
     "artificial intelligence",
     "automation",
+    "communication protocols",
     "cubesat",
     "mission control",
     "robotics",
+    "rover",
     "space"
    ],
    "total_projects": 10,
@@ -4732,7 +4735,7 @@
     "ux",
     "visualization"
    ],
-   "total_projects": 85,
+   "total_projects": 84,
    "years": {
     "2016": 4,
     "2017": 3,
@@ -4743,7 +4746,7 @@
     "2023": 11,
     "2024": 11,
     "2025": 10,
-    "2026": 11
+    "2026": 10
    }
   },
   {
@@ -4768,12 +4771,12 @@
     "python"
    ],
    "topics": [
-    "Structural engineering",
     "aeroelasticity",
     "multibody dynamics",
     "robotics",
     "science",
-    "scientific computing"
+    "scientific computing",
+    "structural engineering"
    ],
    "total_projects": 13,
    "years": {
@@ -4903,14 +4906,14 @@
     "physics",
     "science"
    ],
-   "total_projects": 152,
+   "total_projects": 149,
    "years": {
     "2021": 19,
     "2022": 20,
     "2023": 23,
     "2024": 26,
     "2025": 31,
-    "2026": 33
+    "2026": 30
    }
   },
   {
@@ -4931,21 +4934,21 @@
    "slug": "mllam",
    "streak": 1,
    "technologies": [
-    "Zarr",
     "data science",
     "deep learning",
     "machine learning",
     "numpy",
     "python",
     "pytorch",
-    "xarray"
+    "xarray",
+    "zarr"
    ],
    "topics": [
-    "Weather Forecasting",
     "artificial intelligence",
     "deep learning",
     "earth science",
-    "machine learning"
+    "machine learning",
+    "weather forecasting"
    ],
    "total_projects": 2,
    "years": {
@@ -4970,7 +4973,7 @@
    "slug": "malariagen",
    "streak": 1,
    "technologies": [
-    "GCS",
+    "gcs",
     "python"
    ],
    "topics": [
@@ -5014,8 +5017,8 @@
     "python"
    ],
    "topics": [
-    "Database Engines",
     "database",
+    "database engines",
     "sql"
    ],
    "total_projects": 46,
@@ -5057,11 +5060,11 @@
     "symfony"
    ],
    "topics": [
-    "DXP",
-    "Digital Marketing",
-    "Marketing",
-    "Marketing Automation",
-    "artificial intelligence"
+    "artificial intelligence",
+    "digital marketing",
+    "dxp",
+    "marketing",
+    "marketing automation"
    ],
    "total_projects": 2,
    "years": {
@@ -5095,11 +5098,11 @@
     "visual design"
    ],
    "topics": [
-    "Platform Engineering",
     "cloud",
     "communication",
     "devops",
-    "infrastructure as design"
+    "infrastructure as design",
+    "platform engineering"
    ],
    "total_projects": 7,
    "years": {
@@ -5218,10 +5221,10 @@
     "python"
    ],
    "topics": [
-    "ML Ops",
-    "Orchestrator",
     "data",
-    "machine learning"
+    "machine learning",
+    "ml ops",
+    "orchestrator"
    ],
    "total_projects": 2,
    "years": {
@@ -5288,17 +5291,17 @@
    "slug": "micro-electronics-research-lab-uitu",
    "streak": 0,
    "technologies": [
-    "Processor",
     "hardware",
     "memory",
+    "processor",
     "risc-v",
     "systemonchip"
    ],
    "topics": [
-    "Processor",
     "embedded",
     "hardware",
-    "iot"
+    "iot",
+    "processor"
    ],
    "total_projects": 12,
    "years": {
@@ -5374,8 +5377,8 @@
     "rust"
    ],
    "topics": [
-    "Compostion AI",
     "artificial intelligence",
+    "compostion ai",
     "development framework"
    ],
    "total_projects": 2,
@@ -5561,10 +5564,10 @@
    "slug": "neovim",
    "streak": 2,
    "technologies": [
-    "Zig",
     "c",
     "lua",
-    "rpc"
+    "rpc",
+    "zig"
    ],
    "topics": [
     "artificial intelligence",
@@ -5647,8 +5650,8 @@
     "typescript"
    ],
    "topics": [
-    "Desktop App Development",
     "applications",
+    "desktop app development",
     "framework",
     "lightweight framework"
    ],
@@ -5677,16 +5680,16 @@
    "slug": "nightwatch-js",
    "streak": 0,
    "technologies": [
-    "WebDriver",
     "javascript",
     "node.js",
     "selenium",
-    "typescript"
+    "typescript",
+    "webdriver"
    ],
    "topics": [
-    "Component testing",
-    "Functional Testing",
-    "Native mobile app testing",
+    "component testing",
+    "functional testing",
+    "native mobile app testing",
     "testing"
    ],
    "total_projects": 2,
@@ -5716,11 +5719,11 @@
     "nix"
    ],
    "topics": [
-    "Infrastructure as Code",
-    "InfrastrucutreAsCode",
     "build system",
     "configuration management",
     "declarative",
+    "infrastructure as code",
+    "infrastrucutreascode",
     "operating systems",
     "programming languages",
     "reproducible"
@@ -5762,7 +5765,7 @@
     "science",
     "scientific computing"
    ],
-   "total_projects": 303,
+   "total_projects": 302,
    "years": {
     "2016": 7,
     "2017": 10,
@@ -5774,7 +5777,7 @@
     "2023": 24,
     "2024": 35,
     "2025": 31,
-    "2026": 27
+    "2026": 26
    }
   },
   {
@@ -5840,16 +5843,16 @@
    "slug": "owasp-foundation",
    "streak": 9,
    "technologies": [
-    "Juice Shop",
-    "ZAP",
     "java",
     "javascript",
-    "python"
+    "juice shop",
+    "python",
+    "zap"
    ],
    "topics": [
-    "DevSecOps",
     "application security",
     "cloud",
+    "devsecops",
     "security",
     "web"
    ],
@@ -5929,8 +5932,8 @@
    "slug": "open-chromosome-collective",
    "streak": 0,
    "technologies": [
-    "HDF5",
     "data science",
+    "hdf5",
     "machine learning",
     "numpy",
     "pandas",
@@ -6104,11 +6107,11 @@
     "web"
    ],
    "topics": [
-    "HMIS",
-    "Telemedicine and Remote Care",
     "artificial intelligence",
     "health",
-    "social good"
+    "hmis",
+    "social good",
+    "telemedicine and remote care"
    ],
    "total_projects": 8,
    "years": {
@@ -6135,23 +6138,23 @@
    "slug": "open-robotics",
    "streak": 9,
    "technologies": [
-    "Bevy",
-    "Open-RMF",
+    "bevy",
     "c++",
     "gazebo",
     "ignition",
+    "open-rmf",
     "python",
     "ros"
    ],
    "topics": [
-    "Control",
-    "Hardware Control",
     "buildfarms",
+    "control",
     "fleet management",
+    "hardware control",
     "robotics",
     "simulation"
    ],
-   "total_projects": 54,
+   "total_projects": 53,
    "years": {
     "2016": 7,
     "2018": 4,
@@ -6162,7 +6165,7 @@
     "2023": 3,
     "2024": 5,
     "2025": 9,
-    "2026": 8
+    "2026": 7
    }
   },
   {
@@ -6219,7 +6222,7 @@
    "slug": "open-science-labs",
    "streak": 2,
    "technologies": [
-    "AST",
+    "ast",
     "c++",
     "devops",
     "docker",
@@ -6313,10 +6316,10 @@
     "mobile"
    ],
    "topics": [
-    "Transit",
     "applications",
     "artificial intelligence",
     "bus",
+    "transit",
     "travel"
    ],
    "total_projects": 13,
@@ -6400,7 +6403,7 @@
     "physics",
     "science"
    ],
-   "total_projects": 82,
+   "total_projects": 81,
    "years": {
     "2016": 7,
     "2017": 8,
@@ -6412,7 +6415,7 @@
     "2023": 6,
     "2024": 8,
     "2025": 5,
-    "2026": 5
+    "2026": 4
    }
   },
   {
@@ -6486,8 +6489,8 @@
     "spring"
    ],
    "topics": [
-    "Laboratory Information System",
-    "health"
+    "health",
+    "laboratory information system"
    ],
    "total_projects": 13,
    "years": {
@@ -6523,13 +6526,13 @@
     "react"
    ],
    "topics": [
-    "Electronic Medical Record System",
     "automation",
+    "electronic medical record system",
     "platform",
     "testing",
     "web"
    ],
-   "total_projects": 102,
+   "total_projects": 101,
    "years": {
     "2016": 9,
     "2017": 15,
@@ -6541,26 +6544,26 @@
     "2023": 9,
     "2024": 6,
     "2025": 8,
-    "2026": 8
+    "2026": 7
    }
   },
   {
    "category": "Science and medicine",
    "curated": false,
-   "description": "OpenMS GSoC: Advancing Algorithms & AI for Biomedical Insights",
+   "description": "Advancing Algorithms & AI for Biomedical Insights",
    "first_year": 2025,
-   "in_latest": false,
+   "in_latest": true,
    "links": {
     "ai_policy": null,
     "chat": "https://discord.com/invite/4TAGhqJ7s5",
-    "guide": "https://openms.de/news/gsoc2025/",
-    "homepage": "https://openms.de",
-    "ideas": "https://www.openms.org/news/gsoc2025/",
+    "guide": "https://openms.de/news/gsoc2026/",
+    "homepage": "https://OpenMS.org",
+    "ideas": "https://openms.de/news/gsoc2026/",
     "ideas_next": null
    },
    "name": "OpenMS",
    "slug": "openms",
-   "streak": 0,
+   "streak": 2,
    "technologies": [
     "c++",
     "cython",
@@ -6568,17 +6571,21 @@
     "machine learning",
     "python",
     "pytorch",
-    "r"
+    "r",
+    "streamlit"
    ],
    "topics": [
     "algorithms",
     "automation",
+    "chemistry",
     "deep learning",
+    "science",
     "web"
    ],
-   "total_projects": 2,
+   "total_projects": 5,
    "years": {
-    "2025": 2
+    "2025": 2,
+    "2026": 3
    }
   },
   {
@@ -6674,7 +6681,7 @@
     "c++",
     "devops",
     "docker",
-    "glTF",
+    "gltf",
     "java",
     "javascript",
     "python",
@@ -6687,7 +6694,7 @@
     "user interface",
     "web"
    ],
-   "total_projects": 49,
+   "total_projects": 48,
    "years": {
     "2016": 4,
     "2017": 5,
@@ -6699,7 +6706,7 @@
     "2023": 4,
     "2024": 4,
     "2025": 5,
-    "2026": 5
+    "2026": 4
    }
   },
   {
@@ -6727,19 +6734,19 @@
     "x86"
    ],
    "topics": [
-    "Model Serving",
     "artificial intelligence",
     "deep learning",
     "inference",
-    "machine learning"
+    "machine learning",
+    "model serving"
    ],
-   "total_projects": 48,
+   "total_projects": 47,
    "years": {
     "2022": 3,
     "2023": 5,
     "2024": 8,
     "2025": 14,
-    "2026": 18
+    "2026": 17
    }
   },
   {
@@ -6854,12 +6861,12 @@
    "slug": "organic-maps",
    "streak": 0,
    "technologies": [
-    "OpenStreetMap",
     "android",
     "c++",
     "ios",
     "java",
-    "mobile"
+    "mobile",
+    "openstreetmap"
    ],
    "topics": [
     "gis",
@@ -6936,9 +6943,9 @@
     "r"
    ],
    "topics": [
-    "Ecological Forecasting,",
     "climate science",
     "data",
+    "ecological forecasting,",
     "ecosystem models",
     "science"
    ],
@@ -6974,17 +6981,17 @@
    "slug": "pharo-consortium",
    "streak": 2,
    "technologies": [
-    "SUnit",
     "git",
     "pharo",
     "roassal",
     "smalltalk",
-    "spec"
+    "spec",
+    "sunit"
    ],
    "topics": [
-    "Modelling",
     "compiler",
     "machine learning",
+    "modelling",
     "music",
     "programming languages",
     "virtual machines"
@@ -7103,13 +7110,13 @@
     "python"
    ],
    "topics": [
-    "Benchmark",
+    "benchmark",
     "database",
     "sql",
     "user interface",
     "web"
    ],
-   "total_projects": 58,
+   "total_projects": 57,
    "years": {
     "2017": 4,
     "2018": 3,
@@ -7120,7 +7127,7 @@
     "2023": 12,
     "2024": 5,
     "2025": 7,
-    "2026": 7
+    "2026": 6
    }
   },
   {
@@ -7237,7 +7244,6 @@
    "slug": "project-mesa",
    "streak": 3,
    "technologies": [
-    "Vector Operations",
     "frontend",
     "gis",
     "llm",
@@ -7245,11 +7251,12 @@
     "object oriented programming",
     "python",
     "ui",
-    "ux"
+    "ux",
+    "vector operations"
    ],
    "topics": [
-    "Generative Science",
     "artificial intelligence",
+    "generative science",
     "simulation"
    ],
    "total_projects": 10,
@@ -7313,8 +7320,8 @@
    "slug": "purr-data",
    "streak": 0,
    "technologies": [
-    "Emscripten",
     "c",
+    "emscripten",
     "html",
     "javascript"
    ],
@@ -7358,7 +7365,7 @@
     "python"
    ],
    "topics": [
-    "Backup",
+    "backup",
     "compiler",
     "modeling",
     "security",
@@ -7739,11 +7746,11 @@
     "typescript"
    ],
    "topics": [
-    "Chat platform",
-    "Team Collaboration",
     "chat",
+    "chat platform",
     "communication",
-    "group chat"
+    "group chat",
+    "team collaboration"
    ],
    "total_projects": 113,
    "years": {
@@ -7831,7 +7838,7 @@
     "security",
     "web"
    ],
-   "total_projects": 43,
+   "total_projects": 42,
    "years": {
     "2016": 12,
     "2018": 5,
@@ -7840,7 +7847,7 @@
     "2021": 5,
     "2022": 3,
     "2023": 4,
-    "2026": 5
+    "2026": 4
    }
   },
   {
@@ -7865,8 +7872,8 @@
     "java"
    ],
    "topics": [
-    "Logic bugs",
     "database",
+    "logic bugs",
     "security",
     "testing"
    ],
@@ -7904,10 +7911,10 @@
     "spring boot"
    ],
    "topics": [
-    "SBOM",
     "compliance automation",
     "component repository",
     "license compliance",
+    "sbom",
     "vulnerabilities management"
    ],
    "total_projects": 5,
@@ -7942,7 +7949,7 @@
     "mathematics",
     "research"
    ],
-   "total_projects": 58,
+   "total_projects": 57,
    "years": {
     "2016": 5,
     "2017": 5,
@@ -7954,7 +7961,7 @@
     "2023": 6,
     "2024": 6,
     "2025": 6,
-    "2026": 4
+    "2026": 3
    }
   },
   {
@@ -8019,18 +8026,18 @@
    "slug": "scalable-parallel-computing-laboratory",
    "streak": 0,
    "technologies": [
-    "Serverless",
     "aws",
     "c++",
     "cloud",
     "mpi",
-    "python"
+    "python",
+    "serverless"
    ],
    "topics": [
-    "Serverless Computing",
     "faas",
     "high-performance computing",
-    "programming languages"
+    "programming languages",
+    "serverless computing"
    ],
    "total_projects": 6,
    "years": {
@@ -8112,13 +8119,13 @@
     "supercollider"
    ],
    "topics": [
-    "Telepresence",
     "accessibility",
     "cloud",
     "computer vision",
     "digital arts",
     "graphics",
     "multimedia",
+    "telepresence",
     "web"
    ],
    "total_projects": 12,
@@ -8146,19 +8153,19 @@
    "slug": "software-and-computational-systems-lab-at-lmu-munich",
    "streak": 0,
    "technologies": [
-    "Quarkus",
     "api",
     "grpc",
     "java",
     "javascript",
-    "python"
+    "python",
+    "quarkus"
    ],
    "topics": [
-    "SAT & SMT solving",
     "benchmarking",
     "cloud",
     "formal methods",
     "program analysis",
+    "sat & smt solving",
     "software verification"
    ],
    "total_projects": 12,
@@ -8188,10 +8195,10 @@
    "slug": "st-jude-children-s-research-hospital",
    "streak": 2,
    "technologies": [
-    "WDL",
     "python",
     "rust",
-    "simd"
+    "simd",
+    "wdl"
    ],
    "topics": [
     "bioinformatics",
@@ -8272,11 +8279,11 @@
     "python"
    ],
    "topics": [
-    "Adjoint Design Optimization",
-    "Computational Fluid Dynamics",
-    "Fluid Dynamics",
-    "Multi-Disciplinary Optimization",
-    "aerodynamics"
+    "adjoint design optimization",
+    "aerodynamics",
+    "computational fluid dynamics",
+    "fluid dynamics",
+    "multi-disciplinary optimization"
    ],
    "total_projects": 9,
    "years": {
@@ -8315,11 +8322,11 @@
     "web"
    ],
    "topics": [
-    "Security Defense",
     "civil society",
     "machine learning",
     "networking",
-    "security"
+    "security",
+    "security defense"
    ],
    "total_projects": 2,
    "years": {
@@ -8440,10 +8447,10 @@
     "swift"
    ],
    "topics": [
-    "Server development",
-    "Standard Libraries",
     "applications",
-    "compiler"
+    "compiler",
+    "server development",
+    "standard libraries"
    ],
    "total_projects": 29,
    "years": {
@@ -8546,7 +8553,7 @@
    "category": "Science and medicine",
    "curated": false,
    "description": "Exploring supernovae made easy",
-   "first_year": 2022,
+   "first_year": 2016,
    "in_latest": true,
    "links": {
     "ai_policy": null,
@@ -8558,7 +8565,7 @@
    },
    "name": "TARDIS RT Collaboration",
    "slug": "tardis-rt-collaboration",
-   "streak": 5,
+   "streak": 7,
    "technologies": [
     "data science",
     "jupyter",
@@ -8575,8 +8582,11 @@
     "simulation",
     "visualization"
    ],
-   "total_projects": 17,
+   "total_projects": 26,
    "years": {
+    "2016": 3,
+    "2020": 3,
+    "2021": 3,
     "2022": 4,
     "2023": 6,
     "2024": 3,
@@ -8684,18 +8694,18 @@
    "slug": "the-freebsd-project",
    "streak": 11,
    "technologies": [
-    "POSIX shell",
     "assembly",
     "c",
     "gnu make",
-    "llvm"
+    "llvm",
+    "posix shell"
    ],
    "topics": [
     "embedded",
     "operating systems",
     "virtualization"
    ],
-   "total_projects": 87,
+   "total_projects": 86,
    "years": {
     "2016": 12,
     "2017": 5,
@@ -8707,7 +8717,7 @@
     "2023": 6,
     "2024": 9,
     "2025": 12,
-    "2026": 11
+    "2026": 10
    }
   },
   {
@@ -8738,9 +8748,9 @@
     "web"
    ],
    "topics": [
-    "Threat Intelligence",
     "honeypots",
-    "malware analysis"
+    "malware analysis",
+    "threat intelligence"
    ],
    "total_projects": 109,
    "years": {
@@ -8866,7 +8876,6 @@
    "slug": "the-libreswan-project",
    "streak": 1,
    "technologies": [
-    "RFCs",
     "c",
     "kernel",
     "kvm",
@@ -8874,6 +8883,7 @@
     "namespaces",
     "nss",
     "python",
+    "rfcs",
     "shell",
     "virtualization"
    ],
@@ -8928,7 +8938,7 @@
     "printing",
     "zephyr"
    ],
-   "total_projects": 156,
+   "total_projects": 155,
    "years": {
     "2016": 11,
     "2017": 11,
@@ -8940,7 +8950,7 @@
     "2023": 11,
     "2024": 19,
     "2025": 21,
-    "2026": 19
+    "2026": 18
    }
   },
   {
@@ -9023,7 +9033,7 @@
     "unix",
     "userland"
    ],
-   "total_projects": 43,
+   "total_projects": 42,
    "years": {
     "2016": 4,
     "2017": 3,
@@ -9035,7 +9045,7 @@
     "2023": 2,
     "2024": 4,
     "2025": 3,
-    "2026": 5
+    "2026": 4
    }
   },
   {
@@ -9056,18 +9066,18 @@
    "slug": "the-openroad-initiative",
    "streak": 1,
    "technologies": [
-    "OpenRoad",
     "c++",
+    "openroad",
     "python",
     "tcl",
     "verilog"
    ],
    "topics": [
-    "ASIC design",
-    "LLM chip design",
-    "Open EDA",
-    "Open-source Design",
-    "OpenROAD chip design"
+    "asic design",
+    "llm chip design",
+    "open eda",
+    "open-source design",
+    "openroad chip design"
    ],
    "total_projects": 3,
    "years": {
@@ -9083,25 +9093,25 @@
    "links": {
     "ai_policy": null,
     "chat": "https://p4lang.zulipchat.com/",
-    "guide": "https://github.com/p4lang/gsoc/blob/main/2026/application_instructions.md",
+    "guide": "https://github.com/p4lang/gsoc/blob/main/program/2026/application_instructions.md",
     "homepage": "https://p4.org/",
-    "ideas": "https://github.com/p4lang/gsoc/blob/main/2026/ideas_list.md",
+    "ideas": "https://github.com/p4lang/gsoc/blob/main/program/2026/ideas_list.md",
     "ideas_next": null
    },
    "name": "The P4 Language Consortium",
    "slug": "the-p4-language-consortium",
    "streak": 3,
    "technologies": [
-    "Z3",
     "c++",
     "ebpf",
     "kernel",
     "linux",
     "llvm",
-    "mlir"
+    "mlir",
+    "z3"
    ],
    "topics": [
-    "AI/ML Networking",
+    "ai/ml networking",
     "compiler",
     "networking",
     "networking security",
@@ -9217,10 +9227,10 @@
     "web"
    ],
    "topics": [
-    "Human Rights",
-    "Surveillance",
     "anti-censorship",
-    "security"
+    "human rights",
+    "security",
+    "surveillance"
    ],
    "total_projects": 19,
    "years": {
@@ -9297,11 +9307,11 @@
     "qt"
    ],
    "topics": [
-    "Level Editor",
     "edit",
     "editing",
     "games",
-    "level"
+    "level",
+    "level editor"
    ],
    "total_projects": 5,
    "years": {
@@ -9492,7 +9502,7 @@
     "python"
    ],
    "topics": [
-    "Technology"
+    "technology"
    ],
    "total_projects": 4,
    "years": {
@@ -9525,18 +9535,18 @@
     "python"
    ],
    "topics": [
-    "Eye Tracking",
-    "Sentimental Analysis",
-    "Usability",
-    "User Evaluation",
     "artificial intelligence",
+    "eye tracking",
+    "sentimental analysis",
+    "usability",
+    "user evaluation",
     "user experience"
    ],
-   "total_projects": 12,
+   "total_projects": 11,
    "years": {
     "2024": 3,
     "2025": 5,
-    "2026": 4
+    "2026": 3
    }
   },
   {
@@ -9641,18 +9651,18 @@
    "slug": "waycrate",
    "streak": 0,
    "technologies": [
-    "Zig",
     "c",
     "c++",
     "rust",
-    "wayland"
+    "wayland",
+    "zig"
    ],
    "topics": [
-    "Desktop Portals",
-    "ScreenCapture",
-    "Wayland",
+    "desktop portals",
     "graphics",
-    "security"
+    "screencapture",
+    "security",
+    "wayland"
    ],
    "total_projects": 7,
    "years": {
@@ -9764,7 +9774,6 @@
    "slug": "xmpp-standards-foundation",
    "streak": 0,
    "technologies": [
-    "Objective C",
     "dart",
     "go",
     "gtk",
@@ -9772,18 +9781,19 @@
     "javascript",
     "mobile",
     "networking",
+    "objective c",
     "swift",
     "vala",
     "xmpp"
    ],
    "topics": [
-    "Jingle",
-    "Real-Time Communication",
     "audio",
     "chat",
     "communication",
+    "jingle",
     "multimedia",
     "real-time",
+    "real-time communication",
     "video"
    ],
    "total_projects": 11,
@@ -9822,8 +9832,8 @@
     "qt"
    ],
    "topics": [
-    "AGI",
     "accessibility",
+    "agi",
     "braille",
     "games",
     "web"
@@ -10043,15 +10053,15 @@
    "slug": "dora-rs",
    "streak": 2,
    "technologies": [
-    "Autonomous drive",
+    "autonomous drive",
     "c++",
     "python",
     "ros",
     "rust"
    ],
    "topics": [
-    "Autonomous Drive",
     "artificial intelligence",
+    "autonomous drive",
     "infrastructure",
     "programming languages",
     "python",
@@ -10202,7 +10212,7 @@
    "slug": "kro-kube-resource-orchestrator",
    "streak": 0,
    "technologies": [
-    "CEL",
+    "cel",
     "controller-runtime",
     "devops",
     "go",
@@ -10410,15 +10420,15 @@
     "ruby"
    ],
    "topics": [
-    "Security Cryptography",
     "artificial intelligence",
     "containers kubernetes",
     "developer tools",
     "machine learning",
     "operating systems",
+    "security cryptography",
     "systems management"
    ],
-   "total_projects": 60,
+   "total_projects": 59,
    "years": {
     "2016": 6,
     "2017": 5,
@@ -10429,7 +10439,7 @@
     "2023": 8,
     "2024": 11,
     "2025": 7,
-    "2026": 8
+    "2026": 7
    }
   },
   {

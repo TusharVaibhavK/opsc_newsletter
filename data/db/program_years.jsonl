@@ -37,6 +37,7 @@
 {"num_projects":3,"org":"ankidroid","program":"gsoc","year":2024}
 {"num_projects":2,"org":"ankidroid","program":"gsoc","year":2025}
 {"num_projects":2,"org":"ankidroid","program":"gsoc","year":2026}
+{"num_projects":6,"org":"aossie","program":"gsoc","year":2016}
 {"num_projects":13,"org":"aossie","program":"gsoc","year":2017}
 {"num_projects":13,"org":"aossie","program":"gsoc","year":2018}
 {"num_projects":18,"org":"aossie","program":"gsoc","year":2019}
@@ -46,7 +47,7 @@
 {"num_projects":6,"org":"aossie","program":"gsoc","year":2023}
 {"num_projects":18,"org":"aossie","program":"gsoc","year":2024}
 {"num_projects":19,"org":"aossie","program":"gsoc","year":2025}
-{"num_projects":22,"org":"aossie","program":"gsoc","year":2026}
+{"num_projects":21,"org":"aossie","program":"gsoc","year":2026}
 {"num_projects":2,"org":"apache-datafusion","program":"gsoc","year":2025}
 {"num_projects":11,"org":"apertium","program":"gsoc","year":2016}
 {"num_projects":10,"org":"apertium","program":"gsoc","year":2017}
@@ -68,7 +69,7 @@
 {"num_projects":4,"org":"ardupilot","program":"gsoc","year":2023}
 {"num_projects":4,"org":"ardupilot","program":"gsoc","year":2024}
 {"num_projects":5,"org":"ardupilot","program":"gsoc","year":2025}
-{"num_projects":3,"org":"ardupilot","program":"gsoc","year":2026}
+{"num_projects":2,"org":"ardupilot","program":"gsoc","year":2026}
 {"num_projects":8,"org":"asyncapi","program":"gsoc","year":2024}
 {"num_projects":7,"org":"asyncapi","program":"gsoc","year":2025}
 {"num_projects":6,"org":"beagleboard-org","program":"gsoc","year":2016}
@@ -103,7 +104,7 @@
 {"num_projects":5,"org":"brl-cad","program":"gsoc","year":2023}
 {"num_projects":9,"org":"brl-cad","program":"gsoc","year":2024}
 {"num_projects":6,"org":"brl-cad","program":"gsoc","year":2025}
-{"num_projects":8,"org":"brl-cad","program":"gsoc","year":2026}
+{"num_projects":7,"org":"brl-cad","program":"gsoc","year":2026}
 {"num_projects":12,"org":"c2si","program":"gsoc","year":2024}
 {"num_projects":14,"org":"c2si","program":"gsoc","year":2026}
 {"num_projects":2,"org":"camicroscope","program":"gsoc","year":2020}
@@ -149,7 +150,7 @@
 {"num_projects":16,"org":"cern-hsf","program":"gsoc","year":2023}
 {"num_projects":17,"org":"cern-hsf","program":"gsoc","year":2024}
 {"num_projects":25,"org":"cern-hsf","program":"gsoc","year":2025}
-{"num_projects":26,"org":"cern-hsf","program":"gsoc","year":2026}
+{"num_projects":25,"org":"cern-hsf","program":"gsoc","year":2026}
 {"num_projects":4,"org":"cgal-project","program":"gsoc","year":2017}
 {"num_projects":7,"org":"cgal-project","program":"gsoc","year":2018}
 {"num_projects":9,"org":"cgal-project","program":"gsoc","year":2019}
@@ -268,10 +269,12 @@
 {"num_projects":2,"org":"debian","program":"gsoc","year":2022}
 {"num_projects":7,"org":"debian","program":"gsoc","year":2024}
 {"num_projects":8,"org":"debian","program":"gsoc","year":2025}
-{"num_projects":7,"org":"debian","program":"gsoc","year":2026}
+{"num_projects":5,"org":"debian","program":"gsoc","year":2026}
 {"num_projects":8,"org":"deepchem","program":"gsoc","year":2024}
 {"num_projects":6,"org":"deepchem","program":"gsoc","year":2025}
 {"num_projects":5,"org":"deepchem","program":"gsoc","year":2026}
+{"num_projects":5,"org":"department-of-biomedical-informatics-emory-university","program":"gsoc","year":2016}
+{"num_projects":4,"org":"department-of-biomedical-informatics-emory-university","program":"gsoc","year":2019}
 {"num_projects":6,"org":"department-of-biomedical-informatics-emory-university","program":"gsoc","year":2021}
 {"num_projects":8,"org":"department-of-biomedical-informatics-emory-university","program":"gsoc","year":2022}
 {"num_projects":5,"org":"department-of-biomedical-informatics-emory-university","program":"gsoc","year":2023}
@@ -299,7 +302,7 @@
 {"num_projects":4,"org":"drupal-association","program":"gsoc","year":2023}
 {"num_projects":6,"org":"drupal-association","program":"gsoc","year":2024}
 {"num_projects":7,"org":"drupal-association","program":"gsoc","year":2025}
-{"num_projects":6,"org":"drupal-association","program":"gsoc","year":2026}
+{"num_projects":5,"org":"drupal-association","program":"gsoc","year":2026}
 {"num_projects":11,"org":"eclipse-foundation","program":"gsoc","year":2016}
 {"num_projects":10,"org":"eclipse-foundation","program":"gsoc","year":2017}
 {"num_projects":7,"org":"eclipse-foundation","program":"gsoc","year":2018}
@@ -348,7 +351,7 @@
 {"num_projects":14,"org":"fossasia","program":"gsoc","year":2019}
 {"num_projects":5,"org":"fossasia","program":"gsoc","year":2024}
 {"num_projects":16,"org":"fossasia","program":"gsoc","year":2025}
-{"num_projects":24,"org":"fossasia","program":"gsoc","year":2026}
+{"num_projects":18,"org":"fossasia","program":"gsoc","year":2026}
 {"num_projects":1,"org":"fossology","program":"gsoc","year":2018}
 {"num_projects":3,"org":"fossology","program":"gsoc","year":2019}
 {"num_projects":3,"org":"fossology","program":"gsoc","year":2020}
@@ -372,7 +375,7 @@
 {"num_projects":4,"org":"freecad","program":"gsoc","year":2023}
 {"num_projects":1,"org":"freecad","program":"gsoc","year":2024}
 {"num_projects":3,"org":"freecad","program":"gsoc","year":2025}
-{"num_projects":5,"org":"freecad","program":"gsoc","year":2026}
+{"num_projects":4,"org":"freecad","program":"gsoc","year":2026}
 {"num_projects":2,"org":"freetype","program":"gsoc","year":2017}
 {"num_projects":3,"org":"freetype","program":"gsoc","year":2018}
 {"num_projects":3,"org":"freetype","program":"gsoc","year":2019}
@@ -467,7 +470,7 @@
 {"num_projects":3,"org":"gnu-mailman-project","program":"gsoc","year":2016}
 {"num_projects":1,"org":"gnu-mailman-project","program":"gsoc","year":2019}
 {"num_projects":0,"org":"gnu-mailman-project","program":"gsoc","year":2021}
-{"num_projects":4,"org":"gnu-mailman-project","program":"gsoc","year":2026}
+{"num_projects":3,"org":"gnu-mailman-project","program":"gsoc","year":2026}
 {"num_projects":5,"org":"gnu-octave","program":"gsoc","year":2016}
 {"num_projects":4,"org":"gnu-octave","program":"gsoc","year":2017}
 {"num_projects":3,"org":"gnu-octave","program":"gsoc","year":2018}
@@ -486,7 +489,7 @@
 {"num_projects":7,"org":"gnu-project","program":"gsoc","year":2020}
 {"num_projects":7,"org":"gnu-project","program":"gsoc","year":2023}
 {"num_projects":3,"org":"gnu-project","program":"gsoc","year":2024}
-{"num_projects":5,"org":"gnu-project","program":"gsoc","year":2026}
+{"num_projects":4,"org":"gnu-project","program":"gsoc","year":2026}
 {"num_projects":2,"org":"gnu-radio","program":"gsoc","year":2016}
 {"num_projects":2,"org":"gnu-radio","program":"gsoc","year":2017}
 {"num_projects":2,"org":"gnu-radio","program":"gsoc","year":2018}
@@ -512,7 +515,7 @@
 {"num_projects":2,"org":"grame","program":"gsoc","year":2026}
 {"num_projects":3,"org":"graphite","program":"gsoc","year":2024}
 {"num_projects":4,"org":"graphite","program":"gsoc","year":2025}
-{"num_projects":5,"org":"graphite","program":"gsoc","year":2026}
+{"num_projects":4,"org":"graphite","program":"gsoc","year":2026}
 {"num_projects":5,"org":"haiku","program":"gsoc","year":2017}
 {"num_projects":2,"org":"haiku","program":"gsoc","year":2018}
 {"num_projects":1,"org":"haiku","program":"gsoc","year":2019}
@@ -529,10 +532,10 @@
 {"num_projects":10,"org":"haskell-org","program":"gsoc","year":2022}
 {"num_projects":4,"org":"haskell-org","program":"gsoc","year":2024}
 {"num_projects":3,"org":"haskell-org","program":"gsoc","year":2025}
-{"num_projects":4,"org":"haskell-org","program":"gsoc","year":2026}
+{"num_projects":3,"org":"haskell-org","program":"gsoc","year":2026}
 {"num_projects":11,"org":"humanai","program":"gsoc","year":2024}
 {"num_projects":14,"org":"humanai","program":"gsoc","year":2025}
-{"num_projects":15,"org":"humanai","program":"gsoc","year":2026}
+{"num_projects":13,"org":"humanai","program":"gsoc","year":2026}
 {"num_projects":12,"org":"incf","program":"gsoc","year":2016}
 {"num_projects":13,"org":"incf","program":"gsoc","year":2017}
 {"num_projects":16,"org":"incf","program":"gsoc","year":2018}
@@ -543,7 +546,7 @@
 {"num_projects":22,"org":"incf","program":"gsoc","year":2023}
 {"num_projects":27,"org":"incf","program":"gsoc","year":2024}
 {"num_projects":25,"org":"incf","program":"gsoc","year":2025}
-{"num_projects":23,"org":"incf","program":"gsoc","year":2026}
+{"num_projects":22,"org":"incf","program":"gsoc","year":2026}
 {"num_projects":2,"org":"inkscape","program":"gsoc","year":2016}
 {"num_projects":2,"org":"inkscape","program":"gsoc","year":2017}
 {"num_projects":0,"org":"inkscape","program":"gsoc","year":2018}
@@ -653,7 +656,7 @@
 {"num_projects":7,"org":"kde-community","program":"gsoc","year":2023}
 {"num_projects":10,"org":"kde-community","program":"gsoc","year":2024}
 {"num_projects":12,"org":"kde-community","program":"gsoc","year":2025}
-{"num_projects":12,"org":"kde-community","program":"gsoc","year":2026}
+{"num_projects":11,"org":"kde-community","program":"gsoc","year":2026}
 {"num_projects":2,"org":"keploy","program":"gsoc","year":2023}
 {"num_projects":3,"org":"keploy","program":"gsoc","year":2024}
 {"num_projects":5,"org":"keploy","program":"gsoc","year":2025}
@@ -670,7 +673,7 @@
 {"num_projects":3,"org":"kolibrios-project-team","program":"gsoc","year":2026}
 {"num_projects":3,"org":"konflux","program":"gsoc","year":2026}
 {"num_projects":2,"org":"kornia","program":"gsoc","year":2025}
-{"num_projects":3,"org":"kornia","program":"gsoc","year":2026}
+{"num_projects":2,"org":"kornia","program":"gsoc","year":2026}
 {"num_projects":4,"org":"kotlin-foundation","program":"gsoc","year":2023}
 {"num_projects":4,"org":"kotlin-foundation","program":"gsoc","year":2024}
 {"num_projects":7,"org":"kotlin-foundation","program":"gsoc","year":2025}
@@ -679,7 +682,7 @@
 {"num_projects":2,"org":"kubeflow","program":"gsoc","year":2020}
 {"num_projects":8,"org":"kubeflow","program":"gsoc","year":2024}
 {"num_projects":11,"org":"kubeflow","program":"gsoc","year":2025}
-{"num_projects":9,"org":"kubeflow","program":"gsoc","year":2026}
+{"num_projects":8,"org":"kubeflow","program":"gsoc","year":2026}
 {"num_projects":1,"org":"kubevirt","program":"gsoc","year":2023}
 {"num_projects":2,"org":"kubevirt","program":"gsoc","year":2024}
 {"num_projects":0,"org":"kubevirt","program":"gsoc","year":2025}
@@ -746,7 +749,7 @@
 {"num_projects":11,"org":"liquid-galaxy-project","program":"gsoc","year":2023}
 {"num_projects":11,"org":"liquid-galaxy-project","program":"gsoc","year":2024}
 {"num_projects":10,"org":"liquid-galaxy-project","program":"gsoc","year":2025}
-{"num_projects":11,"org":"liquid-galaxy-project","program":"gsoc","year":2026}
+{"num_projects":10,"org":"liquid-galaxy-project","program":"gsoc","year":2026}
 {"num_projects":7,"org":"llvm-compiler-infrastructure","program":"gsoc","year":2016}
 {"num_projects":8,"org":"llvm-compiler-infrastructure","program":"gsoc","year":2017}
 {"num_projects":8,"org":"llvm-compiler-infrastructure","program":"gsoc","year":2018}
@@ -757,7 +760,7 @@
 {"num_projects":20,"org":"llvm-compiler-infrastructure","program":"gsoc","year":2023}
 {"num_projects":12,"org":"llvm-compiler-infrastructure","program":"gsoc","year":2024}
 {"num_projects":13,"org":"llvm-compiler-infrastructure","program":"gsoc","year":2025}
-{"num_projects":13,"org":"llvm-compiler-infrastructure","program":"gsoc","year":2026}
+{"num_projects":11,"org":"llvm-compiler-infrastructure","program":"gsoc","year":2026}
 {"num_projects":2,"org":"malariagen","program":"gsoc","year":2026}
 {"num_projects":5,"org":"mariadb","program":"gsoc","year":2016}
 {"num_projects":1,"org":"mariadb","program":"gsoc","year":2017}
@@ -839,7 +842,7 @@
 {"num_projects":23,"org":"ml4sci","program":"gsoc","year":2023}
 {"num_projects":26,"org":"ml4sci","program":"gsoc","year":2024}
 {"num_projects":31,"org":"ml4sci","program":"gsoc","year":2025}
-{"num_projects":33,"org":"ml4sci","program":"gsoc","year":2026}
+{"num_projects":30,"org":"ml4sci","program":"gsoc","year":2026}
 {"num_projects":2,"org":"mllam","program":"gsoc","year":2026}
 {"num_projects":6,"org":"mlpack","program":"gsoc","year":2016}
 {"num_projects":10,"org":"mlpack","program":"gsoc","year":2017}
@@ -900,7 +903,7 @@
 {"num_projects":24,"org":"numfocus","program":"gsoc","year":2023}
 {"num_projects":35,"org":"numfocus","program":"gsoc","year":2024}
 {"num_projects":31,"org":"numfocus","program":"gsoc","year":2025}
-{"num_projects":27,"org":"numfocus","program":"gsoc","year":2026}
+{"num_projects":26,"org":"numfocus","program":"gsoc","year":2026}
 {"num_projects":1,"org":"omegaup","program":"gsoc","year":2018}
 {"num_projects":1,"org":"omegaup","program":"gsoc","year":2022}
 {"num_projects":3,"org":"omegaup","program":"gsoc","year":2023}
@@ -942,7 +945,7 @@
 {"num_projects":3,"org":"open-robotics","program":"gsoc","year":2023}
 {"num_projects":5,"org":"open-robotics","program":"gsoc","year":2024}
 {"num_projects":9,"org":"open-robotics","program":"gsoc","year":2025}
-{"num_projects":8,"org":"open-robotics","program":"gsoc","year":2026}
+{"num_projects":7,"org":"open-robotics","program":"gsoc","year":2026}
 {"num_projects":4,"org":"open-science-initiative-for-perfusion-imaging","program":"gsoc","year":2024}
 {"num_projects":5,"org":"open-science-initiative-for-perfusion-imaging","program":"gsoc","year":2025}
 {"num_projects":5,"org":"open-science-initiative-for-perfusion-imaging","program":"gsoc","year":2026}
@@ -973,7 +976,7 @@
 {"num_projects":6,"org":"openastronomy","program":"gsoc","year":2023}
 {"num_projects":8,"org":"openastronomy","program":"gsoc","year":2024}
 {"num_projects":5,"org":"openastronomy","program":"gsoc","year":2025}
-{"num_projects":5,"org":"openastronomy","program":"gsoc","year":2026}
+{"num_projects":4,"org":"openastronomy","program":"gsoc","year":2026}
 {"num_projects":11,"org":"opencv","program":"gsoc","year":2016}
 {"num_projects":15,"org":"opencv","program":"gsoc","year":2017}
 {"num_projects":8,"org":"opencv","program":"gsoc","year":2019}
@@ -996,8 +999,9 @@
 {"num_projects":9,"org":"openmrs","program":"gsoc","year":2023}
 {"num_projects":6,"org":"openmrs","program":"gsoc","year":2024}
 {"num_projects":8,"org":"openmrs","program":"gsoc","year":2025}
-{"num_projects":8,"org":"openmrs","program":"gsoc","year":2026}
+{"num_projects":7,"org":"openmrs","program":"gsoc","year":2026}
 {"num_projects":2,"org":"openms","program":"gsoc","year":2025}
+{"num_projects":3,"org":"openms","program":"gsoc","year":2026}
 {"num_projects":3,"org":"openms-inc","program":"gsoc","year":2026}
 {"num_projects":2,"org":"openrefine","program":"gsoc","year":2020}
 {"num_projects":1,"org":"openrefine","program":"gsoc","year":2024}
@@ -1011,7 +1015,7 @@
 {"num_projects":4,"org":"openstreetmap","program":"gsoc","year":2023}
 {"num_projects":4,"org":"openstreetmap","program":"gsoc","year":2024}
 {"num_projects":5,"org":"openstreetmap","program":"gsoc","year":2025}
-{"num_projects":5,"org":"openstreetmap","program":"gsoc","year":2026}
+{"num_projects":4,"org":"openstreetmap","program":"gsoc","year":2026}
 {"num_projects":6,"org":"opensuse-project","program":"gsoc","year":2016}
 {"num_projects":5,"org":"opensuse-project","program":"gsoc","year":2017}
 {"num_projects":2,"org":"opensuse-project","program":"gsoc","year":2018}
@@ -1021,12 +1025,12 @@
 {"num_projects":8,"org":"opensuse-project","program":"gsoc","year":2023}
 {"num_projects":11,"org":"opensuse-project","program":"gsoc","year":2024}
 {"num_projects":7,"org":"opensuse-project","program":"gsoc","year":2025}
-{"num_projects":8,"org":"opensuse-project","program":"gsoc","year":2026}
+{"num_projects":7,"org":"opensuse-project","program":"gsoc","year":2026}
 {"num_projects":3,"org":"openvino-toolkit","program":"gsoc","year":2022}
 {"num_projects":5,"org":"openvino-toolkit","program":"gsoc","year":2023}
 {"num_projects":8,"org":"openvino-toolkit","program":"gsoc","year":2024}
 {"num_projects":14,"org":"openvino-toolkit","program":"gsoc","year":2025}
-{"num_projects":18,"org":"openvino-toolkit","program":"gsoc","year":2026}
+{"num_projects":17,"org":"openvino-toolkit","program":"gsoc","year":2026}
 {"num_projects":5,"org":"openwisp","program":"gsoc","year":2017}
 {"num_projects":2,"org":"openwisp","program":"gsoc","year":2018}
 {"num_projects":2,"org":"openwisp","program":"gsoc","year":2019}
@@ -1109,7 +1113,7 @@
 {"num_projects":12,"org":"postgresql","program":"gsoc","year":2023}
 {"num_projects":5,"org":"postgresql","program":"gsoc","year":2024}
 {"num_projects":7,"org":"postgresql","program":"gsoc","year":2025}
-{"num_projects":7,"org":"postgresql","program":"gsoc","year":2026}
+{"num_projects":6,"org":"postgresql","program":"gsoc","year":2026}
 {"num_projects":2,"org":"postman","program":"gsoc","year":2020}
 {"num_projects":9,"org":"postman","program":"gsoc","year":2021}
 {"num_projects":8,"org":"postman","program":"gsoc","year":2023}
@@ -1223,7 +1227,7 @@
 {"num_projects":5,"org":"ruby","program":"gsoc","year":2021}
 {"num_projects":3,"org":"ruby","program":"gsoc","year":2022}
 {"num_projects":4,"org":"ruby","program":"gsoc","year":2023}
-{"num_projects":5,"org":"ruby","program":"gsoc","year":2026}
+{"num_projects":4,"org":"ruby","program":"gsoc","year":2026}
 {"num_projects":5,"org":"sagemath","program":"gsoc","year":2016}
 {"num_projects":5,"org":"sagemath","program":"gsoc","year":2017}
 {"num_projects":5,"org":"sagemath","program":"gsoc","year":2018}
@@ -1234,7 +1238,7 @@
 {"num_projects":6,"org":"sagemath","program":"gsoc","year":2023}
 {"num_projects":6,"org":"sagemath","program":"gsoc","year":2024}
 {"num_projects":6,"org":"sagemath","program":"gsoc","year":2025}
-{"num_projects":4,"org":"sagemath","program":"gsoc","year":2026}
+{"num_projects":3,"org":"sagemath","program":"gsoc","year":2026}
 {"num_projects":9,"org":"scala-center","program":"gsoc","year":2016}
 {"num_projects":8,"org":"scala-center","program":"gsoc","year":2017}
 {"num_projects":1,"org":"scala-center","program":"gsoc","year":2018}
@@ -1336,6 +1340,9 @@
 {"num_projects":2,"org":"synfig","program":"gsoc","year":2024}
 {"num_projects":2,"org":"synfig","program":"gsoc","year":2025}
 {"num_projects":2,"org":"synfig","program":"gsoc","year":2026}
+{"num_projects":3,"org":"tardis-rt-collaboration","program":"gsoc","year":2016}
+{"num_projects":3,"org":"tardis-rt-collaboration","program":"gsoc","year":2020}
+{"num_projects":3,"org":"tardis-rt-collaboration","program":"gsoc","year":2021}
 {"num_projects":4,"org":"tardis-rt-collaboration","program":"gsoc","year":2022}
 {"num_projects":6,"org":"tardis-rt-collaboration","program":"gsoc","year":2023}
 {"num_projects":3,"org":"tardis-rt-collaboration","program":"gsoc","year":2024}
@@ -1366,7 +1373,7 @@
 {"num_projects":6,"org":"the-freebsd-project","program":"gsoc","year":2023}
 {"num_projects":9,"org":"the-freebsd-project","program":"gsoc","year":2024}
 {"num_projects":12,"org":"the-freebsd-project","program":"gsoc","year":2025}
-{"num_projects":11,"org":"the-freebsd-project","program":"gsoc","year":2026}
+{"num_projects":10,"org":"the-freebsd-project","program":"gsoc","year":2026}
 {"num_projects":11,"org":"the-honeynet-project","program":"gsoc","year":2016}
 {"num_projects":12,"org":"the-honeynet-project","program":"gsoc","year":2017}
 {"num_projects":17,"org":"the-honeynet-project","program":"gsoc","year":2018}
@@ -1416,7 +1423,7 @@
 {"num_projects":11,"org":"the-linux-foundation","program":"gsoc","year":2023}
 {"num_projects":19,"org":"the-linux-foundation","program":"gsoc","year":2024}
 {"num_projects":21,"org":"the-linux-foundation","program":"gsoc","year":2025}
-{"num_projects":19,"org":"the-linux-foundation","program":"gsoc","year":2026}
+{"num_projects":18,"org":"the-linux-foundation","program":"gsoc","year":2026}
 {"num_projects":6,"org":"the-mifos-initiative","program":"gsoc","year":2016}
 {"num_projects":10,"org":"the-mifos-initiative","program":"gsoc","year":2017}
 {"num_projects":12,"org":"the-mifos-initiative","program":"gsoc","year":2018}
@@ -1437,7 +1444,7 @@
 {"num_projects":2,"org":"the-netbsd-foundation","program":"gsoc","year":2023}
 {"num_projects":4,"org":"the-netbsd-foundation","program":"gsoc","year":2024}
 {"num_projects":3,"org":"the-netbsd-foundation","program":"gsoc","year":2025}
-{"num_projects":5,"org":"the-netbsd-foundation","program":"gsoc","year":2026}
+{"num_projects":4,"org":"the-netbsd-foundation","program":"gsoc","year":2026}
 {"num_projects":5,"org":"the-ns-3-network-simulator-project","program":"gsoc","year":2017}
 {"num_projects":5,"org":"the-ns-3-network-simulator-project","program":"gsoc","year":2018}
 {"num_projects":4,"org":"the-ns-3-network-simulator-project","program":"gsoc","year":2019}
@@ -1483,7 +1490,7 @@
 {"num_projects":4,"org":"united-nations-office-of-information-communication-technology","program":"gsoc","year":2026}
 {"num_projects":3,"org":"uramaki-lab","program":"gsoc","year":2024}
 {"num_projects":5,"org":"uramaki-lab","program":"gsoc","year":2025}
-{"num_projects":4,"org":"uramaki-lab","program":"gsoc","year":2026}
+{"num_projects":3,"org":"uramaki-lab","program":"gsoc","year":2026}
 {"num_projects":3,"org":"videolan","program":"gsoc","year":2016}
 {"num_projects":9,"org":"videolan","program":"gsoc","year":2017}
 {"num_projects":10,"org":"videolan","program":"gsoc","year":2018}

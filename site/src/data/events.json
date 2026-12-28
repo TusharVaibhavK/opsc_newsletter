@@ -1,6 +1,40 @@
 [
  {
   "detail": {
+   "added": [
+    "Rank 01Winner10REWARDS",
+    "Rank 02Runner-up10REWARDS",
+    "Runner-up",
+    "Rank 03Podium9REWARDS",
+    "Ranks 04–05Top Five8REWARDS",
+    "Top Five",
+    "Ranks 06–10Top Ten9REWARDS",
+    "Top Ten",
+    "Ranks 11–20Top Twenty3REWARDS",
+    "Top Twenty"
+   ],
+   "dates_found": [
+    "December 30, 2026"
+   ],
+   "removed": [
+    "Rank 01Winner7REWARDS",
+    "Top 03Podium7REWARDS",
+    "Top 05Top five6REWARDS",
+    "Top five",
+    "Top 10Top ten6REWARDS",
+    "Top ten"
+   ]
+  },
+  "entity_slug": "nexus-spring-of-code",
+  "entity_type": "program",
+  "id": "d920cc3d3ecf",
+  "kind": "program_page_changed",
+  "occurred_at": "2026-12-28T07:11:48Z",
+  "title": "Nexus Spring of Code page changed: 10 ideas added, 6 removed",
+  "url": "https://www.nsoc.in/"
+ },
+ {
+  "detail": {
    "job": "collect_github"
   },
   "entity_slug": "collect_github",

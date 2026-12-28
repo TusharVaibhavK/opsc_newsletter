@@ -215,7 +215,7 @@
    "year": 2026
   },
   {
-   "title": "Create a new Concerto runtime for multi platform deployment",
+   "title": "Create a new Concerto Runtime in Rust for multi platform deployment",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/f44dBnag",
    "year": 2026
   },
@@ -386,7 +386,7 @@
  ],
  "ankidroid": [
   {
-   "title": "Open LLM Flashcard Generator and Importer for AnkiDroid",
+   "title": "Open LLM Flashcard Generation for AnkiDroid",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/XGTDRLdf",
    "year": 2026
   },
@@ -433,7 +433,7 @@
    "year": 2026
   },
   {
-   "title": "Chainvoice x StablePay: Secure Invoicing and Multi-Variant Djed Payments",
+   "title": "Chainvoice: Private On-Chain Invoicing with ThruBox Encrypted Relay",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/anb01dN5",
    "year": 2026
   },
@@ -468,7 +468,7 @@
    "year": 2026
   },
   {
-   "title": "Engineering i18n and l10n ready, WCAG 2.2 compliant and optimized landing pages for AOSSIE",
+   "title": "Engineering i18n, l10n ready, dual theme, WCAG 2.2 aware & optimized frontends, pages & npm packages",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/19Upjrdb",
    "year": 2026
   },
@@ -1258,13 +1258,13 @@
    "year": 2026
   },
   {
-   "title": "Tarunya Webiu Propsal",
-   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/zuLPFjoe",
+   "title": "TensorMap",
+   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/7hkN7P2p",
    "year": 2026
   },
   {
-   "title": "TensorMap",
-   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/7hkN7P2p",
+   "title": "WebiU Website and NPM Pack - C2SI / SCoRe Lab",
+   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/zuLPFjoe",
    "year": 2026
   },
   {
@@ -1655,6 +1655,11 @@
    "year": 2026
   },
   {
+   "title": "Automatic answering and evaluation of support tickets",
+   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/FahmhzH5",
+   "year": 2026
+  },
+  {
    "title": "BOA Constrictor: Benchmarking Neural Backbones for HEP Data Compression",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/qBOkNfGp",
    "year": 2026
@@ -1680,7 +1685,7 @@
    "year": 2026
   },
   {
-   "title": "Constellation Web Interface for Controlling and Monitoring Experimental Setups",
+   "title": "Constellation: Web Interface for Controlling and Monitoring Experimental Setups",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/Cr3qXGNx",
    "year": 2026
   },
@@ -1722,11 +1727,6 @@
   {
    "title": "Generative-AI Assisted Testing of Complex Stacks of Spack Packages",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/SVAvdUE4",
-   "year": 2026
-  },
-  {
-   "title": "HTCondor Live Tools with Solution Memory",
-   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/FahmhzH5",
    "year": 2026
   },
   {
@@ -3405,6 +3405,11 @@
    "year": 2026
   },
   {
+   "title": "Demonstrating Kpt Configuration-as-Data with the OpenTelemetry Demo",
+   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/WOgXdhMZ",
+   "year": 2026
+  },
+  {
    "title": "OSCAL Document Signing and Verification in compliance-trestle",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/8Jn2MtsT",
    "year": 2026
@@ -3412,11 +3417,6 @@
   {
    "title": "Reactive Agents with Drasi & Dapr",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/qbtyohoJ",
-   "year": 2026
-  },
-  {
-   "title": "kpt: Build e-commerce example kpt package",
-   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/WOgXdhMZ",
    "year": 2026
   },
   {
@@ -4263,7 +4263,7 @@
  ],
  "dbpedia": [
   {
-   "title": "Agentic Question Answering over DBpedia - Malla Siddharth Reddy",
+   "title": "Agentic Question Answering over DBpedia",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/bhnldATH",
    "year": 2026
   },
@@ -4995,6 +4995,11 @@
  ],
  "drupal-association": [
   {
+   "title": "AI-Powered Configuration Navigator for Drupal",
+   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/eArj9nox",
+   "year": 2026
+  },
+  {
    "title": "AI-Powered Content Generation Assistant for Drupal",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/C6CCzhd4",
    "year": 2026
@@ -5006,7 +5011,17 @@
   },
   {
    "title": "AI-Powered Knowledge Assistant for Drupal",
+   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/8G1nYIR8",
+   "year": 2026
+  },
+  {
+   "title": "AI-Powered Knowledge Assistant for Drupal",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/tUSkgG1K",
+   "year": 2026
+  },
+  {
+   "title": "AI-Powered Multilingual Translation System for Drupal",
+   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/Yo75o3Bu",
    "year": 2026
   },
   {
@@ -5309,7 +5324,7 @@
    "year": 2026
   },
   {
-   "title": "XRefer Backend Expansion Updated Proposal Raj Mehta GSOC2026",
+   "title": "XRefer Backend Expansion",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/xr53bwcd",
    "year": 2026
   },
@@ -5388,16 +5403,6 @@
  ],
  "fossasia": [
   {
-   "title": "Add New Integrations of Talks and Speakers component with eventyay Video",
-   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/9lVkSWi0",
-   "year": 2026
-  },
-  {
-   "title": "Convert eventyay tickets VueJS Implementation to Single Page Application",
-   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/Ao4jDrG2",
-   "year": 2026
-  },
-  {
    "title": "Cross Platform SCM Support for Scrum Helper",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/w2jdGWYY",
    "year": 2026
@@ -5418,13 +5423,23 @@
    "year": 2026
   },
   {
-   "title": "Enhance the feature set of the Flutter Badge Magic Application",
+   "title": "Enhance the feature set of the Flutter Badge Magic and Magic E-paper applications",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/4mtLHcWw",
    "year": 2026
   },
   {
-   "title": "Enhancing Usability of the Eventyay Badge Creator",
-   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/PEjMxNoN",
+   "title": "Enhancing and Improving the Performance of PSLab and Badge Apps",
+   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/a3LRu42G",
+   "year": 2026
+  },
+  {
+   "title": "Eventyay Social Media Automation Plugin",
+   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/yqLOpnbh",
+   "year": 2026
+  },
+  {
+   "title": "Eventyay-Hubspot Plugin & VEditor",
+   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/v7q8EkwG",
    "year": 2026
   },
   {
@@ -5433,8 +5448,18 @@
    "year": 2026
   },
   {
-   "title": "Finalize and Release Desktop & Web Versions of the PSLab App",
+   "title": "Feature Expansion and Optimization of Smart Badge Apps",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/tCUaOJdX",
+   "year": 2026
+  },
+  {
+   "title": "Implement Exhibitor and Sponsor Management Plugin for Eventyay",
+   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/Ao4jDrG2",
+   "year": 2026
+  },
+  {
+   "title": "Implement Team Shift Planning and Management Plugin (TeamShifts)",
+   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/9lVkSWi0",
    "year": 2026
   },
   {
@@ -5453,8 +5478,8 @@
    "year": 2026
   },
   {
-   "title": "PSLab Flutter App: Stabilization and Enhancements",
-   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/a3LRu42G",
+   "title": "Polish the eventyay Platform: Stability, Unified UI, APIs, Docs, and User Feedback",
+   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/PEjMxNoN",
    "year": 2026
   },
   {
@@ -5465,11 +5490,6 @@
   {
    "title": "PyTorch Deep Integration Auto Logging for Visdom",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/HptNqfdF",
-   "year": 2026
-  },
-  {
-   "title": "Real-Time Interpreter Audio Streaming and Synchronized Playback for Eventyay",
-   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/DdK1Ocuw",
    "year": 2026
   },
   {
@@ -5503,8 +5523,8 @@
    "year": 2026
   },
   {
-   "title": "Upgrade eventyay-video to a Single Page Application",
-   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/v7q8EkwG",
+   "title": "VoxBento: Real-Time Speech Translation and Multilingual Interpretation",
+   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/DdK1Ocuw",
    "year": 2026
   },
   {
@@ -5615,6 +5635,11 @@
  ],
  "fossology": [
   {
+   "title": "Add License Expression Support and LicenseLynx Integration",
+   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/UnwKIbaJ",
+   "year": 2026
+  },
+  {
    "title": "Completion of FOSSology UI Rewrite using Next.js",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/Gj3P4fCU",
    "year": 2026
@@ -5622,11 +5647,6 @@
   {
    "title": "Enhanced Reuse Agent for Intelligent  License Reuse",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/XkcJNZJt",
-   "year": 2026
-  },
-  {
-   "title": "Enhanced Reuse Agent for Intelligent License Reuse",
-   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/UnwKIbaJ",
    "year": 2026
   },
   {
@@ -5747,7 +5767,7 @@
    "year": 2026
   },
   {
-   "title": "Robust Implementation and Verification of the RISC-V Svadu Extension for Ariane+OpenPiton",
+   "title": "Robust Implementation and Verification of RISC-V Svadu, Svpbmt, and Svinval for Ariane+OpenPiton",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/i2U7idgl",
    "year": 2026
   },
@@ -5957,11 +5977,6 @@
    "year": 2026
   },
   {
-   "title": "Ask VEPai. Trained chatbot interface for Ensembl VEP web",
-   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/lMJjEjbW",
-   "year": 2026
-  },
-  {
    "title": "Browser-Native Genomic Feature Search using SQLite WASM and JBrowse",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/brBab9aI",
    "year": 2026
@@ -5977,13 +5992,18 @@
    "year": 2026
   },
   {
-   "title": "Expose a Subset of ENA REST Services as MCP",
+   "title": "Expose a Subset of Bio Sample REST Services as MCP",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/sj2t88xE",
    "year": 2026
   },
   {
    "title": "Sequence similarity networks for the visualisation and exploration of MGnify Proteins",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/SzccYhba",
+   "year": 2026
+  },
+  {
+   "title": "askVEPai: AI chatbot interface for Ensembl VEP web",
+   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/lMJjEjbW",
    "year": 2026
   }
  ],
@@ -6566,6 +6586,11 @@
    "year": 2026
   },
   {
+   "title": "GNU Aris",
+   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/LQ2EwRqi",
+   "year": 2026
+  },
+  {
    "title": "GNU Aris, UI and  Feature Enhancements",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/R0R051nx",
    "year": 2026
@@ -6598,7 +6623,7 @@
  ],
  "gnu-radio": [
   {
-   "title": "GSOC’26: OOT Module for web-based monitoring of running flow graphs in GNU Radio 4",
+   "title": "GSOC’26: OOT Module for web-based remotePlotting of running flow graphs in GNU Radio 4",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/002sQ2Ri",
    "year": 2026
   },
@@ -6946,7 +6971,7 @@
    "year": 2026
   },
   {
-   "title": "GPU-Accelerated Brush Engine and integration with Drawing Tablet Input",
+   "title": "GPU-Accelerated Brush and integration with Drawing Tablet Input",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/TQhpRSAt",
    "year": 2026
   },
@@ -7112,12 +7137,12 @@
    "year": 2026
   },
   {
-   "title": "AutoEITAudio-to-text transcription for secondadditional language learner data",
+   "title": "AutoEIT Audio-to-text transcription for second/additional language learner data",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/0sDG56sw",
    "year": 2026
   },
   {
-   "title": "Automated Scoring System for Elicited Imitation Task Responses",
+   "title": "AutoEITesp: Automated Scoring System for (Spanish) Elicited Imitation Task Responses",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/4U0ZOuDP",
    "year": 2026
   },
@@ -7309,8 +7334,8 @@
    "year": 2026
   },
   {
-   "title": "#40: QC-Studio-integrated quality control toolkit for MRI datasets",
-   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/OkpWFPSn",
+   "title": "A Machine-Learning Interface for NiMARE",
+   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/ZBtzxqx4",
    "year": 2026
   },
   {
@@ -7364,11 +7389,6 @@
    "year": 2026
   },
   {
-   "title": "Improving Statistical Efficiency, Methodological Coverage, and Contributor Onboarding in NiMARE",
-   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/ZBtzxqx4",
-   "year": 2026
-  },
-  {
    "title": "Integrating velocity modelling into PCNToolkit package",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/la6M6A71",
    "year": 2026
@@ -7381,6 +7401,11 @@
   {
    "title": "Project 39 NeuroSim As A Physics Constrained Model for Finite Horizon Network Control Theory",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/Tn33dTRs",
+   "year": 2026
+  },
+  {
+   "title": "QC-Studio-integrated quality control toolkit for MRI datasets",
+   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/OkpWFPSn",
    "year": 2026
   },
   {
@@ -7718,12 +7743,12 @@
  ],
  "international-catrobat-association": [
   {
-   "title": "AI Mentor for PocketCode Students",
+   "title": "AI Tutor for Pocket Code and Embroidery Designer Students",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/Zzw7rfIO",
    "year": 2026
   },
   {
-   "title": "AI-Driven Dynamic Procedural Map Generation System",
+   "title": "Dynamic Procedural Map Generation System",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/cg3YhJav",
    "year": 2026
   },
@@ -8423,13 +8448,13 @@
    "year": 2026
   },
   {
-   "title": "Jitsi Videobridge JavaScript client",
-   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/IgidUyra",
+   "title": "Multi Screen Support for Jitsi Meet",
+   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/VSdnQjTF",
    "year": 2026
   },
   {
-   "title": "Multi Screen Support for Jitsi Meet",
-   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/VSdnQjTF",
+   "title": "Rewrite Jibri to Use the Jitsi Meet External API",
+   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/IgidUyra",
    "year": 2026
   },
   {
@@ -8532,6 +8557,11 @@
    "year": 2026
   },
   {
+   "title": "Automatic & Interactive Sync Conflict Resolution in Joplin",
+   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/PopnfR3x",
+   "year": 2026
+  },
+  {
    "title": "Idea #7: Local Note Encryption",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/Bb4wNvvb",
    "year": 2026
@@ -8539,11 +8569,6 @@
   {
    "title": "Idea 7: Local Encrypted Vault for Notes & Notebooks",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/ADNtryzy",
-   "year": 2026
-  },
-  {
-   "title": "Interactive Sync Conflict Resolution for Joplin Desktop and Mobile",
-   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/PopnfR3x",
    "year": 2026
   },
   {
@@ -8579,13 +8604,13 @@
    "year": 2026
   },
   {
-   "title": "Drop-in replacement for vscode-json-languageservice",
-   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/nFcPOwLX",
+   "title": "Enhanced Interaction and Navigation in JSON Schema Studio",
+   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/BW2u9qaF",
    "year": 2026
   },
   {
-   "title": "Enhanced Interaction and Navigation in JSON Schema Studio",
-   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/BW2u9qaF",
+   "title": "JSON Language Server for VS Code",
+   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/nFcPOwLX",
    "year": 2026
   },
   {
@@ -8880,13 +8905,13 @@
  ],
  "kiwix": [
   {
-   "title": "Architectural Refactoring of MWoffliner: Improving Maintainability, Modularity, and Performance",
-   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/TJcJrzUC",
+   "title": "Combinator Builder for WP1",
+   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/OfYnIfAD",
    "year": 2026
   },
   {
-   "title": "Combinator Builder for WP1",
-   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/OfYnIfAD",
+   "title": "Gutenberg UI and Architectural Refactor: Towards a Multi-Source Scraper",
+   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/TJcJrzUC",
    "year": 2026
   },
   {
@@ -10680,13 +10705,13 @@
  ],
  "mit-app-inventor": [
   {
-   "title": "Google Classroom Assignment Lifecycle for App Inventor",
-   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/4mPSD4K9",
+   "title": "Internationalization Support for Applications Built with MIT App Inventor",
+   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/HDaxXVBH",
    "year": 2026
   },
   {
-   "title": "Internationalization Support for Applications Built with MIT App Inventor",
-   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/HDaxXVBH",
+   "title": "LMS Integration for MIT App Inventor, LTI 1.3 and Google Classroom",
+   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/4mPSD4K9",
    "year": 2026
   },
   {
@@ -10854,11 +10879,6 @@
    "year": 2026
   },
   {
-   "title": "Hybrid 3D CNN with Deformable Attention and FNO for CAC Segmentation",
-   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/6uwypmii",
-   "year": 2026
-  },
-  {
    "title": "Hybrid Quantum-Classical Representation Learning for Dark Matter Substructure Classification",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/xtWKvQN6",
    "year": 2026
@@ -10914,6 +10934,11 @@
    "year": 2026
   },
   {
+   "title": "Physics-Informed Unsupervised Super-Resolution of Strong Lensing Images",
+   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/u061dKly",
+   "year": 2026
+  },
+  {
    "title": "Quantum Circuit Design with LLMs",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/rh8Ve9al",
    "year": 2026
@@ -10939,8 +10964,8 @@
    "year": 2026
   },
   {
-   "title": "Unsupervised Super-Resolution and Analysis of Real Lensing Images",
-   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/u061dKly",
+   "title": "Spectral Operators for Resampling Robust CAC Segmentation",
+   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/6uwypmii",
    "year": 2026
   },
   {
@@ -11925,7 +11950,12 @@
    "year": 2026
   },
   {
-   "title": "DeepForest P_2: Recovering Historical Image Data Using Automated OrthoRegistration and ImageMatching",
+   "title": "Conversational Data Visualization: A Live, Interactive Data-Viz Rendering System for LLMs over MCP",
+   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/vU6mDjDf",
+   "year": 2026
+  },
+  {
+   "title": "DeepForest P_2: Recovering Pixel-Accurate Forest Damage Maps from Coarse Aerial-Survey Polygons",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/jLoU4DCV",
    "year": 2026
   },
@@ -11972,11 +12002,6 @@
   {
    "title": "Numba Optimized Implementations for scikit bio Performance Critical Functions",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/TP6Va9fw",
-   "year": 2026
-  },
-  {
-   "title": "Panel / HoloViews MCP Integration",
-   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/vU6mDjDf",
    "year": 2026
   },
   {
@@ -12040,7 +12065,7 @@
    "year": 2026
   },
   {
-   "title": "Trainite: A Reusable Toolbox for Training Language Models",
+   "title": "Trainite: A Toolbox for Machine Learning Experimentation",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/B0U1Bv69",
    "year": 2026
   },
@@ -12611,6 +12636,11 @@
    "year": 2026
   },
   {
+   "title": "Next-Gen Open-RMF Traffic Management",
+   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/bnS8REDz",
+   "year": 2026
+  },
+  {
    "title": "Physical AI Inference & Trajectory Upscaling for ros2_control",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/sQNXZTRy",
    "year": 2026
@@ -12628,11 +12658,6 @@
   {
    "title": "UI/UX improvements to the Crossflow Diagram Editor",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/jM4uz0v2",
-   "year": 2026
-  },
-  {
-   "title": "Vendor Agnostic SONAR Implementation",
-   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/bnS8REDz",
    "year": 2026
   },
   {
@@ -12708,6 +12733,11 @@
  ],
  "open-science-initiative-for-perfusion-imaging": [
   {
+   "title": "A Standardized Python Pipeline for Reviewing OSIPI Perfusion Challenge Submissions",
+   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/KNFknxgD",
+   "year": 2026
+  },
+  {
    "title": "A User Repository of Artifacts for Perfusion Imaging (AURA) Platform",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/A5krVFf6",
    "year": 2026
@@ -12720,11 +12750,6 @@
   {
    "title": "Quality Check ToolBox V1.0",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/UAEqFIyg",
-   "year": 2026
-  },
-  {
-   "title": "Standardized Python Pipeline for Evaluating Perfusion Imaging Challenge",
-   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/KNFknxgD",
    "year": 2026
   },
   {
@@ -12785,7 +12810,7 @@
    "year": 2026
   },
   {
-   "title": "Automating Event Data Pipelines and Enhancing Discovery UX for DU Event Board",
+   "title": "Automating Event Sync Pipelines via Github Actions and Building Client-Side Logic for DU Event Board",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/0dSuP1ia",
    "year": 2026
   },
@@ -12795,7 +12820,7 @@
    "year": 2026
   },
   {
-   "title": "Implement Enterprise Security & Provider Ecosystem Expansion",
+   "title": "Implement Provider Security & Ecosystem Expansion",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/fGJRVdjq",
    "year": 2026
   },
@@ -12805,13 +12830,13 @@
    "year": 2026
   },
   {
-   "title": "Integrate IRx with Apache Arrow (C Data Interface)",
-   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/nL3y0QpV",
+   "title": "MedVision + Explainability: Medical Image Analysis with Interpretable AI",
+   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/ShK4q2ak",
    "year": 2026
   },
   {
-   "title": "MedVision + Explainability: Medical Image Analysis with Interpretable AI",
-   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/ShK4q2ak",
+   "title": "pyarx: A Python API Layer for the Arx Compiler Ecosystem",
+   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/nL3y0QpV",
    "year": 2026
   },
   {
@@ -13031,7 +13056,7 @@
    "year": 2026
   },
   {
-   "title": "Enhance fs to examine path components",
+   "title": "Implement shell completion for OpenAFS commands",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/6JUSRbFZ",
    "year": 2026
   },
@@ -13796,6 +13821,21 @@
  ],
  "openms": [
   {
+   "title": "Optimizing Casanovo for Real Time De Novo Peptide Sequencing",
+   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/ogwhB7zA",
+   "year": 2026
+  },
+  {
+   "title": "Unify Development Dependencies using Vcpkg",
+   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/kLHenMf3",
+   "year": 2026
+  },
+  {
+   "title": "imzML Parser in OpenMS",
+   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/hCRfJoNQ",
+   "year": 2026
+  },
+  {
    "title": "Accelerated Read/Write and Robust OpenMS Workflows (ARROW)",
    "url": "https://summerofcode.withgoogle.com/programs/2025/projects/lSRBsIeV",
    "year": 2025
@@ -14061,7 +14101,7 @@
    "year": 2026
   },
   {
-   "title": "Build a GUI Agent with Local LLM/VLM using OpenVINO for Desktop Automation",
+   "title": "Autonomous Desktop GUI Agent Powered by Local LLM/VLM Inference with Intel OpenVINO",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/VuZyNd2S",
    "year": 2026
   },
@@ -14073,6 +14113,11 @@
   {
    "title": "Demonstrating integration of openhands with OpenVINO Model Server",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/ThQKKcq2",
+   "year": 2026
+  },
+  {
+   "title": "FLASH: A Framework for Synthetic Anomaly Generation in Industrial Anomaly Detection",
+   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/xwh8TgSD",
    "year": 2026
   },
   {
@@ -14113,11 +14158,6 @@
   {
    "title": "Optimizing Quantized Model Inference on ARM with OpenVINO",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/SYyY5gkJ",
-   "year": 2026
-  },
-  {
-   "title": "Synthetic Anomaly Generation",
-   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/xwh8TgSD",
    "year": 2026
   },
   {
@@ -14739,6 +14779,11 @@
  ],
  "osgeo-open-source-geospatial-foundation": [
   {
+   "title": "Authentication and Role-Based Access Control for istSOS4",
+   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/945pDu8d",
+   "year": 2026
+  },
+  {
    "title": "Implement Make Biconnected Planar and Make Maximal Planar Algorithms for pgRouting",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/PPwJseX9",
    "year": 2026
@@ -14761,11 +14806,6 @@
   {
    "title": "istSOS Metadata Connector for Data Spaces and STAC",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/UmLEBaWM",
-   "year": 2026
-  },
-  {
-   "title": "istSOS Role-Based Web Administration",
-   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/945pDu8d",
    "year": 2026
   },
   {
@@ -14856,7 +14896,7 @@
    "year": 2026
   },
   {
-   "title": "Add the EoP Game to the card browser",
+   "title": "Adding the EoP Game to the card browser",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/YuZ4YAxs",
    "year": 2026
   },
@@ -14876,13 +14916,13 @@
    "year": 2026
   },
   {
-   "title": "BLT: NetGuardian — Zero-trust finding ingestion, CVE-aware triage, and verified events",
-   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/tQmdQhv5",
+   "title": "BLT Vanish: A Cybersecurity Guardian that protects a Person’s Digital Life in Real-time",
+   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/xPVHAF77",
    "year": 2026
   },
   {
-   "title": "Build a cybersecurity guardian that protects a person’s digital life in real time",
-   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/xPVHAF77",
+   "title": "BLT: NetGuardian — Zero-trust finding ingestion, CVE-aware triage, and verified events",
+   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/tQmdQhv5",
    "year": 2026
   },
   {
@@ -14891,18 +14931,13 @@
    "year": 2026
   },
   {
-   "title": "FinBot CTF Guardrail and Detection Framework",
+   "title": "FinBot CTF: The Autonomous Threat Track",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/NGv7AdEq",
    "year": 2026
   },
   {
-   "title": "FinBot CTF: A Pluggable Guardrail Framework & MCP-Based Defense Scenario Pack",
+   "title": "FinBot-AEGIS: Runtime Policy Enforcement and Adversarial Benchmarking for Multi-Agent LLM Systems",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/Dxqt5Tsd",
-   "year": 2026
-  },
-  {
-   "title": "Guardrail Framework and Blue Track for OWASP FinBot CTF",
-   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/slWUm8k0",
    "year": 2026
   },
   {
@@ -14916,7 +14951,7 @@
    "year": 2026
   },
   {
-   "title": "Modernizing the DSOMM Application: Angular 13 to 21",
+   "title": "Modernizing the DSOMM Application: Angular 13 to 22",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/yMt8nTOX",
    "year": 2026
   },
@@ -14936,12 +14971,12 @@
    "year": 2026
   },
   {
-   "title": "OWASP FinBot Guardrail Framework and Realistic Agentic Security Scenarios",
+   "title": "OWASP FinBot:Guardrail & Detection Framework with Realistic Agentic Security Scenarios (MCP-Ready)",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/bXf3xzco",
    "year": 2026
   },
   {
-   "title": "OWASP FinBot: Guardrail & Detection Framework for Agentic AI CTF",
+   "title": "OWASP GenAI Security Project : FinBot CTF (Agentic AI Security “Juice Shop”)",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/fNkgvR9T",
    "year": 2026
   },
@@ -14978,6 +15013,11 @@
   {
    "title": "PyGoat v3 – Microservices, Labs, and Learning Paths",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/qeGHeh6D",
+   "year": 2026
+  },
+  {
+   "title": "TRACE: Threat-chain Reconnaissance and Attack-Chain Evidence Engine for Cross-Agent Attack Chains",
+   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/slWUm8k0",
    "year": 2026
   },
   {
@@ -15105,7 +15145,7 @@
  ],
  "pecan-project": [
   {
-   "title": "Benchmarking PEcAn Carbon Reanalysis Against TRENDY and CMIP Using ILAMB",
+   "title": "Benchmarking PEcAn’s Carbon Reanalysis Against TRENDY and CMIP6 Using ILAMB",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/uwUA1R02",
    "year": 2026
   },
@@ -15162,11 +15202,6 @@
  ],
  "pharo-consortium": [
   {
-   "title": "Data Structures and Benchmarking for Pharo [Large - 350h]",
-   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/TvMycRxO",
-   "year": 2026
-  },
-  {
    "title": "Decoupled implementation of  social norms in CORMAS",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/aTW8KjSB",
    "year": 2026
@@ -15174,6 +15209,11 @@
   {
    "title": "Enhance Slang with Separate Compilation",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/KQQy0Sp4",
+   "year": 2026
+  },
+  {
+   "title": "High-Performance Data Structures for Pharo Containers",
+   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/TvMycRxO",
    "year": 2026
   },
   {
@@ -15288,7 +15328,7 @@
    "year": 2026
   },
   {
-   "title": "pgmoneta: Model Context Server implementation",
+   "title": "pgmoneta Non-blocking IO, MCP and AI infrastructure",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/C2VHxjcm",
    "year": 2026
   },
@@ -15587,13 +15627,13 @@
    "year": 2026
   },
   {
-   "title": "Friendly gamified learning app for p5.js",
-   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/wmrV9qBT",
+   "title": "Expanding L5 Tooling, Starter Flow, and Community Ecosystem",
+   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/H2LUlwc4",
    "year": 2026
   },
   {
-   "title": "Improvements on L5 Documentation and Starter Flow",
-   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/H2LUlwc4",
+   "title": "Friendly gamified learning app for p5.js",
+   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/wmrV9qBT",
    "year": 2026
   },
   {
@@ -15619,7 +15659,7 @@
  ],
  "project-mesa": [
   {
-   "title": "Evaluating and Enhancing Mesa's Behavioral Framework Support",
+   "title": "Continuous-Time Agent State and Event-Driven Actions for Mesa",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/ZDJYIXEz",
    "year": 2026
   },
@@ -15775,7 +15815,7 @@
    "year": 2026
   },
   {
-   "title": "borgbackup: Borg Pack Files for BorgBackup 2.x Proposal",
+   "title": "Vorta Architecture Refactoring and Borgmatic Integrations",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/CPrJuTBc",
    "year": 2026
   },
@@ -17303,11 +17343,6 @@
    "year": 2026
   },
   {
-   "title": "Extending Torchvision with C++ Performance Optimisations for Production-Grade Computer Vision in R",
-   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/zinyuCQ8",
-   "year": 2026
-  },
-  {
    "title": "Generalized changepoint regression",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/mtcdLZ4F",
    "year": 2026
@@ -17325,6 +17360,11 @@
   {
    "title": "Multivariate Support and Performance Improvements in imputeTestbench",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/LtyPg5GL",
+   "year": 2026
+  },
+  {
+   "title": "Real-Time Detection Transformers and Native C++ Operators for Production-Grade Computer Vision in R",
+   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/zinyuCQ8",
    "year": 2026
   },
   {
@@ -18640,7 +18680,7 @@
  ],
  "scummvm": [
   {
-   "title": "Finishing implementation of incomplete engines",
+   "title": "Finishing Implementation of Incomplete Engines",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/Cf3O9rfG",
    "year": 2026
   },
@@ -19638,11 +19678,6 @@
    "year": 2026
   },
   {
-   "title": "Enhancing SymPy’s Integral Module: Rationalizing Substitutions and Contour Integration",
-   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/P2DbjEp2",
-   "year": 2026
-  },
-  {
    "title": "Extending Rule-Based Symbolic Integration",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/PTyd6ZXi",
    "year": 2026
@@ -19650,6 +19685,11 @@
   {
    "title": "Group Representation Theory and Character Tables",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/4hr0SZPK",
+   "year": 2026
+  },
+  {
+   "title": "Improving Symbolic Integration in SymPy: Rationalizing Substitutions and Trigonometric Methods",
+   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/P2DbjEp2",
    "year": 2026
   },
   {
@@ -19747,7 +19787,7 @@
    "year": 2026
   },
   {
-   "title": "Migrating Custom Abundance Widget to Panel.",
+   "title": "Migrating Visualization Module to Panel.",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/vOFfl4Af",
    "year": 2026
   },
@@ -19786,11 +19826,6 @@
   {
    "title": "Add X11 graphic support on NuttX using NanoX",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/KKYf9xVe",
-   "year": 2026
-  },
-  {
-   "title": "Airavata Interactive Sessions via Linkspan",
-   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/13nE0cqE",
    "year": 2026
   },
   {
@@ -19834,13 +19869,13 @@
    "year": 2026
   },
   {
-   "title": "BI connector and demonstration",
-   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/WmYsksGR",
+   "title": "CEP 59 Graceful Disconnect for Apache Cassandra",
+   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/ugNM3faX",
    "year": 2026
   },
   {
-   "title": "CEP 59 Graceful Disconnect for Apache Cassandra",
-   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/ugNM3faX",
+   "title": "CPU/GPU Checkpoint and Restore for Airavata Linkspan",
+   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/13nE0cqE",
    "year": 2026
   },
   {
@@ -19866,6 +19901,11 @@
   {
    "title": "Enhancing ThingsBoard Integration with IoTDB 2.X Table Mode",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/AYyR8RGN",
+   "year": 2026
+  },
+  {
+   "title": "Fineract Business Intelligence",
+   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/WmYsksGR",
    "year": 2026
   },
   {
@@ -19899,6 +19939,11 @@
    "year": 2026
   },
   {
+   "title": "Improving Iceberg Read Performance",
+   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/SDjkhRUZ",
+   "year": 2026
+  },
+  {
    "title": "LLM Agent Protocols/Memory",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/9OKlqIS9",
    "year": 2026
@@ -19921,11 +19966,6 @@
   {
    "title": "New Command Processing Infrastructure",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/ZzWBmslv",
-   "year": 2026
-  },
-  {
-   "title": "Parallel Scan Task Execution in Apache Iceberg Spark Readers",
-   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/SDjkhRUZ",
    "year": 2026
   },
   {
@@ -20370,7 +20410,7 @@
    "year": 2026
   },
   {
-   "title": "Hardening EventHorizon with OpenTelemetry and Bio Inspired Deception Across IoT Protocol Tarpits",
+   "title": "Improving Metrics for EventHorizon Tarpits",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/8IC82cX6",
    "year": 2026
   },
@@ -20482,13 +20522,13 @@
  ],
  "the-jpf-team": [
   {
-   "title": "Support Floating Point Constraints for Path-Merged Regions",
-   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/st912I1R",
+   "title": "Java 17 Support for Java Pathfinder (JPF)",
+   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/8rNFgFox",
    "year": 2026
   },
   {
-   "title": "Support for Java 17 in jpf-core",
-   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/8rNFgFox",
+   "title": "Support Floating Point Constraints for Path-Merged Regions",
+   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/st912I1R",
    "year": 2026
   },
   {
@@ -20564,7 +20604,7 @@
    "year": 2026
   },
   {
-   "title": "Improving performance using sparse linear algebra",
+   "title": "Improving Automatic Differentiation Support and Performance for GraphNeuralNetworks.jl",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/ZEaHtnWu",
    "year": 2026
   },
@@ -20778,6 +20818,11 @@
    "year": 2026
   },
   {
+   "title": "BSI TR-03183-2 Conformance and Structural Graph Validation for SPDX SBOMs",
+   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/Oo4W6HPR",
+   "year": 2026
+  },
+  {
    "title": "Building a Full Print System Testing Pipeline",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/IJ6whGrE",
    "year": 2026
@@ -20785,11 +20830,6 @@
   {
    "title": "CI Testing Programs & Upstream Integration  for OpenPrinting",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/SqXJr6K6",
-   "year": 2026
-  },
-  {
-   "title": "CISA 2025 SBOM Conformance and SPDX 3 Support",
-   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/Oo4W6HPR",
    "year": 2026
   },
   {
@@ -20810,6 +20850,11 @@
   {
    "title": "Extending PDFio to be a PDF renderer",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/oUiO5jrE",
+   "year": 2026
+  },
+  {
+   "title": "Extending and hardening mpipe audio support into a real-time loopback infrastructure on Zephyr",
+   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/4ut4Zemb",
    "year": 2026
   },
   {
@@ -20840,11 +20885,6 @@
   {
    "title": "ROS-Embedded LiDAR Perception in CARLA with AGL Visualization",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/BrSCmtu8",
-   "year": 2026
-  },
-  {
-   "title": "Real-Time Audio Capture and Playback Pipeline for Zephyr with Optional ML Integration",
-   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/4ut4Zemb",
    "year": 2026
   },
   {
@@ -21408,7 +21448,7 @@
    "year": 2026
   },
   {
-   "title": "Polyglot P4TC: Python and Rust API Wrappers for Linux TC-based P4",
+   "title": "Polyglot P4TC: Python and Rust API Wrappers for P4TC",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/qMVa9F81",
    "year": 2026
   },
@@ -21547,11 +21587,6 @@
    "year": 2026
   },
   {
-   "title": "Debugger for Miri",
-   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/TBpqK07H",
-   "year": 2026
-  },
-  {
    "title": "Implementing impl and mut restrictions",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/xFrskRCv",
    "year": 2026
@@ -21574,6 +21609,11 @@
   {
    "title": "Port std::arch test suite to rust-lang/rust",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/Aak8J6RB",
+   "year": 2026
+  },
+  {
+   "title": "Priroda: A Debugger for Miri",
+   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/TBpqK07H",
    "year": 2026
   },
   {
@@ -22250,7 +22290,7 @@
    "year": 2026
   },
   {
-   "title": "Improve CrashDragon API Consistency, Auth Reliability, and Frontend Completion (Go + Vue.js)",
+   "title": "Improve CrashDragon for VideoLAN's Crash Reporting Infrastructure in Go and Vue.js",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/b3IR2BZS",
    "year": 2026
   },
@@ -22260,13 +22300,13 @@
    "year": 2026
   },
   {
-   "title": "Lua Script Test Harness: A Standalone CLI Tool",
-   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/V58WwGKM",
+   "title": "Qt Integration Tests",
+   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/M1LjyZDM",
    "year": 2026
   },
   {
-   "title": "Qt Integration Tests",
-   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/M1LjyZDM",
+   "title": "Test harness for VLC Lua scripts",
+   "url": "https://summerofcode.withgoogle.com/programs/2026/projects/V58WwGKM",
    "year": 2026
   },
   {
@@ -22280,12 +22320,12 @@
    "year": 2026
   },
   {
-   "title": "Vulkan Video Filters: HDR Tonemapping and Subtitles Rendering",
+   "title": "Vulkan hardware decoder interop and external rendering for VLC via libplacebo",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/vKDBmDMm",
    "year": 2026
   },
   {
-   "title": "Vulkan video filters: deinterlace, adjust and others",
+   "title": "Vulkan video filters: deinterlace, adjust, sharpen and others",
    "url": "https://summerofcode.withgoogle.com/programs/2026/projects/TiL8U1Yt",
    "year": 2026
   },
