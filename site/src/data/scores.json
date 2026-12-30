@@ -1217,7 +1217,7 @@
    ]
   },
   "neuroinformatics-unit": {
-   "band": "low",
+   "band": "medium",
    "bands": [
     {
      "band": "medium",
@@ -1264,7 +1264,7 @@
      "week": "2026-12-21"
     },
     {
-     "band": "low",
+     "band": "medium",
      "week": "2026-12-28"
     }
    ],
@@ -1689,7 +1689,7 @@
    ]
   },
   "rocket-chat": {
-   "band": "medium",
+   "band": "low",
    "bands": [
     {
      "band": "medium",
@@ -1736,7 +1736,7 @@
      "week": "2026-12-21"
     },
     {
-     "band": "medium",
+     "band": "low",
      "week": "2026-12-28"
     }
    ],
