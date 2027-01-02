@@ -1,11 +1,11 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "orgs": {
   "aboutcode": {
    "open_to_newcomers": 13,
    "shown": [
     {
-     "age_days": 1147,
+     "age_days": 1148,
      "comments": 5,
      "created_at": "2023-11-11T16:26:16Z",
      "labels": [
@@ -19,7 +19,7 @@
      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/3579"
     },
     {
-     "age_days": 1172,
+     "age_days": 1173,
      "comments": 4,
      "created_at": "2023-10-17T09:24:54Z",
      "labels": [
@@ -34,23 +34,24 @@
      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/3553"
     },
     {
-     "age_days": 2876,
-     "comments": 9,
-     "created_at": "2019-02-16T10:54:38Z",
+     "age_days": 1772,
+     "comments": 4,
+     "created_at": "2022-02-25T11:56:40Z",
      "labels": [
       "license scan",
-      "new and improved data",
+      "package scan",
       "easy",
-      "good first issue"
+      "good first issue",
+      "package-formats"
      ],
-     "number": 1381,
+     "number": 2879,
      "repo": "aboutcode-org/scancode-toolkit",
      "status": "discussed",
-     "title": "Check if all these licenses are detected",
-     "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/1381"
+     "title": "Research https://opendev.org/assets/js/licenses.txt",
+     "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/2879"
     },
     {
-     "age_days": 2876,
+     "age_days": 2877,
      "comments": 10,
      "created_at": "2019-02-16T09:35:10Z",
      "labels": [
@@ -67,7 +68,7 @@
      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/1377"
     },
     {
-     "age_days": 3206,
+     "age_days": 3207,
      "comments": 7,
      "created_at": "2018-03-23T16:56:34Z",
      "labels": [
@@ -84,7 +85,7 @@
      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/1003"
     },
     {
-     "age_days": 3219,
+     "age_days": 3220,
      "comments": 3,
      "created_at": "2018-03-10T02:45:41Z",
      "labels": [
@@ -112,7 +113,7 @@
    "open_to_newcomers": 16,
    "shown": [
     {
-     "age_days": 1732,
+     "age_days": 1733,
      "comments": 2,
      "created_at": "2022-04-05T01:53:13Z",
      "labels": [
@@ -126,7 +127,7 @@
      "url": "https://github.com/deepchem/deepchem/issues/2895"
     },
     {
-     "age_days": 1794,
+     "age_days": 1795,
      "comments": 9,
      "created_at": "2022-02-02T21:28:01Z",
      "labels": [
@@ -140,7 +141,7 @@
      "url": "https://github.com/deepchem/deepchem/issues/2845"
     },
     {
-     "age_days": 1794,
+     "age_days": 1795,
      "comments": 2,
      "created_at": "2022-02-02T21:25:50Z",
      "labels": [
@@ -154,7 +155,7 @@
      "url": "https://github.com/deepchem/deepchem/issues/2844"
     },
     {
-     "age_days": 1796,
+     "age_days": 1797,
      "comments": 3,
      "created_at": "2022-01-31T19:21:45Z",
      "labels": [
@@ -168,21 +169,21 @@
      "url": "https://github.com/deepchem/deepchem/issues/2841"
     },
     {
-     "age_days": 3385,
+     "age_days": 1800,
      "comments": 3,
-     "created_at": "2017-09-25T15:53:45Z",
+     "created_at": "2022-01-28T01:38:40Z",
      "labels": [
       "Good First Contribution",
       "Contribution Welcome"
      ],
-     "number": 849,
+     "number": 2836,
      "repo": "deepchem/deepchem",
      "status": "discussed",
-     "title": "E3FP Featurizer",
-     "url": "https://github.com/deepchem/deepchem/issues/849"
+     "title": "New Tutorial Topic Idea: Molecular Reinforcement Learning",
+     "url": "https://github.com/deepchem/deepchem/issues/2836"
     },
     {
-     "age_days": 3452,
+     "age_days": 3453,
      "comments": 9,
      "created_at": "2017-07-20T15:58:07Z",
      "labels": [
@@ -202,7 +203,7 @@
    "open_to_newcomers": 1,
    "shown": [
     {
-     "age_days": 166,
+     "age_days": 167,
      "comments": 17,
      "created_at": "2026-07-19T12:44:26Z",
      "labels": [
@@ -231,7 +232,7 @@
    "open_to_newcomers": 2,
    "shown": [
     {
-     "age_days": 1904,
+     "age_days": 1905,
      "comments": 17,
      "created_at": "2021-10-15T08:08:21Z",
      "labels": [
@@ -246,7 +247,7 @@
      "url": "https://github.com/kubevirt/kubevirt/issues/6617"
     },
     {
-     "age_days": 2017,
+     "age_days": 2018,
      "comments": 9,
      "created_at": "2021-06-24T15:24:01Z",
      "labels": [
@@ -272,7 +273,7 @@
    "open_to_newcomers": 2,
    "shown": [
     {
-     "age_days": 801,
+     "age_days": 802,
      "comments": 21,
      "created_at": "2024-10-22T14:51:07Z",
      "labels": [
@@ -292,7 +293,7 @@
      "url": "https://github.com/meshery/meshery/issues/12455"
     },
     {
-     "age_days": 1045,
+     "age_days": 1046,
      "comments": 33,
      "created_at": "2024-02-21T18:41:16Z",
      "labels": [
@@ -329,7 +330,7 @@
    "open_to_newcomers": 3,
    "shown": [
     {
-     "age_days": 3,
+     "age_days": 4,
      "comments": 4,
      "created_at": "2026-12-29T13:18:58Z",
      "labels": [
@@ -342,7 +343,7 @@
      "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/5933"
     },
     {
-     "age_days": 3,
+     "age_days": 4,
      "comments": 3,
      "created_at": "2026-12-29T13:18:56Z",
      "labels": [
@@ -355,8 +356,8 @@
      "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/5932"
     },
     {
-     "age_days": 3,
-     "comments": 3,
+     "age_days": 4,
+     "comments": 4,
      "created_at": "2026-12-29T13:18:52Z",
      "labels": [
       "good first issue"
@@ -368,13 +369,59 @@
      "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/5930"
     }
    ],
-   "total_open": 17
+   "total_open": 16
   },
   "oppia": {
-   "open_to_newcomers": 1,
+   "open_to_newcomers": 16,
    "shown": [
     {
-     "age_days": 1204,
+     "age_days": 1334,
+     "comments": 0,
+     "created_at": "2023-05-09T11:03:29Z",
+     "labels": [
+      "frontend",
+      "good first issue",
+      "EUJ RU.1"
+     ],
+     "number": 18206,
+     "repo": "oppia/oppia",
+     "status": "unclaimed",
+     "title": "[BUG]: Auto-save triggers when clicking outside textarea without making changes",
+     "url": "https://github.com/oppia/oppia/issues/18206"
+    },
+    {
+     "age_days": 1394,
+     "comments": 0,
+     "created_at": "2023-03-10T07:29:46Z",
+     "labels": [
+      "full-stack",
+      "good first issue",
+      "EUJ LI.1"
+     ],
+     "number": 17663,
+     "repo": "oppia/oppia",
+     "status": "unclaimed",
+     "title": "Remove use of performance.now with a long term fix in order to avoid cache problems.",
+     "url": "https://github.com/oppia/oppia/issues/17663"
+    },
+    {
+     "age_days": 747,
+     "comments": 83,
+     "created_at": "2024-12-16T03:50:41Z",
+     "labels": [
+      "good first issue",
+      "enhancement",
+      "Impact: Medium",
+      "Work: Low"
+     ],
+     "number": 21448,
+     "repo": "oppia/oppia",
+     "status": "discussed",
+     "title": "[Feature Request]: Colorize the errors on CI for acceptance tests",
+     "url": "https://github.com/oppia/oppia/issues/21448"
+    },
+    {
+     "age_days": 1205,
      "comments": 35,
      "created_at": "2023-09-15T02:35:09Z",
      "labels": [
@@ -389,9 +436,41 @@
      "status": "discussed",
      "title": "[BUG]: Concept Card does not appear after pressing it the first time (in the question submission dashboard)",
      "url": "https://github.com/oppia/oppia/issues/18876"
+    },
+    {
+     "age_days": 1303,
+     "comments": 4,
+     "created_at": "2023-06-09T05:52:34Z",
+     "labels": [
+      "frontend",
+      "good first issue",
+      "console errors",
+      "EUJ LI.1"
+     ],
+     "number": 18353,
+     "repo": "oppia/oppia",
+     "status": "discussed",
+     "title": "[BUG]: Console errors reported on signup page",
+     "url": "https://github.com/oppia/oppia/issues/18353"
+    },
+    {
+     "age_days": 2024,
+     "comments": 2,
+     "created_at": "2021-06-18T01:52:35Z",
+     "labels": [
+      "frontend",
+      "good first issue",
+      "Work: Low",
+      "EUJ LO.5"
+     ],
+     "number": 13122,
+     "repo": "oppia/oppia",
+     "status": "discussed",
+     "title": "Sharing Links component throw error in business logic if used in the wrong place",
+     "url": "https://github.com/oppia/oppia/issues/13122"
     }
    ],
-   "total_open": 40
+   "total_open": 50
   },
   "rocket-chat": {
    "open_to_newcomers": 0,
@@ -402,7 +481,7 @@
    "open_to_newcomers": 2,
    "shown": [
     {
-     "age_days": 3172,
+     "age_days": 3173,
      "comments": 6,
      "created_at": "2018-04-26T15:13:27Z",
      "labels": [
@@ -416,7 +495,7 @@
      "url": "https://github.com/eclipse-sw360/sw360/issues/149"
     },
     {
-     "age_days": 3172,
+     "age_days": 3173,
      "comments": 4,
      "created_at": "2018-04-26T15:08:24Z",
      "labels": [

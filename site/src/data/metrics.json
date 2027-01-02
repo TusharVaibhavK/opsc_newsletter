@@ -2,27 +2,27 @@
  "orgs": {
   "aboutcode": {
    "history_days": 83,
-   "last_refreshed": "2027-01-01",
+   "last_refreshed": "2027-01-02",
    "repos": [
     {
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "gfi_labels": [
       "good first issue"
      ],
      "gfi_median_claim_hours": 337.8,
      "issues_enabled": true,
-     "median_first_response_hours": 84.4,
+     "median_first_response_hours": null,
      "name": "aboutcode-org/scancode-toolkit",
-     "new_contributors_30d": 61,
+     "new_contributors_30d": 65,
      "open_gfi_count": 57,
      "open_gfi_unclaimed": 13,
-     "open_newcomer_prs": 83,
-     "prs_sampled": 94,
-     "stars": 2717,
-     "unanswered_pr_share": 0.957
+     "open_newcomer_prs": 87,
+     "prs_sampled": 89,
+     "stars": 2719,
+     "unanswered_pr_share": 0.989
     },
     {
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "gfi_labels": [
       "good first issue"
      ],
@@ -141,21 +141,21 @@
     },
     {
      "gfi_median_claim_hours": 273.9,
-     "median_first_response_hours": 55.9,
-     "new_contributors_30d": 65,
+     "median_first_response_hours": 27.3,
+     "new_contributors_30d": 69,
      "open_gfi_count": 66,
-     "open_newcomer_prs": 153,
-     "stars": 2717,
+     "open_newcomer_prs": 157,
+     "stars": 2719,
      "week": "2026-12-28"
     }
    ]
   },
   "api-dash": {
    "history_days": 83,
-   "last_refreshed": "2027-01-01",
+   "last_refreshed": "2027-01-02",
    "repos": [
     {
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "gfi_labels": [
       "good first issue"
      ],
@@ -163,13 +163,13 @@
      "issues_enabled": true,
      "median_first_response_hours": 33.2,
      "name": "foss42/apidash",
-     "new_contributors_30d": 59,
+     "new_contributors_30d": 61,
      "open_gfi_count": 0,
      "open_gfi_unclaimed": 0,
-     "open_newcomer_prs": 63,
-     "prs_sampled": 90,
-     "stars": 3067,
-     "unanswered_pr_share": 0.933
+     "open_newcomer_prs": 65,
+     "prs_sampled": 91,
+     "stars": 3068,
+     "unanswered_pr_share": 0.934
     }
    ],
    "weekly": [
@@ -275,34 +275,34 @@
     {
      "gfi_median_claim_hours": 44.9,
      "median_first_response_hours": 33.2,
-     "new_contributors_30d": 59,
+     "new_contributors_30d": 61,
      "open_gfi_count": 0,
-     "open_newcomer_prs": 63,
-     "stars": 3067,
+     "open_newcomer_prs": 65,
+     "stars": 3068,
      "week": "2026-12-28"
     }
    ]
   },
   "checkstyle": {
    "history_days": 83,
-   "last_refreshed": "2027-01-01",
+   "last_refreshed": "2027-01-02",
    "repos": [
     {
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "gfi_labels": [
       "good first issue"
      ],
      "gfi_median_claim_hours": 23.1,
      "issues_enabled": true,
-     "median_first_response_hours": 2.3,
+     "median_first_response_hours": 2.1,
      "name": "checkstyle/checkstyle",
-     "new_contributors_30d": 82,
+     "new_contributors_30d": 85,
      "open_gfi_count": 1,
      "open_gfi_unclaimed": 0,
      "open_newcomer_prs": 2,
-     "prs_sampled": 72,
-     "stars": 9714,
-     "unanswered_pr_share": 0.083
+     "prs_sampled": 62,
+     "stars": 9718,
+     "unanswered_pr_share": 0.113
     }
    ],
    "weekly": [
@@ -407,21 +407,21 @@
     },
     {
      "gfi_median_claim_hours": 23.1,
-     "median_first_response_hours": 2.3,
-     "new_contributors_30d": 82,
+     "median_first_response_hours": 2.1,
+     "new_contributors_30d": 85,
      "open_gfi_count": 1,
      "open_newcomer_prs": 2,
-     "stars": 9714,
+     "stars": 9718,
      "week": "2026-12-28"
     }
    ]
   },
   "dbpedia": {
    "history_days": 83,
-   "last_refreshed": "2027-01-01",
+   "last_refreshed": "2027-01-02",
    "repos": [
     {
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "gfi_labels": [],
      "gfi_median_claim_hours": null,
      "issues_enabled": true,
@@ -549,10 +549,10 @@
   },
   "deepchem": {
    "history_days": 83,
-   "last_refreshed": "2027-01-01",
+   "last_refreshed": "2027-01-02",
    "repos": [
     {
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "gfi_labels": [
       "Good First Contribution"
      ],
@@ -560,12 +560,12 @@
      "issues_enabled": true,
      "median_first_response_hours": null,
      "name": "deepchem/deepchem",
-     "new_contributors_30d": 66,
+     "new_contributors_30d": 67,
      "open_gfi_count": 39,
      "open_gfi_unclaimed": 16,
      "open_newcomer_prs": 100,
-     "prs_sampled": 93,
-     "stars": 7238,
+     "prs_sampled": 95,
+     "stars": 7241,
      "unanswered_pr_share": 1.0
     }
    ],
@@ -672,32 +672,32 @@
     {
      "gfi_median_claim_hours": 545.7,
      "median_first_response_hours": null,
-     "new_contributors_30d": 66,
+     "new_contributors_30d": 67,
      "open_gfi_count": 39,
      "open_newcomer_prs": 100,
-     "stars": 7238,
+     "stars": 7241,
      "week": "2026-12-28"
     }
    ]
   },
   "django": {
    "history_days": 83,
-   "last_refreshed": "2027-01-01",
+   "last_refreshed": "2027-01-02",
    "repos": [
     {
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "gfi_labels": [],
      "gfi_median_claim_hours": null,
      "issues_enabled": false,
-     "median_first_response_hours": 38.3,
+     "median_first_response_hours": 34.9,
      "name": "django/django",
-     "new_contributors_30d": 131,
+     "new_contributors_30d": 132,
      "open_gfi_count": null,
      "open_gfi_unclaimed": null,
-     "open_newcomer_prs": 44,
-     "prs_sampled": 58,
-     "stars": 90515,
-     "unanswered_pr_share": 0.517
+     "open_newcomer_prs": 46,
+     "prs_sampled": 59,
+     "stars": 90541,
+     "unanswered_pr_share": 0.576
     }
    ],
    "weekly": [
@@ -802,35 +802,35 @@
     },
     {
      "gfi_median_claim_hours": null,
-     "median_first_response_hours": 38.3,
-     "new_contributors_30d": 131,
+     "median_first_response_hours": 34.9,
+     "new_contributors_30d": 132,
      "open_gfi_count": null,
-     "open_newcomer_prs": 44,
-     "stars": 90515,
+     "open_newcomer_prs": 46,
+     "stars": 90541,
      "week": "2026-12-28"
     }
    ]
   },
   "gemini-cli": {
    "history_days": 83,
-   "last_refreshed": "2027-01-01",
+   "last_refreshed": "2027-01-02",
    "repos": [
     {
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "gfi_labels": [
       "good first issue"
      ],
      "gfi_median_claim_hours": 38.0,
      "issues_enabled": true,
-     "median_first_response_hours": 25.4,
+     "median_first_response_hours": 27.2,
      "name": "google-gemini/gemini-cli",
-     "new_contributors_30d": 138,
+     "new_contributors_30d": 140,
      "open_gfi_count": 1,
      "open_gfi_unclaimed": 1,
-     "open_newcomer_prs": 83,
-     "prs_sampled": 66,
-     "stars": 110499,
-     "unanswered_pr_share": 0.894
+     "open_newcomer_prs": 85,
+     "prs_sampled": 73,
+     "stars": 110529,
+     "unanswered_pr_share": 0.918
     }
    ],
    "weekly": [
@@ -935,52 +935,52 @@
     },
     {
      "gfi_median_claim_hours": 38.0,
-     "median_first_response_hours": 25.4,
-     "new_contributors_30d": 138,
+     "median_first_response_hours": 27.2,
+     "new_contributors_30d": 140,
      "open_gfi_count": 1,
-     "open_newcomer_prs": 83,
-     "stars": 110499,
+     "open_newcomer_prs": 85,
+     "stars": 110529,
      "week": "2026-12-28"
     }
    ]
   },
   "kubeflow": {
    "history_days": 83,
-   "last_refreshed": "2027-01-01",
+   "last_refreshed": "2027-01-02",
    "repos": [
     {
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "gfi_labels": [
       "good first issue"
      ],
      "gfi_median_claim_hours": 93.3,
      "issues_enabled": true,
-     "median_first_response_hours": 5.5,
+     "median_first_response_hours": 5.4,
      "name": "kubeflow/pipelines",
-     "new_contributors_30d": 40,
+     "new_contributors_30d": 41,
      "open_gfi_count": 1,
      "open_gfi_unclaimed": 0,
-     "open_newcomer_prs": 19,
-     "prs_sampled": 11,
+     "open_newcomer_prs": 21,
+     "prs_sampled": 16,
      "stars": 4309,
-     "unanswered_pr_share": 0.727
+     "unanswered_pr_share": 0.688
     },
     {
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "gfi_labels": [
       "good first issue"
      ],
      "gfi_median_claim_hours": 1.8,
      "issues_enabled": true,
-     "median_first_response_hours": 36.9,
+     "median_first_response_hours": 40.6,
      "name": "kubeflow/trainer",
-     "new_contributors_30d": 51,
+     "new_contributors_30d": 53,
      "open_gfi_count": 6,
      "open_gfi_unclaimed": 0,
-     "open_newcomer_prs": 46,
-     "prs_sampled": 72,
-     "stars": 2322,
-     "unanswered_pr_share": 0.806
+     "open_newcomer_prs": 45,
+     "prs_sampled": 77,
+     "stars": 2323,
+     "unanswered_pr_share": 0.779
     }
    ],
    "weekly": [
@@ -1085,10 +1085,10 @@
     },
     {
      "gfi_median_claim_hours": 47.5,
-     "median_first_response_hours": 21.2,
-     "new_contributors_30d": 91,
+     "median_first_response_hours": 23.0,
+     "new_contributors_30d": 94,
      "open_gfi_count": 7,
-     "open_newcomer_prs": 65,
+     "open_newcomer_prs": 66,
      "stars": 4309,
      "week": "2026-12-28"
     }
@@ -1096,25 +1096,25 @@
   },
   "kubevirt": {
    "history_days": 83,
-   "last_refreshed": "2027-01-01",
+   "last_refreshed": "2027-01-02",
    "repos": [
     {
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "gfi_labels": [
       "good first issue",
       "good-first-issue"
      ],
      "gfi_median_claim_hours": 1.7,
      "issues_enabled": true,
-     "median_first_response_hours": 21.0,
+     "median_first_response_hours": 16.9,
      "name": "kubevirt/kubevirt",
      "new_contributors_30d": 43,
      "open_gfi_count": 8,
      "open_gfi_unclaimed": 2,
-     "open_newcomer_prs": 8,
-     "prs_sampled": 69,
-     "stars": 7333,
-     "unanswered_pr_share": 0.565
+     "open_newcomer_prs": 9,
+     "prs_sampled": 80,
+     "stars": 7335,
+     "unanswered_pr_share": 0.55
     }
    ],
    "weekly": [
@@ -1219,35 +1219,35 @@
     },
     {
      "gfi_median_claim_hours": 1.7,
-     "median_first_response_hours": 21.0,
+     "median_first_response_hours": 16.9,
      "new_contributors_30d": 43,
      "open_gfi_count": 8,
-     "open_newcomer_prs": 8,
-     "stars": 7333,
+     "open_newcomer_prs": 9,
+     "stars": 7335,
      "week": "2026-12-28"
     }
    ]
   },
   "mdanalysis": {
    "history_days": 83,
-   "last_refreshed": "2027-01-01",
+   "last_refreshed": "2027-01-02",
    "repos": [
     {
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "gfi_labels": [
       "good-first-issue"
      ],
      "gfi_median_claim_hours": 195.5,
      "issues_enabled": true,
-     "median_first_response_hours": 22.5,
+     "median_first_response_hours": 24.2,
      "name": "MDAnalysis/mdanalysis",
-     "new_contributors_30d": 41,
+     "new_contributors_30d": 42,
      "open_gfi_count": 1,
      "open_gfi_unclaimed": 0,
-     "open_newcomer_prs": 34,
-     "prs_sampled": 66,
-     "stars": 1705,
-     "unanswered_pr_share": 0.439
+     "open_newcomer_prs": 29,
+     "prs_sampled": 71,
+     "stars": 1706,
+     "unanswered_pr_share": 0.423
     }
    ],
    "weekly": [
@@ -1352,21 +1352,21 @@
     },
     {
      "gfi_median_claim_hours": 195.5,
-     "median_first_response_hours": 22.5,
-     "new_contributors_30d": 41,
+     "median_first_response_hours": 24.2,
+     "new_contributors_30d": 42,
      "open_gfi_count": 1,
-     "open_newcomer_prs": 34,
-     "stars": 1705,
+     "open_newcomer_prs": 29,
+     "stars": 1706,
      "week": "2026-12-28"
     }
    ]
   },
   "meshery": {
    "history_days": 83,
-   "last_refreshed": "2027-01-01",
+   "last_refreshed": "2027-01-02",
    "repos": [
     {
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "gfi_labels": [
       "good first issue"
      ],
@@ -1374,12 +1374,12 @@
      "issues_enabled": true,
      "median_first_response_hours": null,
      "name": "meshery/meshery",
-     "new_contributors_30d": 208,
+     "new_contributors_30d": 210,
      "open_gfi_count": 52,
      "open_gfi_unclaimed": 2,
      "open_newcomer_prs": 0,
      "prs_sampled": 0,
-     "stars": 12833,
+     "stars": 12849,
      "unanswered_pr_share": null
     }
    ],
@@ -1486,32 +1486,32 @@
     {
      "gfi_median_claim_hours": 0.1,
      "median_first_response_hours": null,
-     "new_contributors_30d": 208,
+     "new_contributors_30d": 210,
      "open_gfi_count": 52,
      "open_newcomer_prs": 0,
-     "stars": 12833,
+     "stars": 12849,
      "week": "2026-12-28"
     }
    ]
   },
   "metabrainz": {
    "history_days": 83,
-   "last_refreshed": "2027-01-01",
+   "last_refreshed": "2027-01-02",
    "repos": [
     {
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "gfi_labels": [],
      "gfi_median_claim_hours": null,
      "issues_enabled": false,
      "median_first_response_hours": 16.0,
      "name": "metabrainz/listenbrainz-server",
-     "new_contributors_30d": 55,
+     "new_contributors_30d": 54,
      "open_gfi_count": null,
      "open_gfi_unclaimed": null,
-     "open_newcomer_prs": 18,
-     "prs_sampled": 60,
-     "stars": 1129,
-     "unanswered_pr_share": 0.25
+     "open_newcomer_prs": 20,
+     "prs_sampled": 62,
+     "stars": 1131,
+     "unanswered_pr_share": 0.274
     }
    ],
    "weekly": [
@@ -1617,20 +1617,20 @@
     {
      "gfi_median_claim_hours": null,
      "median_first_response_hours": 16.0,
-     "new_contributors_30d": 55,
+     "new_contributors_30d": 54,
      "open_gfi_count": null,
-     "open_newcomer_prs": 18,
-     "stars": 1129,
+     "open_newcomer_prs": 20,
+     "stars": 1131,
      "week": "2026-12-28"
     }
    ]
   },
   "metaflow": {
    "history_days": 83,
-   "last_refreshed": "2027-01-01",
+   "last_refreshed": "2027-01-02",
    "repos": [
     {
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "gfi_labels": [
       "good first issue"
      ],
@@ -1638,12 +1638,12 @@
      "issues_enabled": true,
      "median_first_response_hours": null,
      "name": "Netflix/metaflow",
-     "new_contributors_30d": 31,
+     "new_contributors_30d": 32,
      "open_gfi_count": 0,
      "open_gfi_unclaimed": 0,
      "open_newcomer_prs": 94,
-     "prs_sampled": 89,
-     "stars": 10439,
+     "prs_sampled": 92,
+     "stars": 10440,
      "unanswered_pr_share": 1.0
     }
    ],
@@ -1750,34 +1750,34 @@
     {
      "gfi_median_claim_hours": null,
      "median_first_response_hours": null,
-     "new_contributors_30d": 31,
+     "new_contributors_30d": 32,
      "open_gfi_count": 0,
      "open_newcomer_prs": 94,
-     "stars": 10439,
+     "stars": 10440,
      "week": "2026-12-28"
     }
    ]
   },
   "mllam": {
    "history_days": 83,
-   "last_refreshed": "2027-01-01",
+   "last_refreshed": "2027-01-02",
    "repos": [
     {
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "gfi_labels": [
       "good first issue"
      ],
      "gfi_median_claim_hours": 2.5,
      "issues_enabled": true,
-     "median_first_response_hours": 26.7,
+     "median_first_response_hours": 32.4,
      "name": "mllam/neural-lam",
-     "new_contributors_30d": 13,
+     "new_contributors_30d": 15,
      "open_gfi_count": 3,
      "open_gfi_unclaimed": 0,
-     "open_newcomer_prs": 45,
-     "prs_sampled": 54,
+     "open_newcomer_prs": 46,
+     "prs_sampled": 56,
      "stars": 326,
-     "unanswered_pr_share": 0.5
+     "unanswered_pr_share": 0.536
     }
    ],
    "weekly": [
@@ -1882,10 +1882,10 @@
     },
     {
      "gfi_median_claim_hours": 2.5,
-     "median_first_response_hours": 26.7,
-     "new_contributors_30d": 13,
+     "median_first_response_hours": 32.4,
+     "new_contributors_30d": 15,
      "open_gfi_count": 3,
-     "open_newcomer_prs": 45,
+     "open_newcomer_prs": 46,
      "stars": 326,
      "week": "2026-12-28"
     }
@@ -1893,10 +1893,10 @@
   },
   "neuroinformatics-unit": {
    "history_days": 83,
-   "last_refreshed": "2027-01-01",
+   "last_refreshed": "2027-01-02",
    "repos": [
     {
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "gfi_labels": [
       "good first issue"
      ],
@@ -1908,26 +1908,26 @@
      "open_gfi_count": 0,
      "open_gfi_unclaimed": 0,
      "open_newcomer_prs": 1,
-     "prs_sampled": 3,
+     "prs_sampled": 1,
      "stars": 39,
-     "unanswered_pr_share": 0.333
+     "unanswered_pr_share": null
     },
     {
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "gfi_labels": [
       "good first issue"
      ],
      "gfi_median_claim_hours": 522.0,
      "issues_enabled": true,
-     "median_first_response_hours": 192.3,
+     "median_first_response_hours": 158.8,
      "name": "neuroinformatics-unit/movement",
      "new_contributors_30d": 15,
      "open_gfi_count": 1,
      "open_gfi_unclaimed": 0,
      "open_newcomer_prs": 59,
      "prs_sampled": 34,
-     "stars": 358,
-     "unanswered_pr_share": 0.588
+     "stars": 359,
+     "unanswered_pr_share": 0.618
     }
    ],
    "weekly": [
@@ -2032,35 +2032,35 @@
     },
     {
      "gfi_median_claim_hours": 1425.7,
-     "median_first_response_hours": 192.3,
+     "median_first_response_hours": 158.8,
      "new_contributors_30d": 15,
      "open_gfi_count": 1,
      "open_newcomer_prs": 60,
-     "stars": 358,
+     "stars": 359,
      "week": "2026-12-28"
     }
    ]
   },
   "open-transit-software-foundation": {
    "history_days": 83,
-   "last_refreshed": "2027-01-01",
+   "last_refreshed": "2027-01-02",
    "repos": [
     {
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "gfi_labels": [
       "good first issue"
      ],
      "gfi_median_claim_hours": 10.1,
      "issues_enabled": true,
-     "median_first_response_hours": 22.7,
+     "median_first_response_hours": 26.6,
      "name": "OneBusAway/maglev",
-     "new_contributors_30d": 29,
+     "new_contributors_30d": 31,
      "open_gfi_count": 0,
      "open_gfi_unclaimed": 0,
      "open_newcomer_prs": 3,
-     "prs_sampled": 61,
-     "stars": 75,
-     "unanswered_pr_share": 0.016
+     "prs_sampled": 55,
+     "stars": 78,
+     "unanswered_pr_share": 0.055
     }
    ],
    "weekly": [
@@ -2165,36 +2165,36 @@
     },
     {
      "gfi_median_claim_hours": 10.1,
-     "median_first_response_hours": 22.7,
-     "new_contributors_30d": 29,
+     "median_first_response_hours": 26.6,
+     "new_contributors_30d": 31,
      "open_gfi_count": 0,
      "open_newcomer_prs": 3,
-     "stars": 75,
+     "stars": 78,
      "week": "2026-12-28"
     }
    ]
   },
   "openelis-global": {
    "history_days": 83,
-   "last_refreshed": "2027-01-01",
+   "last_refreshed": "2027-01-02",
    "repos": [
     {
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "gfi_labels": [
       "good first issue",
       "beginner"
      ],
      "gfi_median_claim_hours": 13.8,
      "issues_enabled": true,
-     "median_first_response_hours": 10.4,
+     "median_first_response_hours": 6.1,
      "name": "DIGI-UW/OpenELIS-Global-2",
-     "new_contributors_30d": 61,
-     "open_gfi_count": 17,
+     "new_contributors_30d": 64,
+     "open_gfi_count": 16,
      "open_gfi_unclaimed": 3,
-     "open_newcomer_prs": 8,
-     "prs_sampled": 31,
-     "stars": 337,
-     "unanswered_pr_share": 0.387
+     "open_newcomer_prs": 7,
+     "prs_sampled": 24,
+     "stars": 339,
+     "unanswered_pr_share": 0.208
     }
    ],
    "weekly": [
@@ -2299,32 +2299,32 @@
     },
     {
      "gfi_median_claim_hours": 13.8,
-     "median_first_response_hours": 10.4,
-     "new_contributors_30d": 61,
-     "open_gfi_count": 17,
-     "open_newcomer_prs": 8,
-     "stars": 337,
+     "median_first_response_hours": 6.1,
+     "new_contributors_30d": 64,
+     "open_gfi_count": 16,
+     "open_newcomer_prs": 7,
+     "stars": 339,
      "week": "2026-12-28"
     }
    ]
   },
   "openmrs": {
    "history_days": 83,
-   "last_refreshed": "2027-01-01",
+   "last_refreshed": "2027-01-02",
    "repos": [
     {
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "gfi_labels": [],
      "gfi_median_claim_hours": null,
      "issues_enabled": true,
      "median_first_response_hours": 4.2,
      "name": "openmrs/openmrs-core",
-     "new_contributors_30d": 15,
+     "new_contributors_30d": 16,
      "open_gfi_count": null,
      "open_gfi_unclaimed": null,
-     "open_newcomer_prs": 15,
+     "open_newcomer_prs": 16,
      "prs_sampled": 36,
-     "stars": 2041,
+     "stars": 2042,
      "unanswered_pr_share": 0.389
     }
    ],
@@ -2431,20 +2431,20 @@
     {
      "gfi_median_claim_hours": null,
      "median_first_response_hours": 4.2,
-     "new_contributors_30d": 15,
+     "new_contributors_30d": 16,
      "open_gfi_count": null,
-     "open_newcomer_prs": 15,
-     "stars": 2041,
+     "open_newcomer_prs": 16,
+     "stars": 2042,
      "week": "2026-12-28"
     }
    ]
   },
   "oppia": {
    "history_days": 83,
-   "last_refreshed": "2027-01-01",
+   "last_refreshed": "2027-01-02",
    "repos": [
     {
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "gfi_labels": [
       "good first issue"
      ],
@@ -2452,13 +2452,13 @@
      "issues_enabled": true,
      "median_first_response_hours": 1.9,
      "name": "oppia/oppia",
-     "new_contributors_30d": 94,
-     "open_gfi_count": 40,
-     "open_gfi_unclaimed": 1,
-     "open_newcomer_prs": 26,
-     "prs_sampled": 54,
-     "stars": 7098,
-     "unanswered_pr_share": 0.241
+     "new_contributors_30d": 95,
+     "open_gfi_count": 56,
+     "open_gfi_unclaimed": 16,
+     "open_newcomer_prs": 25,
+     "prs_sampled": 41,
+     "stars": 7096,
+     "unanswered_pr_share": 0.268
     }
    ],
    "weekly": [
@@ -2564,20 +2564,20 @@
     {
      "gfi_median_claim_hours": 226.1,
      "median_first_response_hours": 1.9,
-     "new_contributors_30d": 94,
-     "open_gfi_count": 40,
-     "open_newcomer_prs": 26,
-     "stars": 7098,
+     "new_contributors_30d": 95,
+     "open_gfi_count": 56,
+     "open_newcomer_prs": 25,
+     "stars": 7096,
      "week": "2026-12-28"
     }
    ]
   },
   "rocket-chat": {
    "history_days": 83,
-   "last_refreshed": "2027-01-01",
+   "last_refreshed": "2027-01-02",
    "repos": [
     {
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "gfi_labels": [
       "good first issue"
      ],
@@ -2585,13 +2585,13 @@
      "issues_enabled": true,
      "median_first_response_hours": null,
      "name": "RocketChat/Rocket.Chat",
-     "new_contributors_30d": 138,
+     "new_contributors_30d": 140,
      "open_gfi_count": 7,
      "open_gfi_unclaimed": 0,
-     "open_newcomer_prs": 43,
-     "prs_sampled": 10,
-     "stars": 46952,
-     "unanswered_pr_share": 0.8
+     "open_newcomer_prs": 49,
+     "prs_sampled": 24,
+     "stars": 46967,
+     "unanswered_pr_share": 0.958
     }
    ],
    "weekly": [
@@ -2697,29 +2697,29 @@
     {
      "gfi_median_claim_hours": 23.1,
      "median_first_response_hours": null,
-     "new_contributors_30d": 138,
+     "new_contributors_30d": 140,
      "open_gfi_count": 7,
-     "open_newcomer_prs": 43,
-     "stars": 46952,
+     "open_newcomer_prs": 49,
+     "stars": 46967,
      "week": "2026-12-28"
     }
    ]
   },
   "sugar-labs": {
    "history_days": 83,
-   "last_refreshed": "2027-01-01",
+   "last_refreshed": "2027-01-02",
    "repos": [
     {
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "gfi_labels": [],
      "gfi_median_claim_hours": null,
      "issues_enabled": true,
      "median_first_response_hours": null,
      "name": "sugarlabs/musicblocks",
-     "new_contributors_30d": 138,
+     "new_contributors_30d": 141,
      "open_gfi_count": null,
      "open_gfi_unclaimed": null,
-     "open_newcomer_prs": 21,
+     "open_newcomer_prs": 20,
      "prs_sampled": 0,
      "stars": 985,
      "unanswered_pr_share": null
@@ -2828,9 +2828,9 @@
     {
      "gfi_median_claim_hours": null,
      "median_first_response_hours": null,
-     "new_contributors_30d": 138,
+     "new_contributors_30d": 141,
      "open_gfi_count": null,
-     "open_newcomer_prs": 21,
+     "open_newcomer_prs": 20,
      "stars": 985,
      "week": "2026-12-28"
     }
@@ -2838,10 +2838,10 @@
   },
   "sw360": {
    "history_days": 83,
-   "last_refreshed": "2027-01-01",
+   "last_refreshed": "2027-01-02",
    "repos": [
     {
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "gfi_labels": [
       "good first issue"
      ],
@@ -2849,13 +2849,13 @@
      "issues_enabled": true,
      "median_first_response_hours": 57.0,
      "name": "eclipse-sw360/sw360",
-     "new_contributors_30d": 27,
+     "new_contributors_30d": 28,
      "open_gfi_count": 3,
      "open_gfi_unclaimed": 2,
-     "open_newcomer_prs": 46,
-     "prs_sampled": 78,
+     "open_newcomer_prs": 45,
+     "prs_sampled": 79,
      "stars": 281,
-     "unanswered_pr_share": 0.795
+     "unanswered_pr_share": 0.797
     }
    ],
    "weekly": [
@@ -2961,9 +2961,9 @@
     {
      "gfi_median_claim_hours": 7565.3,
      "median_first_response_hours": 57.0,
-     "new_contributors_30d": 27,
+     "new_contributors_30d": 28,
      "open_gfi_count": 3,
-     "open_newcomer_prs": 46,
+     "open_newcomer_prs": 45,
      "stars": 281,
      "week": "2026-12-28"
     }
@@ -2971,24 +2971,24 @@
   },
   "zulip": {
    "history_days": 73,
-   "last_refreshed": "2027-01-01",
+   "last_refreshed": "2027-01-02",
    "repos": [
     {
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "gfi_labels": [
       "help wanted"
      ],
      "gfi_median_claim_hours": 2.9,
      "issues_enabled": true,
-     "median_first_response_hours": 22.4,
+     "median_first_response_hours": 15.7,
      "name": "zulip/zulip",
-     "new_contributors_30d": 73,
+     "new_contributors_30d": 71,
      "open_gfi_count": 53,
      "open_gfi_unclaimed": 0,
-     "open_newcomer_prs": 7,
+     "open_newcomer_prs": 8,
      "prs_sampled": 32,
-     "stars": 26588,
-     "unanswered_pr_share": 0.25
+     "stars": 26592,
+     "unanswered_pr_share": 0.219
     }
    ],
    "weekly": [
@@ -3093,11 +3093,11 @@
     },
     {
      "gfi_median_claim_hours": 2.9,
-     "median_first_response_hours": 22.4,
-     "new_contributors_30d": 73,
+     "median_first_response_hours": 15.7,
+     "new_contributors_30d": 71,
      "open_gfi_count": 53,
-     "open_newcomer_prs": 7,
-     "stars": 26588,
+     "open_newcomer_prs": 8,
+     "stars": 26592,
      "week": "2026-12-28"
     }
    ]
